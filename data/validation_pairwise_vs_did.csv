@@ -1,0 +1,19 @@
+data,quantity,n,largest_value,max_abs_diff
+"mpdta, no weights","ATT(g,t)",12,0.13819182260842824,1.0928757898653885e-16
+"mpdta, no weights","se of ATT(g,t)",12,0.03422803722131821,3.122502256758253e-17
+"mpdta, no weights",event-time effect,7,0.13819182260842824,8.326672684688674e-17
+"mpdta, no weights",se of event-time effect,7,0.03422803722131825,1.3877787807814457e-17
+"mpdta, no weights","mean effect, e = 1 to 3",1,0.09994200880250145,1.3877787807814457e-17
+"mpdta, no weights","se of mean effect, e = 1 to 3",1,0.023788701447816207,0
+"mpdta, population weights","ATT(g,t)",12,0.060839092391199515,3.642919299551295e-17
+"mpdta, population weights","se of ATT(g,t)",12,0.03523723392709477,5.551115123125783e-17
+"mpdta, population weights",event-time effect,7,0.060839092391199515,2.5153490401663703e-17
+"mpdta, population weights",se of event-time effect,7,0.03118684569297727,3.122502256758253e-17
+"mpdta, population weights","mean effect, e = 1 to 3",1,0.03397153589663687,0
+"mpdta, population weights","se of mean effect, e = 1 to 3",1,0.02200972099844791,3.469446951953614e-18
+"real cohorts, simulated outcome, population weights","ATT(g,t)",99,0.11699227615007862,8.479328350574633e-15
+"real cohorts, simulated outcome, population weights","se of ATT(g,t)",99,0.036676468313483125,6.557254739192331e-15
+"real cohorts, simulated outcome, population weights",event-time effect,19,0.10140107081043162,5.870304242705515e-15
+"real cohorts, simulated outcome, population weights",se of event-time effect,19,0.02593522705336428,6.5503158452884236e-15
+"real cohorts, simulated outcome, population weights","mean effect, e = 1 to 3",1,0.067640385025956,1.5265566588595902e-16
+"real cohorts, simulated outcome, population weights","se of mean effect, e = 1 to 3",1,0.005819487931613311,5.204170427930421e-18

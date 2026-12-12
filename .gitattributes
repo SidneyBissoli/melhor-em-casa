@@ -1,0 +1,3 @@
+# Keep every file byte for byte as it is on disk: no line-ending conversion.
+# The pre-registration cites SHA-256 hashes of files in this repository.
+* -text

@@ -1,0 +1,2 @@
+seed,draws_per_scenario,scenarios,workers,started,finished,elapsed_s,r,drdid,furrr
+20261212,2000,5,10,2026-12-12 17:07:41,2026-12-12 17:19:39,718,4.6.2,1.4.1,0.4.0

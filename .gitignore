@@ -1,0 +1,11 @@
+data-raw/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Not published: plugin working files, third-party documents, operating-system files
+.claude/
+references/
+Thumbs.db
+desktop.ini
+.DS_Store

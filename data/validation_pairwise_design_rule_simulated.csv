@@ -1,0 +1,4 @@
+specification,mean_effect_e1_to_e3,se
+"did, standard (cohorts 2011-2019, comparison G > t)",-0.067640385025956,0.005819487931613311
+"pairwise, design rule (cohorts 2011-2016, comparison G > t + 1)",-0.06862918985450547,0.005840483998802778
+simulated truth,-0.060000000000000005,NA

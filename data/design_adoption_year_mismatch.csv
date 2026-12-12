@@ -1,0 +1,4 @@
+set,n,same_year_first,decl_1y_earlier_first,decl_2y_or_more_earlier_first,decl_later_first,same_year_ever,decl_1y_earlier_ever,decl_2y_or_more_earlier_ever,decl_later_ever,median_lag_months_first,p90_lag_months_first
+all adopters (22/46),1108,1020,50,10,28,1012,52,18,26,0,2
+"final universe, all cohorts",947,868,45,10,24,863,46,16,22,0,2
+"final universe, cohorts 2011-2016",337,297,19,4,17,294,19,8,16,0,2

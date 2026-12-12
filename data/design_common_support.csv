@@ -1,0 +1,2 @@
+rule,cut_linear,cut_quadratic
+logit(adopt<=2016 vs not adopted by 2020) ~ log(pop2010); p = 0.9,679475.9987146464,658081.8163478203

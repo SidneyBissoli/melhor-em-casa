@@ -1,0 +1,2175 @@
+mun6,type,sheet,cnes_active,cnes_records,diff_active,uf,mun_name
+110002,22,1,1,1,0,RO,Ariquemes
+110002,23,1,1,1,0,RO,Ariquemes
+110011,22,1,1,1,0,RO,Jaru
+110012,22,1,1,1,0,RO,Ji-Paraná
+110020,22,4,4,4,0,RO,Porto Velho
+110020,23,1,1,1,0,RO,Porto Velho
+110030,22,1,1,1,0,RO,Vilhena
+110030,23,1,1,1,0,RO,Vilhena
+120020,22,1,1,1,0,AC,Cruzeiro do Sul
+120020,23,1,1,1,0,AC,Cruzeiro do Sul
+120040,22,2,2,2,0,AC,Rio Branco
+130060,22,1,1,1,0,AM,Benjamin Constant
+130185,22,1,1,1,0,AM,Iranduba
+130185,23,1,1,1,0,AM,Iranduba
+130190,22,1,1,1,0,AM,Itacoatiara
+130190,23,1,1,1,0,AM,Itacoatiara
+130240,22,1,1,1,0,AM,Lábrea
+130240,23,1,1,1,0,AM,Lábrea
+130260,22,18,18,18,0,AM,Manaus
+130260,23,6,6,6,0,AM,Manaus
+130270,22,1,1,1,0,AM,Manicoré
+130353,23,1,1,1,0,AM,Presidente Figueiredo
+130353,46,1,1,1,0,AM,Presidente Figueiredo
+130406,22,1,1,1,0,AM,Tabatinga
+130406,23,1,1,1,0,AM,Tabatinga
+150010,22,2,2,2,0,PA,Abaetetuba
+150010,23,1,1,1,0,PA,Abaetetuba
+150020,22,1,1,1,0,PA,Acará
+150034,23,1,1,1,0,PA,Água Azul do Norte
+150034,46,1,1,1,0,PA,Água Azul do Norte
+150060,22,1,2,2,1,PA,Altamira
+150060,23,1,1,1,0,PA,Altamira
+150080,22,3,3,3,0,PA,Ananindeua
+150080,23,1,1,1,0,PA,Ananindeua
+150085,23,1,1,1,0,PA,Anapu
+150085,46,1,1,1,0,PA,Anapu
+150090,22,1,1,1,0,PA,Augusto Corrêa
+150090,23,1,1,1,0,PA,Augusto Corrêa
+150095,23,1,1,1,0,PA,Aurora do Pará
+150095,46,1,1,1,0,PA,Aurora do Pará
+150130,22,1,1,1,0,PA,Barcarena
+150130,23,1,2,2,1,PA,Barcarena
+150140,22,6,6,6,0,PA,Belém
+150140,23,2,2,2,0,PA,Belém
+150150,22,1,1,1,0,PA,Benevides
+150150,23,1,1,1,0,PA,Benevides
+150160,77,1,1,1,0,PA,Bonito
+150170,22,1,2,2,1,PA,Bragança
+150170,23,1,2,2,1,PA,Bragança
+150172,23,1,1,1,0,PA,Brasil Novo
+150172,46,1,1,1,0,PA,Brasil Novo
+150178,22,1,1,1,0,PA,Breu Branco
+150178,23,1,1,1,0,PA,Breu Branco
+150180,22,1,1,1,0,PA,Breves
+150180,23,1,1,1,0,PA,Breves
+150190,23,1,1,1,0,PA,Bujaru
+150190,46,1,1,1,0,PA,Bujaru
+150195,23,1,1,1,0,PA,Cachoeira do Piriá
+150195,46,1,1,1,0,PA,Cachoeira do Piriá
+150210,22,1,1,1,0,PA,Cametá
+150210,23,1,1,1,0,PA,Cametá
+150220,22,1,1,1,0,PA,Capanema
+150220,23,1,1,1,0,PA,Capanema
+150230,22,1,1,1,0,PA,Capitão Poço
+150230,23,1,1,1,0,PA,Capitão Poço
+150240,22,1,1,1,0,PA,Castanhal
+150240,23,1,1,1,0,PA,Castanhal
+150270,22,1,1,1,0,PA,Conceição do Araguaia
+150270,23,1,1,1,0,PA,Conceição do Araguaia
+150275,23,1,1,1,0,PA,Concórdia do Pará
+150275,46,1,1,1,0,PA,Concórdia do Pará
+150293,22,1,1,1,0,PA,Dom Eliseu
+150293,23,1,1,1,0,PA,Dom Eliseu
+150307,23,1,1,1,0,PA,Garrafão do Norte
+150307,46,1,1,1,0,PA,Garrafão do Norte
+150309,23,1,1,1,0,PA,Goianésia do Pará
+150309,46,1,1,1,0,PA,Goianésia do Pará
+150320,23,1,1,1,0,PA,Igarapé-Açu
+150320,46,1,1,1,0,PA,Igarapé-Açu
+150345,22,1,1,1,0,PA,Ipixuna do Pará
+150345,23,1,1,1,0,PA,Ipixuna do Pará
+150370,22,1,2,2,1,PA,Itupiranga
+150370,23,1,1,1,0,PA,Itupiranga
+150380,22,1,1,1,0,PA,Jacundá
+150380,23,1,1,1,0,PA,Jacundá
+150405,23,1,1,1,0,PA,Mãe do Rio
+150405,46,1,1,1,0,PA,Mãe do Rio
+150430,23,1,1,1,0,PA,Maracanã
+150430,46,1,1,1,0,PA,Maracanã
+150442,22,1,1,1,0,PA,Marituba
+150442,23,1,1,1,0,PA,Marituba
+150445,23,1,1,1,0,PA,Medicilândia
+150445,46,1,1,1,0,PA,Medicilândia
+150470,22,1,1,1,0,PA,Moju
+150470,23,1,1,1,0,PA,Moju
+150495,23,1,1,1,0,PA,Nova Esperança do Piriá
+150495,46,1,1,1,0,PA,Nova Esperança do Piriá
+150506,22,1,1,1,0,PA,Novo Repartimento
+150506,23,1,1,1,0,PA,Novo Repartimento
+150543,23,1,1,1,0,PA,Ourilândia do Norte
+150543,46,1,1,1,0,PA,Ourilândia do Norte
+150548,22,1,1,1,0,PA,Pacajá
+150548,23,1,1,1,0,PA,Pacajá
+150550,22,1,1,1,0,PA,Paragominas
+150550,23,1,1,1,0,PA,Paragominas
+150553,22,1,2,2,1,PA,Parauapebas
+150553,23,1,1,1,0,PA,Parauapebas
+150570,23,1,1,1,0,PA,Ponta de Pedras
+150570,46,1,1,1,0,PA,Ponta de Pedras
+150590,22,1,1,1,0,PA,Porto de Moz
+150600,23,1,1,1,0,PA,Prainha
+150600,46,1,1,1,0,PA,Prainha
+150613,22,1,1,1,0,PA,Redenção
+150613,23,1,1,1,0,PA,Redenção
+150620,22,1,1,1,0,PA,Salinópolis
+150620,23,1,1,1,0,PA,Salinópolis
+150635,23,1,1,1,0,PA,Santa Bárbara do Pará
+150635,46,1,1,1,0,PA,Santa Bárbara do Pará
+150650,22,1,1,1,0,PA,Santa Izabel do Pará
+150658,23,1,1,1,0,PA,Santa Maria das Barreiras
+150658,46,1,1,1,0,PA,Santa Maria das Barreiras
+150660,46,1,1,1,0,PA,Santa Maria do Pará
+150670,22,1,1,1,0,PA,Santana do Araguaia
+150670,23,1,1,1,0,PA,Santana do Araguaia
+150680,22,3,3,3,0,PA,Santarém
+150680,23,1,1,1,0,PA,Santarém
+150720,23,1,1,1,0,PA,São Domingos do Capim
+150720,46,1,1,1,0,PA,São Domingos do Capim
+150730,22,1,1,1,0,PA,São Félix do Xingu
+150730,23,1,1,1,0,PA,São Félix do Xingu
+150745,23,1,1,1,0,PA,São Geraldo do Araguaia
+150745,46,1,1,1,0,PA,São Geraldo do Araguaia
+150760,22,1,1,1,0,PA,São Miguel do Guamá
+150760,23,1,1,1,0,PA,São Miguel do Guamá
+150795,22,1,1,1,0,PA,Tailândia
+150795,23,1,1,1,0,PA,Tailândia
+150808,23,1,1,1,0,PA,Tucumã
+150808,46,1,1,1,0,PA,Tucumã
+150810,22,1,1,1,0,PA,Tucuruí
+150810,23,1,1,1,0,PA,Tucuruí
+150812,22,1,1,1,0,PA,Ulianópolis
+150812,23,1,1,1,0,PA,Ulianópolis
+150815,23,1,1,1,0,PA,Uruará
+150815,46,1,1,1,0,PA,Uruará
+150820,22,1,1,1,0,PA,Vigia
+150820,23,1,1,1,0,PA,Vigia
+150835,77,1,1,1,0,PA,Vitória do Xingu
+150840,22,1,1,1,0,PA,Xinguara
+150840,23,1,1,1,0,PA,Xinguara
+160030,22,4,5,5,1,AP,Macapá
+160030,23,2,2,2,0,AP,Macapá
+160060,22,1,1,1,0,AP,Santana
+160060,23,1,1,1,0,AP,Santana
+170210,22,2,2,2,0,TO,Araguaína
+170210,23,1,1,1,0,TO,Araguaína
+170820,23,1,1,1,0,TO,Formoso do Araguaia
+170820,46,1,1,1,0,TO,Formoso do Araguaia
+170950,22,1,1,1,0,TO,Gurupi
+171820,22,1,1,1,0,TO,Porto Nacional
+171820,23,1,1,1,0,TO,Porto Nacional
+172100,22,3,3,3,0,TO,Palmas
+172100,23,1,1,1,0,TO,Palmas
+210005,22,1,1,1,0,MA,Açailândia
+210005,23,1,1,1,0,MA,Açailândia
+210030,23,1,1,1,0,MA,Aldeias Altas
+210030,46,1,1,1,0,MA,Aldeias Altas
+210060,23,1,1,1,0,MA,Amarante do Maranhão
+210060,46,1,1,1,0,MA,Amarante do Maranhão
+210125,77,1,1,1,0,MA,Bacabeira
+210230,23,1,1,1,0,MA,Buriti Bravo
+210230,46,1,1,1,0,MA,Buriti Bravo
+210232,22,1,1,1,0,MA,Buriticupu
+210232,23,1,1,1,0,MA,Buriticupu
+210300,22,2,2,2,0,MA,Caxias
+210300,23,1,1,1,0,MA,Caxias
+210330,22,1,1,1,0,MA,Codó
+210330,23,1,1,1,0,MA,Codó
+210350,22,1,1,1,0,MA,Colinas
+210350,23,1,1,1,0,MA,Colinas
+210380,23,1,1,1,0,MA,Dom Pedro
+210380,46,1,1,1,0,MA,Dom Pedro
+210409,46,1,1,1,0,MA,Formosa da Serra Negra
+210420,23,1,1,1,0,MA,Fortuna
+210420,46,1,1,1,0,MA,Fortuna
+210440,23,1,1,1,0,MA,Gonçalves Dias
+210440,46,1,1,1,0,MA,Gonçalves Dias
+210480,22,1,1,1,0,MA,Grajaú
+210480,23,1,1,1,0,MA,Grajaú
+210530,22,2,2,2,0,MA,Imperatriz
+210530,23,1,1,1,0,MA,Imperatriz
+210570,22,1,1,1,0,MA,Lago da Pedra
+210570,23,1,1,1,0,MA,Lago da Pedra
+210670,23,1,1,1,0,MA,Mirador
+210670,46,1,1,1,0,MA,Mirador
+210750,22,1,1,1,0,MA,Paço do Lumiar
+210750,23,1,1,1,0,MA,Paço do Lumiar
+210770,23,1,1,1,0,MA,Paraibano
+210770,46,1,1,1,0,MA,Paraibano
+210800,23,1,1,1,0,MA,Pastos Bons
+210800,46,1,1,1,0,MA,Pastos Bons
+210820,23,1,1,1,0,MA,Pedreiras
+210820,46,1,1,1,0,MA,Pedreiras
+210845,23,1,1,1,0,MA,Peritoró
+210845,46,1,1,1,0,MA,Peritoró
+210860,22,1,1,1,0,MA,Pinheiro
+210860,23,1,1,1,0,MA,Pinheiro
+210900,23,1,1,1,0,MA,Porto Franco
+210900,46,1,1,1,0,MA,Porto Franco
+211020,23,1,1,1,0,MA,Santa Rita
+211020,46,1,1,1,0,MA,Santa Rita
+211070,23,1,1,1,0,MA,São Domingos do Maranhão
+211070,46,1,1,1,0,MA,São Domingos do Maranhão
+211107,77,1,1,1,0,MA,São João do Soter
+211110,23,1,1,1,0,MA,São João dos Patos
+211110,46,1,1,1,0,MA,São João dos Patos
+211120,22,1,1,1,0,MA,São José de Ribamar
+211120,23,1,1,1,0,MA,São José de Ribamar
+211130,22,5,8,8,3,MA,São Luís
+211130,23,1,4,4,3,MA,São Luís
+211150,22,1,1,1,0,MA,São Mateus do Maranhão
+211150,23,1,1,1,0,MA,São Mateus do Maranhão
+211230,22,1,1,1,0,MA,Tuntum
+211400,22,1,1,1,0,MA,Zé Doca
+211400,23,1,1,1,0,MA,Zé Doca
+220060,77,1,1,1,0,PI,Angical do Piauí
+220120,22,1,1,1,0,PI,Barras
+220120,23,1,1,1,0,PI,Barras
+220190,23,1,1,1,0,PI,Bom Jesus
+220190,46,1,1,1,0,PI,Bom Jesus
+220220,22,1,1,1,0,PI,Campo Maior
+220220,23,1,1,1,0,PI,Campo Maior
+220230,23,1,1,1,0,PI,Canto do Buriti
+220230,46,1,1,1,0,PI,Canto do Buriti
+220270,46,1,1,1,0,PI,Cocal
+220310,23,1,1,1,0,PI,Cristino Castro
+220310,46,1,1,1,0,PI,Cristino Castro
+220370,23,1,1,1,0,PI,Esperantina
+220370,46,1,1,1,0,PI,Esperantina
+220390,22,1,1,1,0,PI,Floriano
+220390,23,1,1,1,0,PI,Floriano
+220550,23,1,1,1,0,PI,José de Freitas
+220550,46,1,1,1,0,PI,José de Freitas
+220570,23,1,1,1,0,PI,Luís Correia
+220570,46,1,1,1,0,PI,Luís Correia
+220700,23,1,1,1,0,PI,Oeiras
+220700,46,1,1,1,0,PI,Oeiras
+220790,23,1,1,1,0,PI,Pedro II
+220790,46,1,1,1,0,PI,Pedro II
+220820,23,1,1,1,0,PI,Pio IX
+220820,46,1,1,1,0,PI,Pio IX
+220840,22,1,1,1,0,PI,Piripiri
+220840,23,1,1,1,0,PI,Piripiri
+220990,77,1,1,1,0,PI,São João da Serra
+221000,23,1,1,1,0,PI,São João do Piauí
+221000,46,1,1,1,0,PI,São João do Piauí
+221060,23,1,1,1,0,PI,São Raimundo Nonato
+221060,46,1,1,1,0,PI,São Raimundo Nonato
+221080,77,1,1,1,0,PI,Simplício Mendes
+221100,22,2,2,2,0,PI,Teresina
+221100,23,1,1,1,0,PI,Teresina
+221110,22,1,1,1,0,PI,União
+221130,23,1,1,1,0,PI,Valença do Piauí
+221130,46,1,1,1,0,PI,Valença do Piauí
+230020,22,1,1,1,0,CE,Acaraú
+230020,23,1,1,1,0,CE,Acaraú
+230075,22,1,1,1,0,CE,Amontada
+230075,23,1,1,1,0,CE,Amontada
+230100,22,1,1,1,0,CE,Aquiraz
+230100,23,1,1,1,0,CE,Aquiraz
+230110,22,1,1,1,0,CE,Aracati
+230110,23,1,1,1,0,CE,Aracati
+230120,46,1,1,1,0,CE,Aracoiaba
+230170,46,1,1,1,0,CE,Aurora
+230190,22,1,1,1,0,CE,Barbalha
+230190,23,1,1,1,0,CE,Barbalha
+230210,23,1,1,1,0,CE,Baturité
+230210,46,1,1,1,0,CE,Baturité
+230220,22,1,1,1,0,CE,Beberibe
+230220,23,1,1,1,0,CE,Beberibe
+230230,23,1,1,1,0,CE,Bela Cruz
+230230,46,1,1,1,0,CE,Bela Cruz
+230240,22,1,1,1,0,CE,Boa Viagem
+230250,22,1,1,1,0,CE,Brejo Santo
+230250,23,1,1,1,0,CE,Brejo Santo
+230280,22,1,1,1,0,CE,Canindé
+230320,23,1,1,1,0,CE,Caririaçu
+230320,46,1,1,1,0,CE,Caririaçu
+230350,22,1,1,1,0,CE,Cascavel
+230350,23,1,1,1,0,CE,Cascavel
+230370,22,2,2,2,0,CE,Caucaia
+230370,23,1,1,1,0,CE,Caucaia
+230395,46,1,1,1,0,CE,Chorozinho
+230420,22,1,1,1,0,CE,Crato
+230420,23,1,1,1,0,CE,Crato
+230425,23,1,1,1,0,CE,Cruz
+230425,46,1,1,1,0,CE,Cruz
+230428,22,1,1,1,0,CE,Eusébio
+230428,23,1,1,1,0,CE,Eusébio
+230440,22,26,26,26,0,CE,Fortaleza
+230440,23,9,9,9,0,CE,Fortaleza
+230470,22,1,1,1,0,CE,Granja
+230495,46,1,1,1,0,CE,Guaiúba
+230523,22,1,1,1,0,CE,Horizonte
+230523,23,1,1,1,0,CE,Horizonte
+230535,23,1,1,1,0,CE,Icapuí
+230535,46,1,1,1,0,CE,Icapuí
+230540,22,1,1,1,0,CE,Icó
+230540,23,1,1,1,0,CE,Icó
+230550,22,1,1,1,0,CE,Iguatu
+230580,22,1,1,1,0,CE,Ipu
+230580,23,1,1,1,0,CE,Ipu
+230610,46,1,1,1,0,CE,Irauçuba
+230625,23,1,1,1,0,CE,Itaitinga
+230625,46,1,1,1,0,CE,Itaitinga
+230630,22,1,1,1,0,CE,Itapajé
+230630,23,1,1,1,0,CE,Itapajé
+230640,22,1,1,1,0,CE,Itapipoca
+230640,23,1,1,1,0,CE,Itapipoca
+230655,22,1,1,1,0,CE,Itarema
+230690,23,1,1,1,0,CE,Jaguaribe
+230690,46,1,1,1,0,CE,Jaguaribe
+230700,23,1,1,1,0,CE,Jaguaruana
+230700,46,1,1,1,0,CE,Jaguaruana
+230710,46,1,1,1,0,CE,Jardim
+230725,23,1,1,1,0,CE,Jijoca de Jericoacoara
+230725,46,1,1,1,0,CE,Jijoca de Jericoacoara
+230730,22,3,3,3,0,CE,Juazeiro do Norte
+230730,23,1,2,2,1,CE,Juazeiro do Norte
+230760,22,1,1,1,0,CE,Limoeiro do Norte
+230760,23,1,1,1,0,CE,Limoeiro do Norte
+230765,22,2,2,2,0,CE,Maracanaú
+230765,23,1,1,1,0,CE,Maracanaú
+230770,22,1,1,1,0,CE,Maranguape
+230770,23,1,1,1,0,CE,Maranguape
+230780,46,1,1,1,0,CE,Marco
+230810,22,1,1,1,0,CE,Mauriti
+230810,23,1,1,1,0,CE,Mauriti
+230830,23,1,1,1,0,CE,Milagres
+230830,46,1,1,1,0,CE,Milagres
+230840,46,1,1,1,0,CE,Missão Velha
+230860,77,1,0,0,-1,CE,Monsenhor Tabosa
+230870,22,1,1,1,0,CE,Morada Nova
+230870,23,1,1,1,0,CE,Morada Nova
+230930,23,1,1,1,0,CE,Nova Russas
+230930,46,1,1,1,0,CE,Nova Russas
+230945,23,1,1,1,0,CE,Ocara
+230945,46,1,1,1,0,CE,Ocara
+230950,23,1,1,1,0,CE,Orós
+230950,46,1,1,1,0,CE,Orós
+230960,22,1,1,1,0,CE,Pacajus
+230960,23,1,1,1,0,CE,Pacajus
+230970,22,1,1,1,0,CE,Pacatuba
+231020,23,1,1,1,0,CE,Paracuru
+231020,46,1,1,1,0,CE,Paracuru
+231025,23,1,1,1,0,CE,Paraipaba
+231025,46,1,1,1,0,CE,Paraipaba
+231070,23,1,1,1,0,CE,Pentecoste
+231070,46,1,1,1,0,CE,Pentecoste
+231085,46,1,1,1,0,CE,Pindoretama
+231126,23,1,1,1,0,CE,Quiterianópolis
+231126,46,1,1,1,0,CE,Quiterianópolis
+231130,22,1,1,1,0,CE,Quixadá
+231130,23,1,1,1,0,CE,Quixadá
+231140,22,1,1,1,0,CE,Quixeramobim
+231140,23,1,1,1,0,CE,Quixeramobim
+231150,23,1,1,1,0,CE,Quixeré
+231150,46,1,1,1,0,CE,Quixeré
+231160,23,1,1,1,0,CE,Redenção
+231160,46,1,1,1,0,CE,Redenção
+231180,22,1,1,1,0,CE,Russas
+231180,23,1,1,1,0,CE,Russas
+231240,22,1,1,2,0,CE,São Gonçalo do Amarante
+231240,23,1,1,1,0,CE,São Gonçalo do Amarante
+231270,23,1,1,1,0,CE,Senador Pompeu
+231270,46,1,1,1,0,CE,Senador Pompeu
+231290,22,2,2,2,0,CE,Sobral
+231290,23,1,1,1,0,CE,Sobral
+231310,23,1,1,1,0,CE,Tabuleiro do Norte
+231310,46,1,1,1,0,CE,Tabuleiro do Norte
+231320,23,1,1,1,0,CE,Tamboril
+231320,46,1,1,1,0,CE,Tamboril
+231330,22,1,1,1,0,CE,Tauá
+231350,22,1,1,1,0,CE,Trairi
+231350,23,1,1,1,0,CE,Trairi
+231400,22,1,1,1,0,CE,Várzea Alegre
+231400,23,1,1,1,0,CE,Várzea Alegre
+231410,22,1,1,1,0,CE,Viçosa do Ceará
+231410,23,1,1,1,0,CE,Viçosa do Ceará
+240220,23,1,1,1,0,RN,Canguaretama
+240220,46,1,1,1,0,RN,Canguaretama
+240260,22,1,1,1,0,RN,Ceará-Mirim
+240270,77,1,0,0,-1,RN,Cerro Corá
+240325,22,2,2,2,0,RN,Parnamirim
+240325,23,1,1,1,0,RN,Parnamirim
+240360,46,1,1,1,0,RN,Extremoz
+240420,23,1,1,1,0,RN,Goianinha
+240420,46,1,1,1,0,RN,Goianinha
+240580,46,1,1,1,0,RN,João Câmara
+240780,23,1,1,1,0,RN,Monte Alegre
+240780,46,1,1,1,0,RN,Monte Alegre
+240800,22,1,1,1,0,RN,Mossoró
+240800,23,1,1,1,0,RN,Mossoró
+240810,22,8,6,6,-2,RN,Natal
+240810,23,2,3,3,1,RN,Natal
+240820,23,1,1,1,0,RN,Nísia Floresta
+240820,46,1,1,1,0,RN,Nísia Floresta
+240830,46,1,1,1,0,RN,Nova Cruz
+240890,23,1,1,1,0,RN,Parelhas
+240890,46,1,1,1,0,RN,Parelhas
+240940,23,1,1,1,0,RN,Pau dos Ferros
+240940,46,1,1,1,0,RN,Pau dos Ferros
+241150,23,1,1,1,0,RN,Santo Antônio
+241150,46,1,1,1,0,RN,Santo Antônio
+241220,22,1,1,1,0,RN,São José de Mipibu
+241220,23,1,1,1,0,RN,São José de Mipibu
+241260,46,1,2,2,1,RN,São Paulo do Potengi
+241440,23,1,1,1,0,RN,Touros
+241440,46,1,1,1,0,RN,Touros
+250010,23,1,1,1,0,PB,Água Branca
+250010,46,1,1,1,0,PB,Água Branca
+250030,46,1,1,1,0,PB,Alagoa Grande
+250040,23,1,1,1,0,PB,Alagoa Nova
+250040,46,1,1,1,0,PB,Alagoa Nova
+250053,23,1,1,1,0,PB,Alcantil
+250053,46,1,1,1,0,PB,Alcantil
+250070,23,1,1,1,0,PB,São João do Rio do Peixe
+250070,46,1,1,1,0,PB,São João do Rio do Peixe
+250110,23,1,1,1,0,PB,Areia
+250110,46,1,1,1,0,PB,Areia
+250150,46,1,1,1,0,PB,Bananeiras
+250180,22,1,1,1,0,PB,Bayeux
+250180,23,1,1,1,0,PB,Bayeux
+250190,23,1,1,1,0,PB,Belém
+250190,46,1,1,1,0,PB,Belém
+250210,23,1,1,1,0,PB,Boa Ventura
+250210,46,1,1,1,0,PB,Boa Ventura
+250240,23,1,1,1,0,PB,Bonito de Santa Fé
+250240,46,1,1,1,0,PB,Bonito de Santa Fé
+250250,23,1,1,1,0,PB,Boqueirão
+250250,46,1,1,1,0,PB,Boqueirão
+250280,23,1,1,1,0,PB,Brejo do Cruz
+250280,46,1,1,1,0,PB,Brejo do Cruz
+250300,23,1,1,1,0,PB,Caaporã
+250300,46,1,1,1,0,PB,Caaporã
+250320,22,1,1,1,0,PB,Cabedelo
+250320,23,1,1,1,0,PB,Cabedelo
+250370,22,1,1,1,0,PB,Cajazeiras
+250400,22,3,3,3,0,PB,Campina Grande
+250400,23,1,1,1,0,PB,Campina Grande
+250440,23,1,1,1,0,PB,Conceição
+250440,46,1,1,1,0,PB,Conceição
+250460,23,1,1,1,0,PB,Conde
+250460,46,1,1,1,0,PB,Conde
+250480,23,1,1,1,0,PB,Coremas
+250480,46,1,1,1,0,PB,Coremas
+250510,23,1,1,1,0,PB,Cuité
+250510,46,1,1,1,0,PB,Cuité
+250600,23,1,1,1,0,PB,Esperança
+250600,46,1,1,1,0,PB,Esperança
+250630,22,1,1,1,0,PB,Guarabira
+250630,23,1,1,1,0,PB,Guarabira
+250680,23,1,1,1,0,PB,Ingá
+250680,46,1,1,1,0,PB,Ingá
+250690,46,1,1,1,0,PB,Itabaiana
+250700,23,1,1,1,0,PB,Itaporanga
+250700,46,1,1,1,0,PB,Itaporanga
+250750,22,7,7,7,0,PB,João Pessoa
+250750,23,3,3,3,0,PB,João Pessoa
+250790,23,1,1,1,0,PB,Juripiranga
+250790,46,1,1,1,0,PB,Juripiranga
+250830,46,1,1,1,0,PB,Lagoa Seca
+250890,22,1,1,1,0,PB,Mamanguape
+250970,23,1,1,1,0,PB,Monteiro
+250970,46,1,1,1,0,PB,Monteiro
+251080,22,1,1,1,0,PB,Patos
+251080,23,1,1,1,0,PB,Patos
+251100,77,1,1,1,0,PB,Pedra Branca
+251120,23,1,1,1,0,PB,Pedras de Fogo
+251120,46,1,1,1,0,PB,Pedras de Fogo
+251130,23,1,1,1,0,PB,Piancó
+251130,46,1,1,1,0,PB,Piancó
+251150,23,1,1,1,0,PB,Pilar
+251150,46,1,1,1,0,PB,Pilar
+251210,23,1,1,1,0,PB,Pombal
+251210,46,1,1,1,0,PB,Pombal
+251230,46,1,1,1,0,PB,Princesa Isabel
+251250,22,1,1,1,0,PB,Queimadas
+251250,23,1,1,1,0,PB,Queimadas
+251275,77,1,1,1,0,PB,Riachão do Bacamarte
+251320,23,1,1,1,0,PB,Santa Cruz
+251320,46,1,1,1,0,PB,Santa Cruz
+251370,22,1,1,1,0,PB,Santa Rita
+251370,23,1,1,1,0,PB,Santa Rita
+251390,46,1,1,1,0,PB,São Bento
+251450,23,1,1,1,0,PB,São José de Piranhas
+251450,46,1,1,1,0,PB,São José de Piranhas
+251530,22,1,1,1,0,PB,Sapé
+251530,23,1,1,1,0,PB,Sapé
+251600,46,1,1,1,0,PB,Solânea
+251620,22,1,1,1,0,PB,Sousa
+251620,23,1,1,1,0,PB,Sousa
+251660,23,1,1,1,0,PB,Tavares
+251660,46,1,1,1,0,PB,Tavares
+251670,23,1,1,1,0,PB,Teixeira
+251670,46,1,1,1,0,PB,Teixeira
+251690,23,1,1,1,0,PB,Uiraúna
+251690,46,1,1,1,0,PB,Uiraúna
+260005,22,1,1,1,0,PE,Abreu e Lima
+260005,23,1,1,1,0,PE,Abreu e Lima
+260010,22,1,1,1,0,PE,Afogados da Ingazeira
+260030,23,1,1,1,0,PE,Agrestina
+260030,46,1,1,1,0,PE,Agrestina
+260050,22,1,1,1,0,PE,Águas Belas
+260050,23,1,1,1,0,PE,Águas Belas
+260070,22,1,1,1,0,PE,Aliança
+260070,23,1,1,1,0,PE,Aliança
+260080,23,1,1,1,0,PE,Altinho
+260080,46,1,1,1,0,PE,Altinho
+260090,23,1,1,1,0,PE,Amaraji
+260090,46,1,1,1,0,PE,Amaraji
+260140,22,1,1,1,0,PE,Barreiros
+260140,23,1,1,1,0,PE,Barreiros
+260170,22,1,1,1,0,PE,Belo Jardim
+260170,23,1,1,1,0,PE,Belo Jardim
+260190,22,1,1,1,0,PE,Bezerros
+260190,23,1,1,1,0,PE,Bezerros
+260210,22,1,1,1,0,PE,Bom Conselho
+260210,23,1,1,1,0,PE,Bom Conselho
+260290,22,1,1,1,0,PE,Cabo de Santo Agostinho
+260290,23,1,2,2,1,PE,Cabo de Santo Agostinho
+260370,23,1,1,1,0,PE,Canhotinho
+260370,46,1,1,1,0,PE,Canhotinho
+260380,23,1,1,1,0,PE,Capoeiras
+260380,46,1,1,1,0,PE,Capoeiras
+260400,22,1,1,1,0,PE,Carpina
+260410,22,3,3,3,0,PE,Caruaru
+260410,23,1,1,1,0,PE,Caruaru
+260480,23,1,1,1,0,PE,Cortês
+260480,46,1,1,1,0,PE,Cortês
+260590,23,1,1,1,0,PE,Gameleira
+260590,46,1,1,1,0,PE,Gameleira
+260600,22,1,2,2,1,PE,Garanhuns
+260600,23,1,1,1,0,PE,Garanhuns
+260620,22,1,1,1,0,PE,Goiana
+260620,23,1,1,1,0,PE,Goiana
+260640,22,1,1,1,0,PE,Gravatá
+260640,23,1,1,1,0,PE,Gravatá
+260750,23,1,1,1,0,PE,Itaíba
+260750,46,1,1,1,0,PE,Itaíba
+260760,23,1,1,1,0,PE,Ilha de Itamaracá
+260760,46,1,1,1,0,PE,Ilha de Itamaracá
+260765,23,1,1,1,0,PE,Itambé
+260765,46,1,1,1,0,PE,Itambé
+260775,23,1,1,1,0,PE,Itapissuma
+260775,46,1,1,1,0,PE,Itapissuma
+260790,22,7,14,14,7,PE,Jaboatão dos Guararapes
+260790,23,2,4,4,2,PE,Jaboatão dos Guararapes
+260880,23,1,1,1,0,PE,Lajedo
+260880,46,1,1,1,0,PE,Lajedo
+260900,46,1,1,1,0,PE,Macaparana
+261000,22,1,2,2,1,PE,Palmares
+261000,23,1,2,2,1,PE,Palmares
+261020,46,1,1,1,0,PE,Panelas
+261070,22,1,1,1,0,PE,Paulista
+261090,22,1,1,1,0,PE,Pesqueira
+261090,23,1,1,1,0,PE,Pesqueira
+261100,23,1,1,1,0,PE,Petrolândia
+261100,46,1,1,1,0,PE,Petrolândia
+261110,22,3,3,3,0,PE,Petrolina
+261110,23,1,1,1,0,PE,Petrolina
+261160,22,9,9,9,0,PE,Recife
+261160,23,3,5,5,2,PE,Recife
+261190,23,1,1,1,0,PE,Rio Formoso
+261190,46,1,1,1,0,PE,Rio Formoso
+261240,23,1,1,1,0,PE,Sanharó
+261240,46,1,1,1,0,PE,Sanharó
+261250,22,1,1,1,0,PE,Santa Cruz do Capibaribe
+261250,23,1,1,1,0,PE,Santa Cruz do Capibaribe
+261300,22,1,1,1,0,PE,São Bento do Una
+261300,23,1,1,1,0,PE,São Bento do Una
+261310,23,1,1,1,0,PE,São Caitano
+261310,46,1,1,1,0,PE,São Caitano
+261320,23,1,1,1,0,PE,São João
+261320,46,1,1,1,0,PE,São João
+261330,23,1,1,1,0,PE,São Joaquim do Monte
+261330,46,1,1,1,0,PE,São Joaquim do Monte
+261340,23,1,1,1,0,PE,São José da Coroa Grande
+261340,46,1,1,1,0,PE,São José da Coroa Grande
+261380,23,1,1,1,0,PE,São Vicente Férrer
+261380,46,1,1,1,0,PE,São Vicente Férrer
+261420,22,1,1,1,0,PE,Sirinhaém
+261420,23,1,1,1,0,PE,Sirinhaém
+261485,23,1,1,1,0,PE,Tamandaré
+261485,46,1,1,1,0,PE,Tamandaré
+261640,22,1,1,1,0,PE,Vitória de Santo Antão
+261640,23,1,1,1,0,PE,Vitória de Santo Antão
+261650,23,1,1,1,0,PE,Xexéu
+261650,46,1,1,1,0,PE,Xexéu
+270010,23,1,1,1,0,AL,Água Branca
+270010,46,1,1,1,0,AL,Água Branca
+270030,22,2,2,2,0,AL,Arapiraca
+270030,23,1,1,1,0,AL,Arapiraca
+270040,22,1,1,1,0,AL,Atalaia
+270040,23,1,1,1,0,AL,Atalaia
+270100,46,1,1,1,0,AL,Boca da Mata
+270110,77,1,1,1,0,AL,Branquinha
+270130,23,1,1,1,0,AL,Cajueiro
+270130,46,1,1,1,0,AL,Cajueiro
+270140,22,1,1,1,0,AL,Campo Alegre
+270140,23,1,1,1,0,AL,Campo Alegre
+270170,23,1,1,1,0,AL,Capela
+270170,46,1,1,1,0,AL,Capela
+270210,23,1,1,1,0,AL,Colônia Leopoldina
+270210,46,1,1,1,0,AL,Colônia Leopoldina
+270230,22,1,1,1,0,AL,Coruripe
+270230,23,1,1,1,0,AL,Coruripe
+270235,23,1,1,1,0,AL,Craíbas
+270235,46,1,1,1,0,AL,Craíbas
+270240,22,1,1,1,0,AL,Delmiro Gouveia
+270240,23,1,1,1,0,AL,Delmiro Gouveia
+270290,23,1,1,1,0,AL,Girau do Ponciano
+270290,46,1,1,1,0,AL,Girau do Ponciano
+270320,23,1,1,1,0,AL,Igreja Nova
+270320,46,1,1,1,0,AL,Igreja Nova
+270375,77,1,1,1,0,AL,Jequiá da Praia
+270380,46,1,1,1,0,AL,Joaquim Gomes
+270400,23,1,1,1,0,AL,Junqueiro
+270400,46,1,1,1,0,AL,Junqueiro
+270420,23,1,1,1,0,AL,Limoeiro de Anadia
+270420,46,1,1,1,0,AL,Limoeiro de Anadia
+270430,22,10,10,11,0,AL,Maceió
+270430,23,3,3,3,0,AL,Maceió
+270450,23,1,1,1,0,AL,Maragogi
+270450,46,1,1,1,0,AL,Maragogi
+270470,22,1,1,1,0,AL,Marechal Deodoro
+270470,23,1,1,1,0,AL,Marechal Deodoro
+270510,23,1,1,1,0,AL,Matriz de Camaragibe
+270510,46,1,1,1,0,AL,Matriz de Camaragibe
+270550,23,1,1,1,0,AL,Murici
+270550,46,1,1,1,0,AL,Murici
+270570,23,1,1,1,0,AL,Olho d'Água das Flores
+270570,46,1,1,1,0,AL,Olho d'Água das Flores
+270630,22,1,1,1,0,AL,Palmeira dos Índios
+270630,23,1,1,1,0,AL,Palmeira dos Índios
+270640,23,1,1,1,0,AL,Pão de Açúcar
+270640,46,1,1,1,0,AL,Pão de Açúcar
+270670,22,1,1,1,0,AL,Penedo
+270670,23,1,1,1,0,AL,Penedo
+270690,23,1,1,1,0,AL,Pilar
+270690,46,1,1,1,0,AL,Pilar
+270710,23,1,1,1,0,AL,Piranhas
+270710,46,1,1,1,0,AL,Piranhas
+270730,23,1,1,1,0,AL,Porto Calvo
+270730,46,1,1,1,0,AL,Porto Calvo
+270750,23,1,1,1,0,AL,Porto Real do Colégio
+270750,46,1,1,1,0,AL,Porto Real do Colégio
+270770,22,1,1,1,0,AL,Rio Largo
+270770,23,1,1,1,0,AL,Rio Largo
+270800,22,1,1,1,0,AL,Santana do Ipanema
+270800,23,1,1,1,0,AL,Santana do Ipanema
+270830,23,1,1,1,0,AL,São José da Laje
+270830,46,1,1,1,0,AL,São José da Laje
+270840,23,1,1,1,0,AL,São José da Tapera
+270840,46,1,1,1,0,AL,São José da Tapera
+270850,23,1,1,1,0,AL,São Luís do Quitunde
+270850,46,1,1,1,0,AL,São Luís do Quitunde
+270860,22,1,1,1,0,AL,São Miguel dos Campos
+270860,23,1,1,1,0,AL,São Miguel dos Campos
+270880,23,1,1,1,0,AL,São Sebastião
+270880,46,1,1,1,0,AL,São Sebastião
+270890,23,1,1,1,0,AL,Satuba
+270890,46,1,1,1,0,AL,Satuba
+270915,22,1,1,1,0,AL,Teotônio Vilela
+270915,23,1,1,1,0,AL,Teotônio Vilela
+270920,23,1,1,1,0,AL,Traipu
+270920,46,1,1,1,0,AL,Traipu
+270930,22,1,1,1,0,AL,União dos Palmares
+270930,23,1,1,1,0,AL,União dos Palmares
+270940,23,1,1,1,0,AL,Viçosa
+270940,46,1,1,1,0,AL,Viçosa
+280020,23,1,1,1,0,SE,Aquidabã
+280020,46,1,1,1,0,SE,Aquidabã
+280030,22,2,3,6,1,SE,Aracaju
+280067,23,1,1,1,0,SE,Boquim
+280067,46,1,1,1,0,SE,Boquim
+280120,23,1,1,1,0,SE,Canindé de São Francisco
+280120,46,1,1,1,0,SE,Canindé de São Francisco
+280130,23,1,1,1,0,SE,Capela
+280130,46,1,1,1,0,SE,Capela
+280210,22,1,1,1,0,SE,Estância
+280290,22,1,2,2,1,SE,Itabaiana
+280290,23,1,1,1,0,SE,Itabaiana
+280300,22,1,1,1,0,SE,Itabaianinha
+280300,23,1,1,1,0,SE,Itabaianinha
+280320,23,1,1,1,0,SE,Itaporanga d'Ajuda
+280320,46,1,1,1,0,SE,Itaporanga d'Ajuda
+280350,22,1,1,1,0,SE,Lagarto
+280350,23,1,1,1,0,SE,Lagarto
+280360,23,1,1,1,0,SE,Laranjeiras
+280360,46,1,1,1,0,SE,Laranjeiras
+280370,77,1,1,1,0,SE,Macambira
+280450,23,1,1,1,0,SE,Nossa Senhora da Glória
+280450,46,1,1,1,0,SE,Nossa Senhora da Glória
+280460,23,1,1,1,0,SE,Nossa Senhora das Dores
+280460,46,1,1,1,0,SE,Nossa Senhora das Dores
+280480,22,2,2,2,0,SE,Nossa Senhora do Socorro
+280480,23,1,1,1,0,SE,Nossa Senhora do Socorro
+280540,23,1,1,1,0,SE,Poço Redondo
+280540,46,1,1,1,0,SE,Poço Redondo
+280550,23,1,1,1,0,SE,Poço Verde
+280550,46,1,1,1,0,SE,Poço Verde
+280620,23,1,1,1,0,SE,Salgado
+280620,46,1,1,1,0,SE,Salgado
+280670,22,1,1,1,0,SE,São Cristóvão
+280670,23,1,1,1,0,SE,São Cristóvão
+280710,22,1,1,1,0,SE,Simão Dias
+280710,23,1,1,1,0,SE,Simão Dias
+280740,22,1,1,1,0,SE,Tobias Barreto
+280740,23,1,1,1,0,SE,Tobias Barreto
+290070,22,1,1,1,0,BA,Alagoinhas
+290070,23,1,1,1,0,BA,Alagoinhas
+290100,23,1,1,1,0,BA,Amargosa
+290100,46,1,1,1,0,BA,Amargosa
+290120,23,1,1,1,0,BA,Anagé
+290120,46,1,1,1,0,BA,Anagé
+290240,23,1,1,1,0,BA,Aurelino Leal
+290240,46,1,1,1,0,BA,Aurelino Leal
+290320,22,2,2,2,0,BA,Barreiras
+290320,23,1,1,1,0,BA,Barreiras
+290340,46,1,1,1,0,BA,Belmonte
+290390,22,1,1,1,0,BA,Bom Jesus da Lapa
+290390,23,1,1,1,0,BA,Bom Jesus da Lapa
+290410,23,1,1,1,0,BA,Boquira
+290410,46,1,1,1,0,BA,Boquira
+290460,22,1,1,1,0,BA,Brumado
+290460,23,1,1,1,0,BA,Brumado
+290470,23,1,1,1,0,BA,Buerarema
+290470,46,1,1,1,0,BA,Buerarema
+290520,22,1,1,1,0,BA,Caetité
+290520,23,1,1,1,0,BA,Caetité
+290560,23,1,1,1,0,BA,Camacan
+290560,46,1,1,1,0,BA,Camacan
+290570,22,2,3,3,1,BA,Camaçari
+290570,23,1,2,2,1,BA,Camaçari
+290580,23,1,1,1,0,BA,Camamu
+290580,46,1,1,1,0,BA,Camamu
+290590,23,1,1,1,0,BA,Campo Alegre de Lourdes
+290590,46,1,1,1,0,BA,Campo Alegre de Lourdes
+290600,22,1,1,1,0,BA,Campo Formoso
+290600,23,1,1,1,0,BA,Campo Formoso
+290680,46,1,1,1,0,BA,Cansanção
+290687,23,1,1,1,0,BA,Capim Grosso
+290687,46,1,1,1,0,BA,Capim Grosso
+290690,46,1,1,1,0,BA,Caravelas
+290750,22,1,1,1,0,BA,Catu
+290750,23,1,1,1,0,BA,Catu
+290800,46,1,1,1,0,BA,Coaraci
+290820,23,1,1,1,0,BA,Conceição da Feira
+290820,46,1,1,1,0,BA,Conceição da Feira
+290840,22,1,1,1,0,BA,Conceição do Coité
+290840,23,1,1,1,0,BA,Conceição do Coité
+290850,23,1,1,1,0,BA,Conceição do Jacuípe
+290850,46,1,1,1,0,BA,Conceição do Jacuípe
+290890,23,1,1,1,0,BA,Coração de Maria
+290890,46,1,1,1,0,BA,Coração de Maria
+290960,23,1,1,1,0,BA,Crisópolis
+290960,46,1,1,1,0,BA,Crisópolis
+290980,22,1,1,1,0,BA,Cruz das Almas
+290980,23,1,1,1,0,BA,Cruz das Almas
+291005,22,1,1,1,0,BA,Dias d'Ávila
+291005,23,1,1,1,0,BA,Dias d'Ávila
+291010,23,1,1,1,0,BA,Dom Basílio
+291010,46,1,1,1,0,BA,Dom Basílio
+291050,22,1,1,1,0,BA,Entre Rios
+291050,23,1,1,1,0,BA,Entre Rios
+291060,23,1,1,1,0,BA,Esplanada
+291060,46,1,1,1,0,BA,Esplanada
+291072,22,1,1,1,0,BA,Eunápolis
+291072,23,1,1,1,0,BA,Eunápolis
+291080,22,1,2,2,1,BA,Feira de Santana
+291160,23,1,1,1,0,BA,Governador Mangabeira
+291160,46,1,1,1,0,BA,Governador Mangabeira
+291210,46,1,1,1,0,BA,Ibicaraí
+291270,23,1,1,1,0,BA,Ibirapitanga
+291270,46,1,1,1,0,BA,Ibirapitanga
+291320,23,1,1,1,0,BA,Ibotirama
+291320,46,1,1,1,0,BA,Ibotirama
+291360,22,2,2,2,0,BA,Ilhéus
+291360,23,1,1,1,0,BA,Ilhéus
+291370,22,1,1,1,0,BA,Inhambupe
+291370,23,1,1,1,0,BA,Inhambupe
+291450,23,1,1,1,0,BA,Irará
+291450,46,1,1,1,0,BA,Irará
+291465,23,1,1,1,0,BA,Itabela
+291465,46,1,1,1,0,BA,Itabela
+291470,22,1,1,1,0,BA,Itaberaba
+291470,23,1,1,1,0,BA,Itaberaba
+291480,22,2,2,2,0,BA,Itabuna
+291480,23,1,1,1,0,BA,Itabuna
+291490,23,1,1,1,0,BA,Itacaré
+291490,46,1,1,1,0,BA,Itacaré
+291560,22,1,1,1,0,BA,Itamaraju
+291560,23,1,1,1,0,BA,Itamaraju
+291580,23,1,1,1,0,BA,Itambé
+291580,46,1,1,1,0,BA,Itambé
+291600,23,1,1,1,0,BA,Itanhém
+291600,46,1,1,1,0,BA,Itanhém
+291610,23,1,1,1,0,BA,Itaparica
+291610,46,1,1,1,0,BA,Itaparica
+291700,23,1,1,1,0,BA,Itiúba
+291700,46,1,1,1,0,BA,Itiúba
+291710,23,1,1,1,0,BA,Itororó
+291710,46,1,1,1,0,BA,Itororó
+291760,22,1,1,1,0,BA,Jaguaquara
+291760,23,1,1,1,0,BA,Jaguaquara
+291770,23,1,1,1,0,BA,Jaguarari
+291770,46,1,1,1,0,BA,Jaguarari
+291810,22,1,1,1,0,BA,Jeremoabo
+291810,23,1,1,1,0,BA,Jeremoabo
+291860,23,1,1,1,0,BA,Jussiape
+291860,46,1,1,1,0,BA,Jussiape
+291950,22,1,1,1,0,BA,Livramento de Nossa Senhora
+291950,23,1,1,1,0,BA,Livramento de Nossa Senhora
+291955,22,1,1,1,0,BA,Luís Eduardo Magalhães
+291980,22,1,1,1,0,BA,Macaúbas
+291980,23,1,1,1,0,BA,Macaúbas
+292010,23,1,1,1,0,BA,Mairi
+292010,46,1,1,1,0,BA,Mairi
+292050,23,1,1,1,0,BA,Maracás
+292050,46,1,1,1,0,BA,Maracás
+292060,22,1,1,1,0,BA,Maragogipe
+292100,22,1,1,2,0,BA,Mata de São João
+292100,23,1,1,2,0,BA,Mata de São João
+292110,23,1,1,1,0,BA,Medeiros Neto
+292110,46,1,1,1,0,BA,Medeiros Neto
+292120,23,1,1,1,0,BA,Miguel Calmon
+292120,46,1,1,1,0,BA,Miguel Calmon
+292170,46,1,1,1,0,BA,Morro do Chapéu
+292200,22,1,1,1,0,BA,Mucuri
+292200,23,1,1,1,0,BA,Mucuri
+292210,46,1,1,1,0,BA,Mundo Novo
+292300,22,1,1,1,0,BA,Nova Viçosa
+292300,23,1,1,1,0,BA,Nova Viçosa
+292310,23,1,1,1,0,BA,Olindina
+292310,46,1,1,1,0,BA,Olindina
+292320,46,1,1,1,0,BA,Oliveira dos Brejinhos
+292360,23,1,1,1,0,BA,Paramirim
+292360,46,1,1,1,0,BA,Paramirim
+292370,23,1,1,1,0,BA,Paratinga
+292370,46,1,1,1,0,BA,Paratinga
+292440,23,1,1,1,0,BA,Pilão Arcado
+292440,46,1,1,1,0,BA,Pilão Arcado
+292510,22,1,1,1,0,BA,Poções
+292510,23,1,1,1,0,BA,Poções
+292520,23,1,1,1,0,BA,Pojuca
+292520,46,1,1,1,0,BA,Pojuca
+292530,22,2,2,2,0,BA,Porto Seguro
+292530,23,1,1,1,0,BA,Porto Seguro
+292550,23,1,1,1,0,BA,Prado
+292550,46,1,1,1,0,BA,Prado
+292595,23,1,1,1,0,BA,Rafael Jambeiro
+292595,46,1,1,1,0,BA,Rafael Jambeiro
+292600,22,1,1,1,0,BA,Remanso
+292600,23,1,1,1,0,BA,Remanso
+292640,23,1,1,1,0,BA,Riacho de Santana
+292640,46,1,1,1,0,BA,Riacho de Santana
+292660,22,1,1,1,0,BA,Ribeira do Pombal
+292660,23,1,1,1,0,BA,Ribeira do Pombal
+292740,22,9,24,28,15,BA,Salvador
+292740,23,1,3,5,2,BA,Salvador
+292760,77,1,1,1,0,BA,Santa Brígida
+292770,46,1,1,1,0,BA,Santa Cruz Cabrália
+292810,23,1,1,1,0,BA,Santa Maria da Vitória
+292810,46,1,1,1,0,BA,Santa Maria da Vitória
+292840,23,1,1,1,0,BA,Santa Rita de Cássia
+292840,46,1,1,1,0,BA,Santa Rita de Cássia
+292860,22,1,1,1,0,BA,Santo Amaro
+292860,23,1,1,1,0,BA,Santo Amaro
+292870,22,1,1,1,0,BA,Santo Antônio de Jesus
+292870,23,1,1,1,0,BA,Santo Antônio de Jesus
+292880,22,1,1,1,0,BA,Santo Estêvão
+292880,23,1,1,1,0,BA,Santo Estêvão
+292910,23,1,1,1,0,BA,São Felipe
+292910,46,1,1,1,0,BA,São Felipe
+292950,22,1,1,1,0,BA,São Sebastião do Passé
+292950,23,1,1,1,0,BA,São Sebastião do Passé
+293010,22,1,1,1,0,BA,Senhor do Bonfim
+293010,23,1,1,1,0,BA,Senhor do Bonfim
+293015,23,1,1,1,0,BA,Serra do Ramalho
+293015,46,1,1,1,0,BA,Serra do Ramalho
+293050,22,1,1,1,0,BA,Serrinha
+293050,23,1,1,1,0,BA,Serrinha
+293070,22,1,1,1,0,BA,Simões Filho
+293070,23,1,1,1,0,BA,Simões Filho
+293135,22,2,2,2,0,BA,Teixeira de Freitas
+293135,23,1,1,1,0,BA,Teixeira de Freitas
+293150,23,1,1,1,0,BA,Teofilândia
+293150,46,1,1,1,0,BA,Teofilândia
+293190,22,1,1,1,0,BA,Tucano
+293190,23,1,1,1,0,BA,Tucano
+293230,23,1,1,1,0,BA,Ubatã
+293230,46,1,1,1,0,BA,Ubatã
+293250,23,1,1,1,0,BA,Una
+293250,46,1,1,1,0,BA,Una
+293270,23,1,0,0,-1,BA,Uruçuca
+293270,46,1,0,0,-1,BA,Uruçuca
+293290,22,1,1,1,0,BA,Valença
+293290,23,1,1,1,0,BA,Valença
+293320,22,1,1,1,0,BA,Vera Cruz
+293320,23,1,1,1,0,BA,Vera Cruz
+293360,22,1,1,1,0,BA,Xique-Xique
+310160,22,1,1,1,0,MG,Alfenas
+310160,23,1,1,1,0,MG,Alfenas
+310170,22,1,1,1,0,MG,Almenara
+310300,77,1,1,1,0,MG,Antônio Dias
+310340,23,1,1,1,0,MG,Araçuaí
+310340,46,1,1,1,0,MG,Araçuaí
+310350,22,1,1,1,0,MG,Araguari
+310350,23,1,1,1,0,MG,Araguari
+310560,22,1,1,1,0,MG,Barbacena
+310560,23,1,1,1,0,MG,Barbacena
+310590,23,1,1,1,0,MG,Barroso
+310590,46,1,1,1,0,MG,Barroso
+310620,22,24,23,23,-1,MG,Belo Horizonte
+310620,23,8,8,11,0,MG,Belo Horizonte
+310670,22,4,5,5,1,MG,Betim
+310670,23,2,2,2,0,MG,Betim
+310710,22,1,1,1,0,MG,Boa Esperança
+310710,23,1,1,1,0,MG,Boa Esperança
+310730,22,1,1,1,0,MG,Bocaiúva
+310730,23,1,1,1,0,MG,Bocaiúva
+310740,22,1,1,1,0,MG,Bom Despacho
+310740,23,1,1,1,0,MG,Bom Despacho
+310900,22,1,1,1,0,MG,Brumadinho
+310900,23,1,1,1,0,MG,Brumadinho
+310940,23,1,1,1,0,MG,Buritizeiro
+310940,46,1,1,1,0,MG,Buritizeiro
+311000,22,1,1,1,0,MG,Caeté
+311000,23,1,1,1,0,MG,Caeté
+311100,23,1,1,1,0,MG,Campestre
+311100,46,1,1,1,0,MG,Campestre
+311120,22,1,1,1,0,MG,Campo Belo
+311120,23,1,1,1,0,MG,Campo Belo
+311170,23,1,1,1,0,MG,Canaã
+311170,46,1,1,1,0,MG,Canaã
+311200,23,1,1,1,0,MG,Candeias
+311200,46,1,1,1,0,MG,Candeias
+311230,23,1,1,1,0,MG,Capelinha
+311230,46,1,1,1,0,MG,Capelinha
+311340,22,1,1,1,0,MG,Caratinga
+311340,23,1,1,1,0,MG,Caratinga
+311660,46,1,1,1,0,MG,Cláudio
+311800,22,1,1,1,0,MG,Congonhas
+311800,23,1,1,1,0,MG,Congonhas
+311860,22,7,7,7,0,MG,Contagem
+311860,23,3,3,3,0,MG,Contagem
+311880,23,1,1,1,0,MG,Coração de Jesus
+311880,46,1,1,1,0,MG,Coração de Jesus
+311930,23,1,1,1,0,MG,Coromandel
+311930,46,1,1,1,0,MG,Coromandel
+311940,22,1,1,1,0,MG,Coronel Fabriciano
+312100,23,1,1,1,0,MG,Datas
+312100,46,1,1,1,0,MG,Datas
+312160,22,1,1,1,0,MG,Diamantina
+312230,22,2,2,2,0,MG,Divinópolis
+312230,23,1,1,1,0,MG,Divinópolis
+312430,23,1,1,1,0,MG,Espinosa
+312430,46,1,1,1,0,MG,Espinosa
+312510,23,1,1,1,0,MG,Extrema
+312510,46,1,1,1,0,MG,Extrema
+312670,23,1,1,1,0,MG,Francisco Sá
+312670,46,1,1,1,0,MG,Francisco Sá
+312770,22,3,3,3,0,MG,Governador Valadares
+312770,23,1,1,1,0,MG,Governador Valadares
+312780,23,1,1,1,0,MG,Grão Mogol
+312780,46,1,1,1,0,MG,Grão Mogol
+312980,22,2,2,2,0,MG,Ibirité
+312980,23,1,1,1,0,MG,Ibirité
+313130,22,3,3,3,0,MG,Ipatinga
+313130,23,1,1,1,0,MG,Ipatinga
+313150,77,1,1,1,0,MG,Ipuiúna
+313240,22,1,1,1,0,MG,Itajubá
+313250,46,1,1,1,0,MG,Itamarandiba
+313270,23,1,1,1,0,MG,Itambacuri
+313270,46,1,1,1,0,MG,Itambacuri
+313330,23,1,1,1,0,MG,Itaobim
+313330,46,1,1,1,0,MG,Itaobim
+313380,22,1,1,1,0,MG,Itaúna
+313420,22,1,1,1,0,MG,Ituiutaba
+313420,23,1,1,1,0,MG,Ituiutaba
+313505,23,1,1,1,0,MG,Jaíba
+313505,46,1,1,1,0,MG,Jaíba
+313510,22,1,1,1,0,MG,Janaúba
+313580,23,1,1,1,0,MG,Jequitinhonha
+313580,46,1,1,1,0,MG,Jequitinhonha
+313670,22,6,6,6,0,MG,Juiz de Fora
+313670,23,2,2,2,0,MG,Juiz de Fora
+313760,22,1,1,1,0,MG,Lagoa Santa
+313760,23,1,1,1,0,MG,Lagoa Santa
+313900,22,1,1,1,0,MG,Machado
+313900,23,1,1,1,0,MG,Machado
+313940,22,1,1,1,0,MG,Manhuaçu
+313940,23,1,1,1,0,MG,Manhuaçu
+314070,23,1,1,1,0,MG,Mateus Leme
+314070,46,1,1,1,0,MG,Mateus Leme
+314140,23,1,1,1,0,MG,Medina
+314140,46,1,1,1,0,MG,Medina
+314180,23,1,1,1,0,MG,Minas Novas
+314180,46,1,1,1,0,MG,Minas Novas
+314290,46,1,1,1,0,MG,Monte Azul
+314310,22,1,1,1,0,MG,Monte Carmelo
+314330,22,4,4,4,0,MG,Montes Claros
+314330,23,1,1,1,0,MG,Montes Claros
+314390,22,1,1,1,0,MG,Muriaé
+314390,23,1,1,1,0,MG,Muriaé
+314480,22,1,1,1,0,MG,Nova Lima
+314480,23,1,1,1,0,MG,Nova Lima
+314560,22,1,1,1,0,MG,Oliveira
+314710,22,1,2,2,1,MG,Pará de Minas
+314710,23,1,1,1,0,MG,Pará de Minas
+314790,22,1,1,1,0,MG,Passos
+314790,23,1,1,1,0,MG,Passos
+314800,22,2,2,2,0,MG,Patos de Minas
+314800,23,1,1,1,0,MG,Patos de Minas
+314810,22,1,1,1,0,MG,Patrocínio
+314810,23,1,1,1,0,MG,Patrocínio
+314930,22,1,1,1,0,MG,Pedro Leopoldo
+314930,23,1,1,1,0,MG,Pedro Leopoldo
+315120,22,1,1,1,0,MG,Pirapora
+315120,23,1,1,1,0,MG,Pirapora
+315140,46,1,1,1,0,MG,Pitangui
+315170,77,1,1,1,0,MG,Poço Fundo
+315180,22,2,2,2,0,MG,Poços de Caldas
+315180,23,1,1,1,0,MG,Poços de Caldas
+315220,23,1,1,1,0,MG,Porteirinha
+315220,46,1,1,1,0,MG,Porteirinha
+315280,23,1,1,1,0,MG,Prata
+315280,46,1,1,1,0,MG,Prata
+315400,23,1,1,1,0,MG,Raul Soares
+315400,46,1,1,1,0,MG,Raul Soares
+315460,22,3,3,3,0,MG,Ribeirão das Neves
+315460,23,1,1,2,0,MG,Ribeirão das Neves
+315560,23,1,1,1,0,MG,Rio Pardo de Minas
+315560,46,1,1,1,0,MG,Rio Pardo de Minas
+315670,22,1,1,1,0,MG,Sabará
+315670,23,1,1,1,0,MG,Sabará
+315700,22,1,1,1,0,MG,Salinas
+315700,23,1,1,1,0,MG,Salinas
+315780,22,2,2,2,0,MG,Santa Luzia
+315780,23,1,1,1,0,MG,Santa Luzia
+315960,22,1,1,1,0,MG,Santa Rita do Sapucaí
+315960,23,1,1,1,0,MG,Santa Rita do Sapucaí
+315980,46,1,1,1,0,MG,Santa Vitória
+315990,46,1,1,1,0,MG,Santo Antônio do Amparo
+316040,23,1,1,1,0,MG,Santo Antônio do Monte
+316040,46,1,1,1,0,MG,Santo Antônio do Monte
+316270,23,1,1,1,0,MG,São João do Paraíso
+316270,46,1,1,1,0,MG,São João do Paraíso
+316370,22,1,1,1,0,MG,São Lourenço
+316370,23,1,1,1,0,MG,São Lourenço
+316553,23,1,1,1,0,MG,Sarzedo
+316553,46,1,1,1,0,MG,Sarzedo
+316710,46,1,1,1,0,MG,Serro
+316800,23,1,1,1,0,MG,Taiobeiras
+316800,46,1,1,1,0,MG,Taiobeiras
+316850,23,1,1,1,0,MG,Teixeiras
+316850,46,1,1,1,0,MG,Teixeiras
+316860,22,1,2,2,1,MG,Teófilo Otoni
+316860,23,1,1,1,0,MG,Teófilo Otoni
+316870,22,1,1,1,0,MG,Timóteo
+316870,23,1,1,1,0,MG,Timóteo
+316940,22,1,1,1,0,MG,Três Pontas
+316960,23,1,1,1,0,MG,Tupaciguara
+316960,46,1,1,1,0,MG,Tupaciguara
+317010,22,3,3,3,0,MG,Uberaba
+317010,23,1,1,1,0,MG,Uberaba
+317020,22,7,7,7,0,MG,Uberlândia
+317020,23,3,3,3,0,MG,Uberlândia
+317070,22,1,1,1,0,MG,Varginha
+317070,23,1,1,1,0,MG,Varginha
+317080,23,1,1,1,0,MG,Várzea da Palma
+317080,46,1,1,1,0,MG,Várzea da Palma
+317120,22,1,1,1,0,MG,Vespasiano
+317120,23,1,1,1,0,MG,Vespasiano
+317130,22,1,1,1,0,MG,Viçosa
+317130,23,1,1,1,0,MG,Viçosa
+320490,22,1,1,1,0,ES,São Mateus
+320490,23,1,1,1,0,ES,São Mateus
+320520,22,3,3,4,0,ES,Vila Velha
+320520,23,1,1,1,0,ES,Vila Velha
+330010,22,2,2,2,0,RJ,Angra dos Reis
+330010,23,1,1,1,0,RJ,Angra dos Reis
+330040,22,2,2,2,0,RJ,Barra Mansa
+330040,23,1,1,1,0,RJ,Barra Mansa
+330045,22,4,4,4,0,RJ,Belford Roxo
+330045,23,2,2,2,0,RJ,Belford Roxo
+330070,22,2,3,3,1,RJ,Cabo Frio
+330070,23,1,1,1,0,RJ,Cabo Frio
+330095,77,1,0,0,-1,RJ,Comendador Levy Gasparian
+330100,22,4,4,4,0,RJ,Campos dos Goytacazes
+330100,23,2,2,2,0,RJ,Campos dos Goytacazes
+330170,22,2,2,2,0,RJ,Duque de Caxias
+330170,23,1,1,1,0,RJ,Duque de Caxias
+330185,22,1,1,1,0,RJ,Guapimirim
+330190,22,2,3,3,1,RJ,Itaboraí
+330190,23,1,1,1,0,RJ,Itaboraí
+330200,22,1,1,1,0,RJ,Itaguaí
+330200,23,1,1,1,0,RJ,Itaguaí
+330220,22,1,1,1,0,RJ,Itaperuna
+330220,23,1,1,1,0,RJ,Itaperuna
+330225,23,1,1,1,0,RJ,Itatiaia
+330225,46,1,1,1,0,RJ,Itatiaia
+330227,22,1,1,1,0,RJ,Japeri
+330227,23,1,1,1,0,RJ,Japeri
+330240,22,1,1,1,0,RJ,Macaé
+330240,23,1,2,2,1,RJ,Macaé
+330250,22,2,2,2,0,RJ,Magé
+330250,23,1,1,1,0,RJ,Magé
+330270,22,2,3,3,1,RJ,Maricá
+330270,23,1,1,1,0,RJ,Maricá
+330285,22,2,2,2,0,RJ,Mesquita
+330285,23,1,1,1,0,RJ,Mesquita
+330320,22,1,1,1,0,RJ,Nilópolis
+330320,23,1,1,1,0,RJ,Nilópolis
+330340,22,1,1,1,0,RJ,Nova Friburgo
+330340,23,1,1,1,0,RJ,Nova Friburgo
+330350,22,8,8,8,0,RJ,Nova Iguaçu
+330350,23,3,3,3,0,RJ,Nova Iguaçu
+330360,22,1,1,1,0,RJ,Paracambi
+330360,23,1,1,1,0,RJ,Paracambi
+330370,22,1,1,1,0,RJ,Paraíba do Sul
+330380,22,1,1,1,0,RJ,Paraty
+330390,22,3,3,3,0,RJ,Petrópolis
+330390,23,1,1,1,0,RJ,Petrópolis
+330395,23,1,1,1,0,RJ,Pinheiral
+330395,46,1,1,1,0,RJ,Pinheiral
+330400,23,1,1,1,0,RJ,Piraí
+330400,46,1,1,1,0,RJ,Piraí
+330420,22,1,1,1,0,RJ,Resende
+330420,23,1,1,1,0,RJ,Resende
+330430,22,1,1,1,0,RJ,Rio Bonito
+330430,23,1,1,1,0,RJ,Rio Bonito
+330455,22,16,23,23,7,RJ,Rio de Janeiro
+330455,23,5,8,8,3,RJ,Rio de Janeiro
+330490,22,10,10,10,0,RJ,São Gonçalo
+330490,23,4,4,4,0,RJ,São Gonçalo
+330510,22,5,5,5,0,RJ,São João de Meriti
+330510,23,2,2,2,0,RJ,São João de Meriti
+330520,22,1,3,3,2,RJ,São Pedro da Aldeia
+330520,23,1,1,1,0,RJ,São Pedro da Aldeia
+330555,22,1,1,1,0,RJ,Seropédica
+330555,23,1,1,1,0,RJ,Seropédica
+330560,23,1,1,1,0,RJ,Silva Jardim
+330560,46,1,1,1,0,RJ,Silva Jardim
+330575,46,1,1,1,0,RJ,Tanguá
+330580,22,2,2,2,0,RJ,Teresópolis
+330580,23,1,1,1,0,RJ,Teresópolis
+330600,22,1,1,1,0,RJ,Três Rios
+330600,23,1,1,1,0,RJ,Três Rios
+330610,22,1,1,1,0,RJ,Valença
+330620,23,1,1,1,0,RJ,Vassouras
+330620,46,1,1,1,0,RJ,Vassouras
+330630,22,2,2,2,0,RJ,Volta Redonda
+330630,23,1,1,1,0,RJ,Volta Redonda
+350160,22,2,2,2,0,SP,Americana
+350160,23,1,1,1,0,SP,Americana
+350170,23,1,1,1,0,SP,Américo Brasiliense
+350170,46,1,1,1,0,SP,Américo Brasiliense
+350190,22,1,1,1,0,SP,Amparo
+350210,22,1,0,0,-1,SP,Andradina
+350210,23,1,0,0,-1,SP,Andradina
+350320,22,1,1,1,0,SP,Araraquara
+350330,22,1,1,1,0,SP,Araras
+350330,23,1,1,1,0,SP,Araras
+350390,22,1,1,1,0,SP,Arujá
+350400,22,1,1,1,0,SP,Assis
+350410,22,1,1,1,0,SP,Atibaia
+350410,23,1,1,1,0,SP,Atibaia
+350550,22,1,1,1,0,SP,Barretos
+350550,23,1,1,1,0,SP,Barretos
+350560,23,1,1,1,0,SP,Barrinha
+350560,46,1,1,1,0,SP,Barrinha
+350570,22,3,3,3,0,SP,Barueri
+350570,23,1,1,1,0,SP,Barueri
+350590,22,1,1,1,0,SP,Batatais
+350590,23,1,1,1,0,SP,Batatais
+350600,22,4,4,4,0,SP,Bauru
+350600,23,1,1,1,0,SP,Bauru
+350635,22,1,0,0,-1,SP,Bertioga
+350660,23,1,1,1,0,SP,Biritiba Mirim
+350660,46,1,1,1,0,SP,Biritiba Mirim
+350700,22,1,1,1,0,SP,Boituva
+350700,23,1,1,1,0,SP,Boituva
+350760,22,1,1,1,0,SP,Bragança Paulista
+350760,23,1,1,1,0,SP,Bragança Paulista
+350780,23,1,1,1,0,SP,Brodowski
+350780,46,1,1,1,0,SP,Brodowski
+350840,22,1,1,1,0,SP,Cabreúva
+350840,23,1,1,1,0,SP,Cabreúva
+350850,22,1,1,1,0,SP,Caçapava
+350850,23,1,1,1,0,SP,Caçapava
+350900,22,1,1,1,0,SP,Caieiras
+350900,23,1,1,1,0,SP,Caieiras
+350950,22,7,10,10,3,SP,Campinas
+350950,23,3,5,5,2,SP,Campinas
+351050,22,1,1,1,0,SP,Caraguatatuba
+351060,22,2,2,2,0,SP,Carapicuíba
+351060,23,1,1,1,0,SP,Carapicuíba
+351110,22,1,1,1,0,SP,Catanduva
+351110,23,1,1,1,0,SP,Catanduva
+351280,22,1,1,1,0,SP,Cosmópolis
+351280,23,1,1,1,0,SP,Cosmópolis
+351300,22,2,2,2,0,SP,Cotia
+351340,22,1,1,2,0,SP,Cruzeiro
+351380,22,1,2,2,1,SP,Diadema
+351380,23,1,1,1,0,SP,Diadema
+351500,22,3,3,7,0,SP,Embu das Artes
+351500,23,1,1,3,0,SP,Embu das Artes
+351510,22,1,1,1,0,SP,Embu-Guaçu
+351510,23,1,1,1,0,SP,Embu-Guaçu
+351518,22,1,1,1,0,SP,Espírito Santo do Pinhal
+351518,23,1,1,1,0,SP,Espírito Santo do Pinhal
+351550,22,1,1,1,0,SP,Fernandópolis
+351550,23,1,1,1,0,SP,Fernandópolis
+351570,22,2,2,2,0,SP,Ferraz de Vasconcelos
+351570,23,1,1,1,0,SP,Ferraz de Vasconcelos
+351620,22,1,1,3,0,SP,Franca
+351620,23,1,1,1,0,SP,Franca
+351640,22,1,1,1,0,SP,Franco da Rocha
+351670,22,1,1,1,0,SP,Garça
+351670,23,1,1,1,0,SP,Garça
+351750,46,1,1,1,0,SP,Guapiaçu
+351770,23,1,1,1,0,SP,Guará
+351770,46,1,1,1,0,SP,Guará
+351830,23,1,1,1,0,SP,Guararema
+351830,46,1,1,1,0,SP,Guararema
+351870,22,2,2,2,0,SP,Guarujá
+351870,23,1,1,1,0,SP,Guarujá
+351880,22,3,4,4,1,SP,Guarulhos
+351880,23,1,1,1,0,SP,Guarulhos
+351907,22,2,2,2,0,SP,Hortolândia
+351907,23,1,1,1,0,SP,Hortolândia
+352010,46,1,1,1,0,SP,Igarapava
+352040,46,1,1,1,0,SP,Ilhabela
+352050,22,2,2,2,0,SP,Indaiatuba
+352050,23,1,1,1,0,SP,Indaiatuba
+352100,46,1,1,1,0,SP,Iperó
+352210,22,1,1,1,0,SP,Itanhaém
+352210,23,1,1,1,0,SP,Itanhaém
+352220,22,1,1,1,0,SP,Itapecerica da Serra
+352230,22,1,1,1,0,SP,Itapetininga
+352240,22,1,1,1,0,SP,Itapeva
+352250,22,2,2,2,0,SP,Itapevi
+352310,22,1,1,1,0,SP,Itaquaquecetuba
+352310,23,1,1,1,0,SP,Itaquaquecetuba
+352390,22,2,2,2,0,SP,Itu
+352390,23,1,1,1,0,SP,Itu
+352400,22,1,1,1,0,SP,Itupeva
+352410,22,1,1,1,0,SP,Ituverava
+352410,23,1,1,1,0,SP,Ituverava
+352430,22,1,1,1,0,SP,Jaboticabal
+352440,22,2,2,2,0,SP,Jacareí
+352440,23,1,1,1,0,SP,Jacareí
+352470,22,1,1,1,0,SP,Jaguariúna
+352470,23,1,1,1,0,SP,Jaguariúna
+352510,22,1,1,1,0,SP,Jardinópolis
+352590,22,4,4,4,0,SP,Jundiaí
+352590,23,2,2,2,0,SP,Jundiaí
+352620,46,1,1,1,0,SP,Juquitiba
+352670,22,1,1,1,0,SP,Leme
+352670,23,1,1,1,0,SP,Leme
+352690,22,1,1,1,0,SP,Limeira
+352690,23,1,1,1,0,SP,Limeira
+352710,22,1,1,1,0,SP,Lins
+352730,22,1,1,1,0,SP,Louveira
+352730,23,1,1,1,0,SP,Louveira
+352840,22,1,1,1,0,SP,Mairinque
+352840,23,1,1,1,0,SP,Mairinque
+352850,22,1,1,1,0,SP,Mairiporã
+352850,23,1,1,1,0,SP,Mairiporã
+352900,22,2,2,2,0,SP,Marília
+352900,23,1,1,1,0,SP,Marília
+352940,22,3,3,3,0,SP,Mauá
+352940,23,1,1,1,0,SP,Mauá
+353050,22,1,1,1,0,SP,Mococa
+353050,23,1,1,1,0,SP,Mococa
+353060,22,1,2,2,1,SP,Mogi das Cruzes
+353070,22,1,1,2,0,SP,Mogi Guaçu
+353130,22,1,1,1,0,SP,Monte Alto
+353130,23,1,1,1,0,SP,Monte Alto
+353300,46,1,1,1,0,SP,Nova Granada
+353350,22,1,1,1,0,SP,Novo Horizonte
+353390,22,1,1,1,0,SP,Olímpia
+353390,23,1,1,1,0,SP,Olímpia
+353420,46,1,1,1,0,SP,Orindiúva
+353430,22,1,1,1,0,SP,Orlândia
+353430,23,1,1,1,0,SP,Orlândia
+353470,22,1,1,1,0,SP,Ourinhos
+353470,23,1,1,1,0,SP,Ourinhos
+353520,77,1,1,1,0,SP,Palmeira d'Oeste
+353760,22,1,1,1,0,SP,Peruíbe
+353800,22,1,1,1,0,SP,Pindamonhangaba
+353870,22,4,4,4,0,SP,Piracicaba
+353870,23,1,2,2,1,SP,Piracicaba
+353950,23,1,1,1,0,SP,Pitangueiras
+353950,46,1,1,1,0,SP,Pitangueiras
+354020,22,1,1,1,0,SP,Pontal
+354060,22,1,1,1,0,SP,Porto Feliz
+354100,22,1,1,1,0,SP,Praia Grande
+354220,23,1,1,1,0,SP,Rancharia
+354220,46,1,1,1,0,SP,Rancharia
+354330,22,1,1,1,0,SP,Ribeirão Pires
+354340,22,6,6,6,0,SP,Ribeirão Preto
+354340,23,1,1,1,0,SP,Ribeirão Preto
+354390,22,1,1,1,0,SP,Rio Claro
+354390,23,1,1,1,0,SP,Rio Claro
+354520,22,1,1,1,0,SP,Salto
+354520,23,1,1,1,0,SP,Salto
+354530,22,1,1,1,0,SP,Salto de Pirapora
+354640,22,1,1,1,0,SP,Santa Cruz do Rio Pardo
+354640,23,1,1,1,0,SP,Santa Cruz do Rio Pardo
+354730,22,1,1,2,0,SP,Santana de Parnaíba
+354780,22,7,7,7,0,SP,Santo André
+354780,23,3,3,3,0,SP,Santo André
+354800,46,1,1,1,0,SP,Santo Antônio de Posse
+354850,22,4,4,4,0,SP,Santos
+354850,23,1,1,1,0,SP,Santos
+354870,22,5,5,5,0,SP,São Bernardo do Campo
+354870,23,1,1,1,0,SP,São Bernardo do Campo
+354880,22,2,2,2,0,SP,São Caetano do Sul
+354880,23,1,1,1,0,SP,São Caetano do Sul
+354890,22,2,2,2,0,SP,São Carlos
+354890,23,1,1,1,0,SP,São Carlos
+354910,22,1,1,2,0,SP,São João da Boa Vista
+354940,22,1,1,1,0,SP,São Joaquim da Barra
+354970,22,1,1,1,0,SP,São José do Rio Pardo
+354970,23,1,1,1,0,SP,São José do Rio Pardo
+354980,22,5,6,6,1,SP,São José do Rio Preto
+354980,23,2,2,2,0,SP,São José do Rio Preto
+354995,77,1,1,1,0,SP,São Lourenço da Serra
+355030,22,52,61,62,9,SP,São Paulo
+355030,23,14,24,24,10,SP,São Paulo
+355060,22,1,1,1,0,SP,São Roque
+355100,22,3,3,3,0,SP,São Vicente
+355100,23,1,1,1,0,SP,São Vicente
+355170,22,1,1,1,0,SP,Sertãozinho
+355170,23,1,1,1,0,SP,Sertãozinho
+355210,23,1,1,1,0,SP,Socorro
+355210,46,1,1,1,0,SP,Socorro
+355220,22,5,6,6,1,SP,Sorocaba
+355220,23,1,1,1,0,SP,Sorocaba
+355240,22,1,1,1,0,SP,Sumaré
+355240,23,1,1,1,0,SP,Sumaré
+355250,22,1,1,1,0,SP,Suzano
+355250,23,1,1,1,0,SP,Suzano
+355280,22,2,2,2,0,SP,Taboão da Serra
+355280,23,1,1,1,0,SP,Taboão da Serra
+355370,22,1,1,1,0,SP,Taquaritinga
+355400,22,1,1,1,0,SP,Tatuí
+355400,23,1,1,1,0,SP,Tatuí
+355410,22,1,1,3,0,SP,Taubaté
+355620,22,1,1,1,0,SP,Valinhos
+355620,23,1,1,1,0,SP,Valinhos
+355650,22,1,1,1,0,SP,Várzea Paulista
+355670,22,1,1,1,0,SP,Vinhedo
+355670,23,1,1,1,0,SP,Vinhedo
+355700,22,1,1,1,0,SP,Votorantim
+355710,22,1,1,1,0,SP,Votuporanga
+355710,23,1,1,1,0,SP,Votuporanga
+410110,23,1,1,1,0,PR,Andirá
+410110,46,1,1,1,0,PR,Andirá
+410150,22,1,1,1,0,PR,Arapongas
+410210,23,1,1,1,0,PR,Astorga
+410210,46,1,1,1,0,PR,Astorga
+410370,22,1,1,1,0,PR,Cambé
+410430,22,1,1,1,0,PR,Campo Mourão
+410450,46,1,1,1,0,PR,Capanema
+410480,22,3,4,4,1,PR,Cascavel
+410480,23,1,1,1,0,PR,Cascavel
+410540,46,1,1,1,0,PR,Chopinzinho
+410630,46,1,1,1,0,PR,Corbélia
+410650,46,1,0,1,-1,PR,Coronel Vivida
+410690,22,18,18,18,0,PR,Curitiba
+410690,23,4,4,4,0,PR,Curitiba
+410765,22,1,1,1,0,PR,Fazenda Rio Grande
+410830,22,3,3,3,0,PR,Foz do Iguaçu
+410830,23,1,1,1,0,PR,Foz do Iguaçu
+410840,22,1,1,1,0,PR,Francisco Beltrão
+410860,23,1,1,1,0,PR,Goioerê
+410860,46,1,1,1,0,PR,Goioerê
+410940,22,2,2,2,0,PR,Guarapuava
+410940,23,1,1,1,0,PR,Guarapuava
+411370,22,1,3,3,2,PR,Londrina
+411370,23,1,1,2,0,PR,Londrina
+411460,22,1,1,1,0,PR,Marechal Cândido Rondon
+411460,23,1,1,1,0,PR,Marechal Cândido Rondon
+411520,22,1,2,2,1,PR,Maringá
+411520,23,1,1,1,0,PR,Maringá
+411770,46,1,1,1,0,PR,Palmeira
+411790,23,1,1,1,0,PR,Palotina
+411790,46,1,1,1,0,PR,Palotina
+411840,22,1,1,1,0,PR,Paranavaí
+412090,46,1,1,1,0,PR,Quedas do Iguaçu
+412405,23,1,1,1,0,PR,Santa Terezinha de Itaipu
+412405,46,1,1,1,0,PR,Santa Terezinha de Itaipu
+412440,23,1,1,1,0,PR,Santo Antônio do Sudoeste
+412440,46,1,1,1,0,PR,Santo Antônio do Sudoeste
+412550,22,2,2,2,0,PR,São José dos Pinhais
+412550,23,1,2,2,1,PR,São José dos Pinhais
+412665,77,1,1,1,0,PR,Sulina
+412770,22,1,1,1,0,PR,Toledo
+412770,23,1,1,1,0,PR,Toledo
+412800,23,1,1,1,0,PR,Ubiratã
+412800,46,1,1,1,0,PR,Ubiratã
+420140,22,1,1,1,0,SC,Araranguá
+420230,22,1,1,1,0,SC,Biguaçu
+420240,22,3,3,3,0,SC,Blumenau
+420240,23,1,1,1,0,SC,Blumenau
+420280,23,1,1,1,0,SC,Braço do Norte
+420280,46,1,1,1,0,SC,Braço do Norte
+420290,22,1,1,1,0,SC,Brusque
+420290,23,1,1,1,0,SC,Brusque
+420395,46,1,1,1,0,SC,Capivari de Baixo
+420420,22,2,2,2,0,SC,Chapecó
+420420,23,1,1,1,0,SC,Chapecó
+420460,22,1,2,2,1,SC,Criciúma
+420460,23,1,1,1,0,SC,Criciúma
+420590,22,1,1,1,0,SC,Gaspar
+420700,22,1,1,1,0,SC,Içara
+420700,23,1,1,1,0,SC,Içara
+420750,22,1,0,0,-1,SC,Indaial
+420830,22,1,1,1,0,SC,Itapema
+420880,23,1,1,1,0,SC,Jaguaruna
+420880,46,1,1,1,0,SC,Jaguaruna
+420890,22,1,1,1,0,SC,Jaraguá do Sul
+420910,22,2,4,4,2,SC,Joinville
+420910,23,1,1,1,0,SC,Joinville
+420930,22,2,2,2,0,SC,Lages
+420930,23,1,1,1,0,SC,Lages
+421050,46,1,1,1,0,SC,Maravilha
+421170,46,1,1,1,0,SC,Orleans
+421320,46,1,1,1,0,SC,Pomerode
+421570,46,1,1,1,0,SC,Santo Amaro da Imperatriz
+421770,46,1,1,1,0,SC,Sombrio
+421820,22,1,1,1,0,SC,Timbó
+421915,77,1,1,1,0,SC,Vargem
+421930,22,1,1,1,0,SC,Videira
+421950,22,1,1,1,0,SC,Xanxerê
+430087,77,1,1,1,0,RS,Araricá
+430160,22,1,1,1,0,RS,Bagé
+430210,22,1,1,1,0,RS,Bento Gonçalves
+430210,23,1,1,1,0,RS,Bento Gonçalves
+430390,22,1,1,1,0,RS,Campo Bom
+430390,23,1,1,1,0,RS,Campo Bom
+430440,22,1,0,0,-1,RS,Canela
+430463,22,1,1,1,0,RS,Capão da Canoa
+430466,46,1,1,1,0,RS,Capão do Leão
+430510,22,1,1,1,0,RS,Caxias do Sul
+430510,23,1,1,1,0,RS,Caxias do Sul
+430535,46,1,1,1,0,RS,Charqueadas
+430597,77,1,0,0,-1,RS,Coxilha
+430660,46,1,1,1,0,RS,Dom Pedrito
+430700,22,1,1,1,0,RS,Erechim
+430750,46,1,1,1,0,RS,Espumoso
+430760,22,1,1,1,0,RS,Estância Velha
+430760,23,1,1,1,0,RS,Estância Velha
+430770,22,1,1,1,0,RS,Esteio
+430930,22,1,1,1,0,RS,Guaíba
+430940,23,1,1,1,0,RS,Guaporé
+430940,46,1,1,1,0,RS,Guaporé
+431033,46,1,1,1,0,RS,Imbé
+431240,22,1,1,1,0,RS,Montenegro
+431240,23,1,1,1,0,RS,Montenegro
+431337,46,1,1,1,0,RS,Nova Santa Rita
+431340,22,2,2,2,0,RS,Novo Hamburgo
+431340,23,1,1,1,0,RS,Novo Hamburgo
+431405,22,1,1,1,0,RS,Parobé
+431440,22,3,4,4,1,RS,Pelotas
+431440,23,1,2,2,1,RS,Pelotas
+431450,46,1,1,1,0,RS,Pinheiro Machado
+431490,22,18,18,18,0,RS,Porto Alegre
+431490,23,3,3,3,0,RS,Porto Alegre
+431530,46,1,1,1,0,RS,Quaraí
+431570,46,1,1,1,0,RS,Rio Pardo
+431680,22,1,1,1,0,RS,Santa Cruz do Sul
+431680,23,1,1,1,0,RS,Santa Cruz do Sul
+431720,22,1,1,1,0,RS,Santa Rosa
+431760,22,1,1,1,0,RS,Santo Antônio da Patrulha
+431800,22,1,1,1,0,RS,São Borja
+431850,46,1,1,1,0,RS,São José do Norte
+431870,22,1,1,2,0,RS,São Leopoldo
+431950,46,1,1,1,0,RS,São Sebastião do Caí
+432000,22,1,1,1,0,RS,Sapucaia do Sul
+432120,22,1,1,1,0,RS,Taquara
+432160,22,1,1,1,0,RS,Tramandaí
+432260,22,1,1,1,0,RS,Venâncio Aires
+432300,22,1,1,1,0,RS,Viamão
+432300,23,1,1,1,0,RS,Viamão
+500070,23,1,1,1,0,MS,Anastácio
+500070,46,1,1,1,0,MS,Anastácio
+500110,22,1,1,1,0,MS,Aquidauana
+500110,23,1,1,1,0,MS,Aquidauana
+500270,22,5,5,5,0,MS,Campo Grande
+500270,23,1,3,3,2,MS,Campo Grande
+500320,22,1,1,1,0,MS,Corumbá
+500320,23,1,1,1,0,MS,Corumbá
+500330,23,1,1,1,0,MS,Coxim
+500330,46,1,1,1,0,MS,Coxim
+500370,22,1,1,1,0,MS,Dourados
+500570,22,1,1,1,0,MS,Naviraí
+500660,22,1,1,1,0,MS,Ponta Porã
+500769,23,1,1,1,0,MS,São Gabriel do Oeste
+500769,46,1,1,1,0,MS,São Gabriel do Oeste
+500830,22,1,1,1,0,MS,Três Lagoas
+500830,23,1,1,1,0,MS,Três Lagoas
+510025,22,1,1,1,0,MT,Alta Floresta
+510180,22,1,1,1,0,MT,Barra do Garças
+510180,23,1,1,1,0,MT,Barra do Garças
+510267,23,1,1,1,0,MT,Campo Verde
+510267,46,1,1,1,0,MT,Campo Verde
+510340,22,3,6,6,3,MT,Cuiabá
+510350,46,1,1,1,0,MT,Diamantino
+510630,23,1,1,1,0,MT,Paranatinga
+510630,46,1,1,1,0,MT,Paranatinga
+510704,22,1,1,1,0,MT,Primavera do Leste
+510704,23,1,1,1,0,MT,Primavera do Leste
+510760,22,1,1,1,0,MT,Rondonópolis
+510760,23,1,1,1,0,MT,Rondonópolis
+510840,22,1,2,2,1,MT,Várzea Grande
+510840,23,1,2,2,1,MT,Várzea Grande
+520010,23,1,1,1,0,GO,Abadiânia
+520010,46,1,1,1,0,GO,Abadiânia
+520013,23,1,1,1,0,GO,Acreúna
+520013,46,1,1,1,0,GO,Acreúna
+520025,22,2,2,2,0,GO,Águas Lindas de Goiás
+520025,23,1,1,1,0,GO,Águas Lindas de Goiás
+520030,23,1,1,1,0,GO,Alexânia
+520030,46,1,1,1,0,GO,Alexânia
+520130,23,1,1,1,0,GO,Anicuns
+520130,46,1,1,1,0,GO,Anicuns
+520140,22,3,3,3,0,GO,Aparecida de Goiânia
+520140,23,1,1,1,0,GO,Aparecida de Goiânia
+520170,23,1,1,1,0,GO,Aragarças
+520170,46,1,1,1,0,GO,Aragarças
+520330,23,1,1,1,0,GO,Bela Vista de Goiás
+520330,46,1,1,1,0,GO,Bela Vista de Goiás
+520350,23,1,1,1,0,GO,Bom Jesus de Goiás
+520350,46,1,1,1,0,GO,Bom Jesus de Goiás
+520450,22,1,1,1,0,GO,Caldas Novas
+520450,23,1,1,1,0,GO,Caldas Novas
+520470,77,1,1,1,0,GO,Campinorte
+520540,23,1,1,1,0,GO,Ceres
+520540,46,1,1,1,0,GO,Ceres
+520545,23,1,1,1,0,GO,Cezarina
+520545,46,1,1,1,0,GO,Cezarina
+520551,23,1,1,1,0,GO,Cocalzinho de Goiás
+520551,46,1,1,1,0,GO,Cocalzinho de Goiás
+520620,22,1,1,1,0,GO,Cristalina
+520620,23,1,1,1,0,GO,Cristalina
+520735,23,1,1,1,0,GO,Edealina
+520735,46,1,1,1,0,GO,Edealina
+520790,23,1,1,1,0,GO,Flores de Goiás
+520790,46,1,1,1,0,GO,Flores de Goiás
+520800,22,1,1,1,0,GO,Formosa
+520800,23,1,1,1,0,GO,Formosa
+520860,22,1,1,1,0,GO,Goianésia
+520860,23,1,1,1,0,GO,Goianésia
+520870,22,1,8,13,7,GO,Goiânia
+520870,23,1,5,7,4,GO,Goiânia
+520880,22,1,1,1,0,GO,Goianira
+520880,23,1,1,1,0,GO,Goianira
+520890,23,1,1,1,0,GO,Goiás
+520890,46,1,1,1,0,GO,Goiás
+520910,23,1,1,1,0,GO,Goiatuba
+520910,46,1,1,1,0,GO,Goiatuba
+520920,23,1,1,1,0,GO,Guapó
+520920,46,1,1,1,0,GO,Guapó
+520970,46,1,1,1,0,GO,Hidrolândia
+520995,23,1,1,1,0,GO,Indiara
+520995,46,1,1,1,0,GO,Indiara
+521000,22,1,1,1,0,GO,Inhumas
+521000,23,1,1,1,0,GO,Inhumas
+521010,23,1,1,1,0,GO,Ipameri
+521010,46,1,1,1,0,GO,Ipameri
+521040,22,1,1,1,0,GO,Itaberaí
+521040,23,1,1,1,0,GO,Itaberaí
+521090,23,1,1,1,0,GO,Itapaci
+521090,46,1,1,1,0,GO,Itapaci
+521120,23,1,1,1,0,GO,Itapuranga
+521120,46,1,1,1,0,GO,Itapuranga
+521150,22,1,1,1,0,GO,Itumbiara
+521180,22,1,1,1,0,GO,Jaraguá
+521190,22,1,1,1,0,GO,Jataí
+521190,23,1,1,1,0,GO,Jataí
+521250,22,2,2,2,0,GO,Luziânia
+521250,23,1,1,1,0,GO,Luziânia
+521308,46,1,1,1,0,GO,Minaçu
+521310,22,1,1,1,0,GO,Mineiros
+521310,23,1,1,1,0,GO,Mineiros
+521380,22,1,1,1,0,GO,Morrinhos
+521380,23,1,1,1,0,GO,Morrinhos
+521450,23,1,1,1,0,GO,Nerópolis
+521450,46,1,1,1,0,GO,Nerópolis
+521460,22,1,1,1,0,GO,Niquelândia
+521523,22,1,2,2,1,GO,Novo Gama
+521523,23,1,1,1,0,GO,Novo Gama
+521525,77,1,0,0,-1,GO,Novo Planalto
+521560,23,1,1,1,0,GO,Padre Bernardo
+521560,46,1,1,1,0,GO,Padre Bernardo
+521570,23,1,1,1,0,GO,Palmeiras de Goiás
+521570,46,1,1,1,0,GO,Palmeiras de Goiás
+521710,23,1,1,1,0,GO,Piracanjuba
+521710,46,1,1,1,0,GO,Piracanjuba
+521730,23,1,1,1,0,GO,Pirenópolis
+521730,46,1,1,1,0,GO,Pirenópolis
+521740,23,1,1,1,0,GO,Pires do Rio
+521740,46,1,1,1,0,GO,Pires do Rio
+521760,22,1,1,1,0,GO,Planaltina
+521760,23,1,1,1,0,GO,Planaltina
+521800,22,1,1,1,0,GO,Porangatu
+521830,46,1,1,1,0,GO,Posse
+521850,22,1,1,1,0,GO,Quirinópolis
+521850,23,1,1,1,0,GO,Quirinópolis
+521880,22,2,3,3,1,GO,Rio Verde
+521880,23,1,1,1,0,GO,Rio Verde
+521890,23,1,1,1,0,GO,Rubiataba
+521890,46,1,1,1,0,GO,Rubiataba
+521930,23,1,1,1,0,GO,Santa Helena de Goiás
+521930,46,1,1,1,0,GO,Santa Helena de Goiás
+522000,23,1,1,1,0,GO,São João d'Aliança
+522000,46,1,1,1,0,GO,São João d'Aliança
+522010,23,1,1,1,0,GO,São Luís de Montes Belos
+522010,46,1,1,1,0,GO,São Luís de Montes Belos
+522020,23,1,1,1,0,GO,São Miguel do Araguaia
+522020,46,1,1,1,0,GO,São Miguel do Araguaia
+522040,23,1,1,1,0,GO,São Simão
+522040,46,1,1,1,0,GO,São Simão
+522045,22,1,1,1,0,GO,Senador Canedo
+522045,23,1,1,1,0,GO,Senador Canedo
+522060,46,1,1,1,0,GO,Silvânia
+522140,22,1,1,1,0,GO,Trindade
+522140,23,1,1,1,0,GO,Trindade
+522160,22,1,1,1,0,GO,Uruaçu
+522160,23,1,1,1,0,GO,Uruaçu
+522185,22,2,2,2,0,GO,Valparaíso de Goiás
+522185,23,1,1,1,0,GO,Valparaíso de Goiás
+530010,22,16,18,18,2,DF,Brasília
+530010,23,6,10,10,4,DF,Brasília
+110037,23,0,1,1,1,RO,Alto Alegre dos Parecis
+110040,23,0,1,1,1,RO,Alto Paraíso
+110040,46,0,1,1,1,RO,Alto Paraíso
+110045,23,0,1,1,1,RO,Buritis
+110045,46,0,1,1,1,RO,Buritis
+120040,23,0,1,1,1,AC,Rio Branco
+130120,22,0,1,1,1,AM,Coari
+130120,23,0,1,1,1,AM,Coari
+130390,46,0,1,1,1,AM,São Paulo de Olivença
+130390,77,0,0,1,0,AM,São Paulo de Olivença
+140010,22,0,2,2,2,RR,Boa Vista
+150020,23,0,1,1,1,PA,Acará
+150157,77,0,1,1,1,PA,Bom Jesus do Tocantins
+150215,22,0,1,1,1,PA,Canaã dos Carajás
+150215,23,0,1,1,1,PA,Canaã dos Carajás
+150330,22,0,1,1,1,PA,Igarapé-Miri
+150330,23,0,1,1,1,PA,Igarapé-Miri
+150350,23,0,1,1,1,PA,Irituia
+150350,46,0,1,1,1,PA,Irituia
+150400,23,0,1,1,1,PA,Limoeiro do Ajuru
+150400,46,0,1,1,1,PA,Limoeiro do Ajuru
+150510,22,0,1,1,1,PA,Óbidos
+150655,23,0,1,1,1,PA,Santa Luzia do Pará
+150655,46,0,1,1,1,PA,Santa Luzia do Pará
+150660,23,0,1,1,1,PA,Santa Maria do Pará
+150780,23,0,1,1,1,PA,Senador José Porfírio
+150780,46,0,1,1,1,PA,Senador José Porfírio
+150805,23,0,1,1,1,PA,Trairão
+172010,46,0,1,1,1,TO,São Bento do Tocantins
+210120,22,0,2,2,2,MA,Bacabal
+210160,22,0,1,1,1,MA,Barra do Corda
+210215,77,0,1,1,1,MA,Brejo de Areia
+210255,77,0,1,1,1,MA,Campestre do Maranhão
+210275,77,0,1,1,1,MA,Capinzal do Norte
+210360,22,0,1,1,1,MA,Coroatá
+210360,23,0,1,1,1,MA,Coroatá
+210520,77,0,1,1,1,MA,Igarapé Grande
+210550,23,0,1,1,1,MA,João Lisboa
+210600,77,0,1,1,1,MA,Lima Campos
+210660,23,0,1,1,1,MA,Matões
+210660,46,0,1,1,1,MA,Matões
+210720,77,0,1,1,1,MA,Nina Rodrigues
+210780,23,0,1,1,1,MA,Parnarama
+210780,46,0,1,1,1,MA,Parnarama
+210870,46,0,1,1,1,MA,Pio XII
+210955,77,0,1,1,1,MA,Ribamar Fiquene
+210960,22,0,1,1,1,MA,Rosário
+211090,77,0,1,1,1,MA,São Francisco do Maranhão
+211220,22,0,2,2,2,MA,Timon
+211220,23,0,1,1,1,MA,Timon
+211260,46,0,1,1,1,MA,Urbano Santos
+211290,46,0,1,1,1,MA,Vitória do Mearim
+220010,77,0,1,1,1,PI,Agricolândia
+220025,77,0,1,1,1,PI,Alagoinha do Piauí
+220050,77,0,1,1,1,PI,Amarante
+220070,77,0,1,1,1,PI,Anísio de Abreu
+220105,77,0,1,1,1,PI,Assunção do Piauí
+220196,77,0,1,1,1,PI,Brasileira
+220250,77,0,1,1,1,PI,Caracol
+220330,77,0,1,1,1,PI,Demerval Lobão
+220335,77,0,1,1,1,PI,Dirceu Arcoverde
+220345,77,0,1,1,1,PI,Dom Inocêncio
+220455,77,0,1,1,1,PI,Guaribas
+220465,77,0,1,1,1,PI,Ilha Grande
+220510,77,0,1,1,1,PI,Itaueira
+220525,77,0,1,1,1,PI,Jardim do Mulato
+220554,77,0,1,1,1,PI,Lagoinha do Piauí
+220557,77,0,1,1,1,PI,Lagoa de São Francisco
+220558,77,0,1,1,1,PI,Lagoa do Piauí
+220635,77,0,1,1,1,PI,Milton Brandão
+220750,77,0,1,1,1,PI,Palmeirais
+220775,77,0,1,1,1,PI,Passagem Franca do Piauí
+220865,77,0,1,1,1,PI,Queimada Nova
+220880,77,0,1,1,1,PI,Regeneração
+220955,77,0,1,1,1,PI,São Braz do Piauí
+220985,77,0,1,1,1,PI,São João da Canabrava
+221050,77,0,1,1,1,PI,São Pedro do Piauí
+221110,23,0,1,1,1,PI,União
+221135,77,0,0,1,0,PI,Várzea Branca
+221140,77,0,1,1,1,PI,Várzea Grande
+230070,23,0,1,1,1,CE,Alto Santo
+230090,23,0,1,1,1,CE,Apuiarés
+230125,77,0,1,1,1,CE,Ararendá
+230240,23,0,1,1,1,CE,Boa Viagem
+230260,22,0,1,1,1,CE,Camocim
+230270,46,0,1,1,1,CE,Campos Sales
+230365,77,0,1,1,1,CE,Catunda
+230445,77,0,1,1,1,CE,Fortim
+230500,22,0,1,1,1,CE,Guaraciaba do Norte
+230500,23,0,1,1,1,CE,Guaraciaba do Norte
+230533,77,0,1,1,1,CE,Ibicuitinga
+230550,23,0,1,1,1,CE,Iguatu
+230560,46,0,1,1,1,CE,Independência
+230660,46,0,1,1,1,CE,Itatira
+230680,77,0,1,1,1,CE,Jaguaribara
+230740,46,0,1,1,1,CE,Jucás
+230750,46,0,1,1,1,CE,Lavras da Mangabeira
+230780,23,0,1,1,1,CE,Marco
+230940,23,0,1,1,1,CE,Novo Oriente
+230940,46,0,1,1,1,CE,Novo Oriente
+230970,23,0,1,1,1,CE,Pacatuba
+231040,77,0,1,1,1,CE,Paramoti
+231050,22,0,1,1,1,CE,Pedra Branca
+231050,23,0,1,1,1,CE,Pedra Branca
+231123,77,0,1,1,1,CE,Potiretama
+231335,46,0,1,1,1,CE,Tejuçuoca
+240020,22,0,1,1,1,RN,Assú
+240020,23,0,1,1,1,RN,Assú
+240050,77,0,1,1,1,RN,Alexandria
+240110,46,0,1,1,1,RN,Areia Branca
+240200,22,0,1,1,1,RN,Caicó
+240260,23,0,1,1,1,RN,Ceará-Mirim
+240310,22,0,1,1,1,RN,Currais Novos
+240710,22,0,1,1,1,RN,Macaíba
+240710,23,0,1,1,1,RN,Macaíba
+240830,23,0,1,1,1,RN,Nova Cruz
+240980,23,0,1,1,1,RN,Pedro Velho
+241120,46,0,1,1,1,RN,Santa Cruz
+241330,77,0,1,1,1,RN,Serra de São Bento
+250020,77,0,1,1,1,PB,Aguiar
+250077,77,0,1,1,1,PB,Aparecida
+250135,77,0,1,1,1,PB,Assunção
+250150,23,0,1,1,1,PB,Bananeiras
+250157,77,0,1,1,1,PB,Barra de Santana
+250220,77,0,1,1,1,PB,Bom Jesus
+250260,77,0,1,1,1,PB,Igaracy
+250270,77,0,1,1,1,PB,Borborema
+250330,77,0,1,1,1,PB,Cachoeira dos Índios
+250350,77,0,1,1,1,PB,Cacimba de Dentro
+250370,23,0,1,1,1,PB,Cajazeiras
+250380,77,0,1,1,1,PB,Caldas Brandão
+250410,77,0,1,1,1,PB,Carrapateira
+250415,77,0,1,1,1,PB,Casserengue
+250440,77,0,1,1,1,PB,Conceição
+250450,77,0,1,1,1,PB,Condado
+250470,77,0,1,1,1,PB,Congo
+250530,77,0,1,1,1,PB,Curral Velho
+250580,77,0,1,1,1,PB,Duas Estradas
+250590,77,0,1,1,1,PB,Emas
+250660,77,0,1,1,1,PB,Ibiara
+250670,77,0,1,1,1,PB,Imaculada
+250690,23,0,1,1,1,PB,Itabaiana
+250720,77,0,1,1,1,PB,Itatuba
+250730,77,0,1,1,1,PB,Jacaraú
+250770,46,0,1,1,1,PB,Juazeirinho
+250800,77,0,1,1,1,PB,Juru
+250820,77,0,1,1,1,PB,Lagoa de Dentro
+250855,77,0,1,1,1,PB,Logradouro
+250890,23,0,1,1,1,PB,Mamanguape
+250900,23,0,1,1,1,PB,Manaíra
+250920,46,0,1,1,1,PB,Massaranduba
+250940,77,0,1,1,1,PB,Mogeiro
+250950,77,0,1,1,1,PB,Montadas
+250980,77,0,1,1,1,PB,Mulungu
+251070,77,0,1,1,1,PB,Passagem
+251170,77,0,1,1,1,PB,Pilõezinhos
+251270,46,0,1,1,1,PB,Remígio
+251278,77,0,1,1,1,PB,Riacho de Santo Antônio
+251330,77,0,1,1,1,PB,Santa Helena
+251335,77,0,1,1,1,PB,Santa Inês
+251340,77,0,1,1,1,PB,Santa Luzia
+251350,77,0,1,1,1,PB,Santana de Mangueira
+251394,77,0,1,1,1,PB,São Domingos do Cariri
+251430,77,0,1,1,1,PB,São José de Caiana
+251440,77,0,1,1,1,PB,São José de Espinharas
+251445,77,0,1,1,1,PB,São José dos Ramos
+251460,77,0,1,1,1,PB,São José do Bonfim
+251470,77,0,1,1,1,PB,São José do Sabugi
+251550,77,0,1,1,1,PB,Serra Branca
+251570,77,0,1,1,1,PB,Serra Grande
+251593,77,0,1,1,1,PB,Sertãozinho
+251640,77,0,1,1,1,PB,Tacima
+251720,77,0,1,1,1,PB,Vieirópolis
+260040,23,0,1,1,1,PE,Água Preta
+260040,46,0,1,1,1,PE,Água Preta
+260290,46,0,1,1,1,PE,Cabo de Santo Agostinho
+260310,23,0,1,1,1,PE,Cachoeirinha
+260310,46,0,1,1,1,PE,Cachoeirinha
+260320,23,0,1,1,1,PE,Caetés
+260320,46,0,1,1,1,PE,Caetés
+260400,23,0,1,1,1,PE,Carpina
+260420,46,0,1,1,1,PE,Catende
+260540,23,0,1,1,1,PE,Feira Nova
+260540,46,0,1,1,1,PE,Feira Nova
+260680,22,0,1,1,1,PE,Igarassu
+260780,77,0,1,1,1,PE,Itaquitinga
+260900,23,0,1,1,1,PE,Macaparana
+260950,22,0,1,1,1,PE,Nazaré da Mata
+260950,23,0,1,1,1,PE,Nazaré da Mata
+261000,46,0,1,1,1,PE,Palmares
+261020,23,0,1,1,1,PE,Panelas
+261070,23,0,1,1,1,PE,Paulista
+261070,46,0,1,1,1,PE,Paulista
+261160,46,0,3,3,3,PE,Recife
+261170,46,0,1,1,1,PE,Riacho das Almas
+261530,22,0,1,1,1,PE,Timbaúba
+261530,23,0,1,1,1,PE,Timbaúba
+270060,77,0,0,1,0,AL,Barra de São Miguel
+270120,77,0,1,1,1,AL,Cacimbinhas
+270135,77,0,1,1,1,AL,Campestre
+270250,23,0,1,1,1,AL,Dois Riachos
+270310,46,0,1,1,1,AL,Igaci
+270380,23,0,1,1,1,AL,Joaquim Gomes
+270390,77,0,1,1,1,AL,Jundiá
+270560,77,0,1,1,1,AL,Novo Lino
+270660,77,0,1,1,1,AL,Paulo Jacinto
+270790,77,0,1,1,1,AL,Santa Luzia do Norte
+270810,77,0,1,1,1,AL,Santana do Mundaú
+280030,23,0,1,2,1,SE,Aracaju
+280050,77,0,1,1,1,SE,Areia Branca
+280170,77,0,1,1,1,SE,Cristinápolis
+280330,77,0,1,1,1,SE,Japaratuba
+280445,77,0,1,1,1,SE,Nossa Senhora Aparecida
+280560,23,0,1,1,1,SE,Porto da Folha
+280560,46,0,1,1,1,SE,Porto da Folha
+280590,77,0,1,1,1,SE,Riachuelo
+280600,77,0,1,1,1,SE,Ribeirópolis
+280750,77,0,1,1,1,SE,Tomar do Geru
+290030,77,0,1,1,1,BA,Acajutiba
+290035,77,0,1,1,1,BA,Adustina
+290220,77,0,1,1,1,BA,Aramari
+290265,77,0,1,1,1,BA,Banzaê
+290310,77,0,1,1,1,BA,Barra do Rocha
+290327,77,0,1,1,1,BA,Barrocas
+290430,77,0,1,1,1,BA,Brejões
+290650,22,0,1,1,1,BA,Candeias
+290650,23,0,1,1,1,BA,Candeias
+290700,77,0,1,1,1,BA,Cardeal da Silva
+290780,46,0,1,1,1,BA,Cícero Dantas
+290790,77,0,1,1,1,BA,Cipó
+290830,77,0,1,1,1,BA,Conceição do Almeida
+290930,23,0,1,1,1,BA,Correntina
+290930,46,0,1,1,1,BA,Correntina
+291070,22,0,1,1,1,BA,Euclides da Cunha
+291070,23,0,1,1,1,BA,Euclides da Cunha
+291080,23,0,1,1,1,BA,Feira de Santana
+291120,46,0,1,1,1,BA,Gandu
+291140,77,0,1,1,1,BA,Glória
+291165,23,0,1,1,1,BA,Guajeru
+291170,22,0,1,1,1,BA,Guanambi
+291170,23,0,1,1,1,BA,Guanambi
+291185,77,0,1,1,1,BA,Heliópolis
+291340,77,0,1,1,1,BA,Igaporã
+291400,22,0,1,1,1,BA,Ipirá
+291400,23,0,1,1,1,BA,Ipirá
+291420,77,0,1,1,1,BA,Irajuba
+291690,77,0,1,1,1,BA,Itiruçu
+291740,77,0,1,1,1,BA,Jacaraci
+291800,22,0,1,1,1,BA,Jequié
+291800,23,0,1,1,1,BA,Jequié
+291840,22,0,1,1,1,BA,Juazeiro
+291840,23,0,1,1,1,BA,Juazeiro
+291910,77,0,1,1,1,BA,Lamarão
+291915,23,0,1,1,1,BA,Lapão
+291915,46,0,1,1,1,BA,Lapão
+291920,22,0,1,1,1,BA,Lauro de Freitas
+291920,23,0,1,1,1,BA,Lauro de Freitas
+292170,23,0,1,1,1,BA,Morro do Chapéu
+292220,23,0,1,1,1,BA,Muniz Ferreira
+292230,46,0,1,1,1,BA,Muritiba
+292240,22,0,1,1,1,BA,Mutuípe
+292240,23,0,1,1,1,BA,Mutuípe
+292280,23,0,1,1,1,BA,Nova Itarana
+292290,23,0,1,1,1,BA,Nova Soure
+292290,46,0,1,1,1,BA,Nova Soure
+292340,46,0,1,1,1,BA,Palmas de Monte Alto
+292380,46,0,1,1,1,BA,Paripiranga
+292405,77,0,1,1,1,BA,Pé de Serra
+292410,77,0,1,1,1,BA,Pedrão
+292420,77,0,1,1,1,BA,Pedro Alexandre
+292560,77,0,1,1,1,BA,Presidente Dutra
+292575,23,0,1,1,1,BA,Presidente Tancredo Neves
+292575,46,0,1,1,1,BA,Presidente Tancredo Neves
+292610,77,0,1,1,1,BA,Retirolândia
+292740,46,0,2,6,2,BA,Salvador
+292750,46,0,1,1,1,BA,Santa Bárbara
+292800,23,0,1,1,1,BA,Santaluz
+292800,46,0,1,1,1,BA,Santaluz
+292895,77,0,0,1,0,BA,São Domingos
+292940,77,0,1,1,1,BA,São Miguel das Matas
+292960,77,0,1,1,1,BA,Sapeaçu
+292990,22,0,1,1,1,BA,Seabra
+292990,23,0,1,1,1,BA,Seabra
+293076,46,0,1,1,1,BA,Sítio do Quinto
+293105,77,0,1,1,1,BA,Tanque Novo
+293130,23,0,0,1,0,BA,Tapiramutá
+293130,46,0,0,1,0,BA,Tapiramutá
+293200,46,0,1,1,1,BA,Uauá
+293300,46,0,1,1,1,BA,Valente
+293305,77,0,1,1,1,BA,Várzea da Roça
+293330,22,0,1,1,1,BA,Vitória da Conquista
+293330,23,0,1,1,1,BA,Vitória da Conquista
+310090,77,0,1,1,1,MG,Águas Formosas
+310180,77,0,1,1,1,MG,Alpercata
+310220,77,0,1,1,1,MG,Alvarenga
+310285,23,0,1,1,1,MG,Angelândia
+310360,77,0,1,1,1,MG,Arantina
+310470,77,0,1,1,1,MG,Ataléia
+310780,77,0,1,1,1,MG,Bom Jesus do Galho
+310970,77,0,1,1,1,MG,Cachoeira de Minas
+311080,77,0,1,1,1,MG,Campanário
+311110,46,0,1,1,1,MG,Campina Verde
+311370,77,0,1,1,1,MG,Carlos Chagas
+311430,46,0,1,1,1,MG,Carmo do Paranaíba
+311440,23,0,1,1,1,MG,Carmo do Rio Claro
+311440,46,0,1,1,1,MG,Carmo do Rio Claro
+311570,77,0,1,1,1,MG,Central de Minas
+311840,46,0,1,1,1,MG,Conselheiro Pena
+311920,77,0,1,1,1,MG,Coroaci
+312000,77,0,1,1,1,MG,Córrego Novo
+312020,77,0,1,1,1,MG,Cristais
+312083,77,0,1,1,1,MG,Cuparaque
+312220,77,0,1,1,1,MG,Divinolândia de Minas
+312300,77,0,1,1,1,MG,Dores de Campos
+312420,46,0,0,1,0,MG,Espera Feliz
+312490,77,0,1,1,1,MG,Eugenópolis
+312520,77,0,1,1,1,MG,Fama
+312590,46,0,1,1,1,MG,Ferros
+312650,77,0,1,1,1,MG,Francisco Badaró
+312680,77,0,1,1,1,MG,Frei Gaspar
+312690,77,0,1,1,1,MG,Frei Inocêncio
+312730,77,0,1,1,1,MG,Galiléia
+312737,77,0,1,1,1,MG,Goiabeira
+312820,77,0,1,1,1,MG,Guaraciaba
+312870,22,0,1,1,1,MG,Guaxupé
+312890,77,0,1,1,1,MG,Guimarânia
+312900,77,0,1,1,1,MG,Guiricema
+312930,77,0,1,1,1,MG,Iapu
+313090,46,0,1,1,1,MG,Inhapim
+313180,77,0,1,1,1,MG,Itabirinha
+313240,23,0,1,1,1,MG,Itajubá
+313507,77,0,1,1,1,MG,Jampruca
+313520,22,0,1,1,1,MG,Januária
+313550,77,0,1,1,1,MG,Jequeri
+313665,46,0,1,1,1,MG,Juatuba
+313690,77,0,1,1,1,MG,Juruaia
+313700,77,0,1,1,1,MG,Ladainha
+313840,22,0,1,1,1,MG,Leopoldina
+313840,23,0,1,1,1,MG,Leopoldina
+313960,23,0,1,1,1,MG,Mantena
+313960,46,0,1,1,1,MG,Mantena
+314280,23,0,1,1,1,MG,Monte Alegre de Minas
+314280,46,0,1,1,1,MG,Monte Alegre de Minas
+314290,23,0,1,1,1,MG,Monte Azul
+314400,23,0,1,1,1,MG,Mutum
+314400,46,0,1,1,1,MG,Mutum
+314420,77,0,1,1,1,MG,Nacip Raydan
+314440,77,0,1,1,1,MG,Natércia
+314467,77,0,1,1,1,MG,Nova Belém
+314490,77,0,1,1,1,MG,Nova Módica
+314520,22,0,1,1,1,MG,Nova Serrana
+314520,23,0,1,1,1,MG,Nova Serrana
+314610,22,0,1,1,1,MG,Ouro Preto
+314970,23,0,1,1,1,MG,Perdigão
+314970,46,0,1,1,1,MG,Perdigão
+315000,77,0,1,1,1,MG,Pescador
+315050,23,0,1,1,1,MG,Pimenta
+315230,77,0,1,1,1,MG,Porto Firme
+315250,22,0,1,1,1,MG,Pouso Alegre
+315430,77,0,1,1,1,MG,Resplendor
+315820,77,0,1,1,1,MG,Santa Maria do Suaçuí
+315920,77,0,1,1,1,MG,Santa Rita de Caldas
+315950,77,0,1,1,1,MG,Santa Rita do Itueto
+315990,23,0,1,1,1,MG,Santo Antônio do Amparo
+316105,77,0,1,1,1,MG,São Félix de Minas
+316140,77,0,1,1,1,MG,São Francisco do Glória
+316257,77,0,1,1,1,MG,São João do Manteninha
+316290,46,0,1,1,1,MG,São João Nepomuceno
+316770,77,0,1,1,1,MG,Sobrália
+316900,77,0,1,1,1,MG,Tocantins
+316950,77,0,1,1,1,MG,Tumiritinga
+316970,46,0,1,1,1,MG,Turmalina
+317065,77,0,1,1,1,MG,Vargem Grande do Rio Pardo
+317107,77,0,1,1,1,MG,Veredinha
+317140,77,0,1,1,1,MG,Vieiras
+317150,77,0,1,1,1,MG,Mathias Lobato
+320060,22,0,0,1,0,ES,Aracruz
+320060,23,0,0,1,0,ES,Aracruz
+320120,23,0,0,1,0,ES,Cachoeiro de Itapemirim
+320120,46,0,0,1,0,ES,Cachoeiro de Itapemirim
+320130,22,0,2,2,2,ES,Cariacica
+320130,23,0,1,1,1,ES,Cariacica
+320160,22,0,1,1,1,ES,Conceição da Barra
+320160,23,0,1,1,1,ES,Conceição da Barra
+320506,23,0,1,1,1,ES,Venda Nova do Imigrante
+320506,46,0,1,1,1,ES,Venda Nova do Imigrante
+330023,22,0,1,1,1,RJ,Armação dos Búzios
+330025,46,0,1,1,1,RJ,Arraial do Cabo
+330060,46,0,1,1,1,RJ,Bom Jesus do Itabapoana
+330130,23,0,0,1,0,RJ,Casimiro de Abreu
+330280,77,0,1,1,1,RJ,Mendes
+330414,23,0,0,1,0,RJ,Queimados
+330414,46,0,0,1,0,RJ,Queimados
+330452,22,0,1,1,1,RJ,Rio das Ostras
+330550,46,0,1,1,1,RJ,Saquarema
+350080,77,0,1,1,1,SP,Alfredo Marcondes
+350100,46,0,1,1,1,SP,Altinópolis
+350190,23,0,0,1,0,SP,Amparo
+350250,46,0,1,1,1,SP,Aparecida
+350290,46,0,1,1,1,SP,Araçoiaba da Serra
+350460,46,0,1,1,1,SP,Bady Bassitt
+350580,46,0,1,1,1,SP,Bastos
+350920,22,0,1,1,1,SP,Cajamar
+350960,22,0,1,1,1,SP,Campo Limpo Paulista
+350960,23,0,1,1,1,SP,Campo Limpo Paulista
+351040,22,0,1,1,1,SP,Capivari
+351070,77,0,1,1,1,SP,Cardoso
+351100,23,0,1,1,1,SP,Castilho
+351100,46,0,1,1,1,SP,Castilho
+351300,23,0,2,2,2,SP,Cotia
+351350,22,0,1,1,1,SP,Cubatão
+351420,77,0,1,1,1,SP,Dolcinópolis
+351640,23,0,1,1,1,SP,Franco da Rocha
+351840,22,0,1,1,1,SP,Guaratinguetá
+352030,46,0,1,1,1,SP,Iguape
+352040,23,0,1,1,1,SP,Ilhabela
+352230,23,0,1,1,1,SP,Itapetininga
+352240,23,0,0,1,0,SP,Itapeva
+352885,77,0,1,1,1,SP,Marapoama
+352910,77,0,1,1,1,SP,Marinópolis
+353080,22,0,1,1,1,SP,Mogi Mirim
+353080,23,0,1,1,1,SP,Mogi Mirim
+353440,22,0,2,4,2,SP,Osasco
+353440,23,0,1,2,1,SP,Osasco
+353550,22,0,1,2,1,SP,Paraguaçu Paulista
+353580,46,0,1,1,1,SP,Paranapanema
+353650,22,0,1,1,1,SP,Paulínia
+353650,23,0,1,1,1,SP,Paulínia
+353860,46,0,0,1,0,SP,Piracaia
+353900,77,0,1,1,1,SP,Pirangi
+353980,22,0,1,1,1,SP,Poá
+354070,22,0,1,1,1,SP,Porto Ferreira
+354130,22,0,1,1,1,SP,Presidente Epitácio
+354170,77,0,1,1,1,SP,Quatá
+354580,22,0,1,1,1,SP,Santa Bárbara d'Oeste
+354580,23,0,1,1,1,SP,Santa Bárbara d'Oeste
+354680,22,0,1,1,1,SP,Santa Isabel
+354740,77,0,1,1,1,SP,Santa Rita d'Oeste
+354800,23,0,1,1,1,SP,Santo Antônio de Posse
+355060,23,0,1,1,1,SP,São Roque
+355070,22,0,1,1,1,SP,São Sebastião
+355150,22,0,1,1,1,SP,Serrana
+355160,46,0,1,1,1,SP,Serra Negra
+355395,77,0,1,1,1,SP,Tarumã
+355540,22,0,1,1,1,SP,Ubatuba
+355580,77,0,1,1,1,SP,Urânia
+355600,77,0,1,1,1,SP,Urupês
+410150,23,0,1,1,1,PR,Arapongas
+410370,23,0,0,1,0,PR,Cambé
+410450,23,0,0,1,0,PR,Capanema
+410550,22,0,1,1,1,PR,Cianorte
+410840,23,0,1,1,1,PR,Francisco Beltrão
+410965,77,0,1,1,1,PR,Honório Serpa
+411005,77,0,1,1,1,PR,Iguatu
+411770,23,0,1,1,1,PR,Palmeira
+411915,22,0,1,1,1,PR,Pinhais
+411990,22,0,1,1,1,PR,Ponta Grossa
+411990,23,0,1,1,1,PR,Ponta Grossa
+412240,22,0,1,1,1,PR,Rolândia
+412550,46,0,1,1,1,PR,São José dos Pinhais
+412690,77,0,1,1,1,PR,Tapira
+412780,77,0,1,1,1,PR,Tomazina
+420230,23,0,0,1,0,SC,Biguaçu
+420370,23,0,0,1,0,SC,Canelinha
+420370,46,0,0,1,0,SC,Canelinha
+420395,23,0,1,1,1,SC,Capivari de Baixo
+420730,22,0,1,1,1,SC,Imbituba
+420730,23,0,1,1,1,SC,Imbituba
+421190,22,0,2,2,2,SC,Palhoça
+421190,23,0,1,1,1,SC,Palhoça
+421630,46,0,1,1,1,SC,São João Batista
+421635,77,0,1,1,1,SC,São João do Itaperiú
+421660,22,0,0,1,0,SC,São José
+421740,23,0,1,1,1,SC,Schroeder
+421740,46,0,1,1,1,SC,Schroeder
+421870,22,0,1,1,1,SC,Tubarão
+421930,23,0,1,1,1,SC,Videira
+430085,77,0,1,1,1,RS,Arambaré
+430130,46,0,1,1,1,RS,Arroio Grande
+430130,77,0,1,1,1,RS,Arroio Grande
+430310,22,0,1,1,1,RS,Cachoeirinha
+430440,46,0,1,1,1,RS,Canela
+430597,23,0,1,1,1,RS,Coxilha
+430676,22,0,1,1,1,RS,Eldorado do Sul
+430790,22,0,0,1,0,RS,Farroupilha
+430910,22,0,1,1,1,RS,Gramado
+430930,23,0,1,1,1,RS,Guaíba
+431010,46,0,1,1,1,RS,Igrejinha
+431130,46,0,1,1,1,RS,Lagoa Vermelha
+431265,77,0,1,1,1,RS,Não-Me-Toque
+431330,46,0,1,1,1,RS,Nova Prata
+431350,22,0,0,1,0,RS,Osório
+431410,22,0,2,2,2,RS,Passo Fundo
+431500,77,0,1,1,1,RS,Porto Lucena
+431560,22,0,1,1,1,RS,Rio Grande
+431560,23,0,1,1,1,RS,Rio Grande
+431560,46,0,1,1,1,RS,Rio Grande
+431575,77,0,1,1,1,RS,Riozinho
+431620,77,0,1,1,1,RS,Rondinha
+431640,22,0,1,1,1,RS,Rosário do Sul
+431730,23,0,1,1,1,RS,Santa Vitória do Palmar
+431730,46,0,1,1,1,RS,Santa Vitória do Palmar
+431740,22,0,1,1,1,RS,Santiago
+431750,22,0,1,1,1,RS,Santo Ângelo
+431820,46,0,1,2,1,RS,São Francisco de Paula
+431990,22,0,1,1,1,RS,Sapiranga
+432180,46,0,1,1,1,RS,Três de Maio
+432380,77,0,1,1,1,RS,Xangri-lá
+510100,77,0,1,1,1,MT,Araguaiana
+510335,46,0,1,1,1,MT,Confresa
+510340,23,0,3,3,3,MT,Cuiabá
+510525,22,0,1,1,1,MT,Lucas do Rio Verde
+510525,23,0,1,1,1,MT,Lucas do Rio Verde
+510890,23,0,0,1,0,MT,Nova Maringá
+520110,22,0,3,3,3,GO,Anápolis
+520110,23,0,1,1,1,GO,Anápolis
+520150,77,0,1,1,1,GO,Aporé
+520510,22,0,0,1,0,GO,Catalão
+520549,22,0,1,1,1,GO,Cidade Ocidental
+520640,46,0,1,1,1,GO,Crixás
+520990,23,0,1,1,1,GO,Iaciara
+521230,77,0,1,1,1,GO,Leopoldo de Bulhões
+521375,77,0,1,1,1,GO,Montividiu
+521460,23,0,1,1,1,GO,Niquelândia
+521525,23,0,1,1,1,GO,Novo Planalto
+521640,77,0,1,1,1,GO,Paraúna

@@ -1,0 +1,695 @@
+mun6,exit_m,len,reaches_end,exit_kind,gap,reentry_m,exit,reentry
+110011,24237,2,FALSE,record deactivated,1,24239,10/2019,12/2019
+110020,24290,1,FALSE,record absent from file,1,24291,03/2024,04/2024
+110030,24208,1,FALSE,record absent from file,1,24209,05/2017,06/2017
+110030,24277,1,FALSE,record absent from file,1,24278,02/2023,03/2023
+130406,24178,1,FALSE,record absent from file,1,24179,11/2014,12/2014
+150010,24292,1,FALSE,record absent from file,1,24293,05/2024,06/2024
+150050,24321,1,TRUE,record absent from file,1,NA,10/2026,NA
+150080,24170,5,FALSE,record absent from file,1,24175,03/2014,08/2014
+150090,24243,1,FALSE,record absent from file,1,24244,04/2020,05/2020
+150240,24205,3,FALSE,record absent from file,1,24208,02/2017,05/2017
+150270,24284,2,FALSE,record absent from file,1,24286,09/2023,11/2023
+150309,24260,2,FALSE,record absent from file,1,24262,09/2021,11/2021
+150405,24226,1,FALSE,record absent from file,1,24227,11/2018,12/2018
+150553,24239,1,FALSE,record absent from file,1,24240,12/2019,01/2020
+150720,24200,1,FALSE,record absent from file,1,24201,09/2016,10/2016
+150720,24202,21,FALSE,record absent from file,1,24223,11/2016,08/2018
+150795,24218,1,FALSE,record absent from file,1,24219,03/2018,04/2018
+150810,24312,4,FALSE,record absent from file,1,24316,01/2026,05/2026
+150812,24186,1,FALSE,record absent from file,1,24187,07/2015,08/2015
+150840,24221,1,FALSE,record absent from file,1,24222,06/2018,07/2018
+170210,24227,1,FALSE,record absent from file,1,24228,12/2018,01/2019
+171820,24208,1,FALSE,record absent from file,1,24209,05/2017,06/2017
+210232,24166,1,FALSE,record absent from file,1,24167,11/2013,12/2013
+210550,24274,6,FALSE,record absent from file,1,24280,11/2022,05/2023
+210550,24283,39,TRUE,record absent from file,1,NA,08/2023,NA
+210750,24228,1,FALSE,record absent from file,1,24229,01/2019,02/2019
+211230,24291,1,FALSE,record absent from file,1,24292,04/2024,05/2024
+211245,24273,49,TRUE,record deactivated,1,NA,10/2022,NA
+220120,24205,1,FALSE,record absent from file,1,24206,02/2017,03/2017
+220120,24295,1,FALSE,record absent from file,1,24296,08/2024,09/2024
+220310,24182,12,FALSE,record absent from file,1,24194,03/2015,03/2016
+220310,24197,9,FALSE,record absent from file,1,24206,06/2016,03/2017
+220370,24253,1,FALSE,record absent from file,1,24254,02/2021,03/2021
+220570,24173,1,FALSE,record absent from file,1,24174,06/2014,07/2014
+220570,24188,1,FALSE,record absent from file,1,24189,09/2015,10/2015
+220790,24196,2,FALSE,record absent from file,1,24198,05/2016,07/2016
+221000,24184,1,FALSE,record absent from file,1,24185,05/2015,06/2015
+221000,24239,1,FALSE,record absent from file,1,24240,12/2019,01/2020
+221000,24291,1,FALSE,record absent from file,1,24292,04/2024,05/2024
+221060,24193,1,FALSE,record absent from file,1,24194,02/2016,03/2016
+221130,24187,1,FALSE,record absent from file,1,24188,08/2015,09/2015
+230020,24250,3,FALSE,record absent from file,1,24253,11/2020,02/2021
+230100,24271,2,FALSE,record absent from file,1,24273,08/2022,10/2022
+230170,24234,6,FALSE,record absent from file,1,24240,07/2019,01/2020
+230170,24254,9,FALSE,record deactivated,1,24263,03/2021,12/2021
+230190,24283,1,FALSE,record absent from file,1,24284,08/2023,09/2023
+230210,24202,6,FALSE,record absent from file,1,24208,11/2016,05/2017
+230495,24230,1,FALSE,record absent from file,1,24231,03/2019,04/2019
+230495,24234,1,FALSE,record absent from file,1,24235,07/2019,08/2019
+230500,24306,1,FALSE,record absent from file,1,24307,07/2025,08/2025
+230523,24201,1,FALSE,record absent from file,1,24202,10/2016,11/2016
+230610,24269,26,FALSE,record deactivated,1,24295,06/2022,08/2024
+230690,24253,3,FALSE,record absent from file,1,24256,02/2021,05/2021
+230690,24258,1,FALSE,record absent from file,1,24259,07/2021,08/2021
+230730,24209,1,FALSE,record absent from file,1,24210,06/2017,07/2017
+230765,24182,1,FALSE,record absent from file,1,24183,03/2015,04/2015
+230765,24279,1,FALSE,record absent from file,1,24280,04/2023,05/2023
+230810,24174,1,FALSE,record absent from file,1,24175,07/2014,08/2014
+230810,24228,4,FALSE,record absent from file,1,24232,01/2019,05/2019
+230950,24314,2,FALSE,record absent from file,1,24316,03/2026,05/2026
+230960,24297,4,FALSE,record absent from file,1,24301,10/2024,02/2025
+231025,24184,3,FALSE,record absent from file,1,24187,05/2015,08/2015
+231025,24205,1,FALSE,record absent from file,1,24206,02/2017,03/2017
+231140,24257,1,FALSE,record absent from file,1,24258,06/2021,07/2021
+231160,24205,2,FALSE,record absent from file,1,24207,02/2017,04/2017
+231240,24232,1,FALSE,record absent from file,1,24233,05/2019,06/2019
+231290,24260,2,FALSE,record absent from file,1,24262,09/2021,11/2021
+231340,24316,6,TRUE,record absent from file,1,NA,05/2026,NA
+231410,24186,1,FALSE,record absent from file,1,24187,07/2015,08/2015
+231410,24205,4,FALSE,record absent from file,1,24209,02/2017,06/2017
+231410,24234,2,FALSE,record absent from file,1,24236,07/2019,09/2019
+231410,24291,1,FALSE,record absent from file,1,24292,04/2024,05/2024
+231410,24312,1,FALSE,record absent from file,1,24313,01/2026,02/2026
+240800,24239,1,FALSE,record absent from file,1,24240,12/2019,01/2020
+240800,24256,8,FALSE,record absent from file,1,24264,05/2021,01/2022
+250250,24234,1,FALSE,record absent from file,1,24235,07/2019,08/2019
+250370,24208,3,FALSE,record absent from file,1,24211,05/2017,08/2017
+250440,24172,2,FALSE,record absent from file,1,24174,05/2014,07/2014
+250440,24190,1,FALSE,record absent from file,1,24191,11/2015,12/2015
+250440,24225,2,FALSE,record absent from file,1,24227,10/2018,12/2018
+250460,24264,2,FALSE,record absent from file,1,24266,01/2022,03/2022
+250460,24273,1,FALSE,record absent from file,1,24274,10/2022,11/2022
+250480,24240,2,FALSE,record absent from file,1,24242,01/2020,03/2020
+250510,24191,1,FALSE,record absent from file,1,24192,12/2015,01/2016
+250630,24194,2,FALSE,record absent from file,1,24196,03/2016,05/2016
+250630,24288,1,FALSE,record absent from file,1,24289,01/2024,02/2024
+251120,24238,1,FALSE,record absent from file,1,24239,11/2019,12/2019
+251120,24257,1,FALSE,record absent from file,1,24258,06/2021,07/2021
+251130,24212,3,FALSE,record absent from file,1,24215,09/2017,12/2017
+251150,24290,1,FALSE,record absent from file,1,24291,03/2024,04/2024
+251250,24277,1,FALSE,record absent from file,1,24278,02/2023,03/2023
+251320,24287,1,FALSE,record absent from file,1,24288,12/2023,01/2024
+251620,24228,3,FALSE,record absent from file,1,24231,01/2019,04/2019
+251640,24283,39,TRUE,record absent from file,1,NA,08/2023,NA
+251670,24284,8,FALSE,record absent from file,1,24292,09/2023,05/2024
+260005,24259,1,FALSE,record absent from file,1,24260,08/2021,09/2021
+260050,24179,1,FALSE,record absent from file,1,24180,12/2014,01/2015
+260170,24197,9,FALSE,record absent from file,1,24206,06/2016,03/2017
+260170,24243,1,FALSE,record absent from file,1,24244,04/2020,05/2020
+260210,24248,4,FALSE,record absent from file,1,24252,09/2020,01/2021
+260320,24286,10,FALSE,record absent from file,1,24296,11/2023,09/2024
+260600,24231,32,FALSE,record absent from file,1,24263,04/2019,12/2021
+260620,24215,1,FALSE,record absent from file,1,24216,12/2017,01/2018
+260915,24319,3,TRUE,record absent from file,1,NA,08/2026,NA
+260940,24269,53,TRUE,record absent from file,1,NA,06/2022,NA
+261090,24294,2,FALSE,record absent from file,1,24296,07/2024,09/2024
+261110,24294,1,FALSE,record absent from file,1,24295,07/2024,08/2024
+261250,24253,1,FALSE,record absent from file,1,24254,02/2021,03/2021
+261310,24228,2,FALSE,record absent from file,1,24230,01/2019,03/2019
+261640,24175,3,FALSE,record absent from file,1,24178,08/2014,11/2014
+270170,24233,1,FALSE,record absent from file,1,24234,06/2019,07/2019
+270240,24234,2,FALSE,record absent from file,1,24236,07/2019,09/2019
+270240,24247,1,FALSE,record absent from file,1,24248,08/2020,09/2020
+270290,24268,1,FALSE,record absent from file,1,24269,05/2022,06/2022
+270310,24286,33,FALSE,record absent from file,1,24319,11/2023,08/2026
+270880,24278,1,FALSE,record absent from file,1,24279,03/2023,04/2023
+270890,24279,1,FALSE,record absent from file,1,24280,04/2023,05/2023
+270890,24293,1,FALSE,record absent from file,1,24294,06/2024,07/2024
+280060,24300,22,TRUE,record absent from file,1,NA,01/2025,NA
+280120,24319,1,FALSE,record absent from file,1,24320,08/2026,09/2026
+280300,24287,1,FALSE,record absent from file,1,24288,12/2023,01/2024
+280360,24304,1,FALSE,record absent from file,1,24305,05/2025,06/2025
+280710,24209,3,FALSE,record absent from file,1,24212,06/2017,09/2017
+290070,24154,1,FALSE,record absent from file,1,24155,11/2012,12/2012
+290070,24216,1,FALSE,record absent from file,1,24217,01/2018,02/2018
+290070,24221,2,FALSE,record absent from file,1,24223,06/2018,08/2018
+290210,24306,16,TRUE,record absent from file,1,NA,07/2025,NA
+290270,24210,2,FALSE,record absent from file,1,24212,07/2017,09/2017
+290270,24214,108,TRUE,record absent from file,1,NA,11/2017,NA
+290320,24144,1,FALSE,record absent from file,1,24145,01/2012,02/2012
+290320,24147,1,FALSE,record absent from file,1,24148,04/2012,05/2012
+290320,24221,1,FALSE,record absent from file,1,24222,06/2018,07/2018
+290320,24234,2,FALSE,record absent from file,1,24236,07/2019,09/2019
+290570,24220,2,FALSE,record absent from file,1,24222,05/2018,07/2018
+290590,24201,5,FALSE,record absent from file,1,24206,10/2016,03/2017
+290800,24300,2,FALSE,record absent from file,1,24302,01/2025,03/2025
+291010,24198,1,FALSE,record absent from file,1,24199,07/2016,08/2016
+291170,24156,1,FALSE,record absent from file,1,24157,01/2013,02/2013
+291170,24159,2,FALSE,record absent from file,1,24161,04/2013,06/2013
+291170,24207,4,FALSE,record absent from file,1,24211,04/2017,08/2017
+291170,24220,8,FALSE,record absent from file,1,24228,05/2018,01/2019
+291170,24230,2,FALSE,record absent from file,1,24232,03/2019,05/2019
+291490,24168,119,FALSE,record absent from file,1,24287,01/2014,12/2023
+291610,24192,3,FALSE,record absent from file,1,24195,01/2016,04/2016
+291700,24271,1,FALSE,record absent from file,1,24272,08/2022,09/2022
+291770,24204,2,FALSE,record absent from file,1,24206,01/2017,03/2017
+291800,24220,3,FALSE,record absent from file,1,24223,05/2018,08/2018
+291810,24221,2,FALSE,record absent from file,1,24223,06/2018,08/2018
+291810,24233,1,FALSE,record absent from file,1,24234,06/2019,07/2019
+291840,24154,1,FALSE,record absent from file,1,24155,11/2012,12/2012
+291920,24220,3,FALSE,record absent from file,1,24223,05/2018,08/2018
+292010,24202,2,FALSE,record deactivated,1,24204,11/2016,01/2017
+292050,24243,1,FALSE,record absent from file,1,24244,04/2020,05/2020
+292170,24282,3,FALSE,record absent from file,1,24285,07/2023,10/2023
+292200,24227,1,FALSE,record absent from file,1,24228,12/2018,01/2019
+292200,24232,8,FALSE,record deactivated,1,24240,05/2019,01/2020
+292550,24254,1,FALSE,record absent from file,1,24255,03/2021,04/2021
+292600,24227,14,FALSE,record absent from file,1,24241,12/2018,02/2020
+292860,24184,1,FALSE,record absent from file,1,24185,05/2015,06/2015
+292860,24187,1,FALSE,record absent from file,1,24188,08/2015,09/2015
+292860,24281,10,FALSE,record deactivated,1,24291,06/2023,04/2024
+292860,24298,3,FALSE,record absent from file,1,24301,11/2024,02/2025
+293010,24289,1,FALSE,record absent from file,1,24290,02/2024,03/2024
+293050,24203,3,FALSE,record absent from file,1,24206,12/2016,03/2017
+293070,24174,2,FALSE,record absent from file,1,24176,07/2014,09/2014
+293070,24231,1,FALSE,record absent from file,1,24232,04/2019,05/2019
+293130,24309,13,TRUE,record deactivated,1,NA,10/2025,NA
+293270,24319,3,TRUE,record absent from file,1,NA,08/2026,NA
+293330,24221,1,FALSE,record absent from file,1,24222,06/2018,07/2018
+293360,24291,2,FALSE,record absent from file,1,24293,04/2024,06/2024
+310170,24223,57,FALSE,record absent from file,1,24280,08/2018,05/2023
+310170,24310,1,FALSE,record absent from file,1,24311,11/2025,12/2025
+310740,24225,1,FALSE,record absent from file,1,24226,10/2018,11/2018
+310740,24316,1,FALSE,record absent from file,1,24317,05/2026,06/2026
+311100,24264,3,FALSE,record absent from file,1,24267,01/2022,04/2022
+311860,24312,1,FALSE,record absent from file,1,24313,01/2026,02/2026
+312100,24291,1,FALSE,record absent from file,1,24292,04/2024,05/2024
+312420,24307,15,TRUE,record deactivated,1,NA,08/2025,NA
+312670,24199,1,FALSE,record absent from file,1,24200,08/2016,09/2016
+312980,24239,1,FALSE,record absent from file,1,24240,12/2019,01/2020
+313170,24228,50,FALSE,record absent from file,1,24278,01/2019,03/2023
+313170,24308,14,TRUE,record absent from file,1,NA,09/2025,NA
+313330,24229,2,FALSE,record absent from file,1,24231,02/2019,04/2019
+313420,24284,2,FALSE,record absent from file,1,24286,09/2023,11/2023
+313505,24216,1,FALSE,record absent from file,1,24217,01/2018,02/2018
+313665,24268,36,FALSE,record deactivated,1,24304,05/2022,05/2025
+313760,24219,1,FALSE,record absent from file,1,24220,04/2018,05/2018
+314590,24318,4,TRUE,record absent from file,1,NA,07/2026,NA
+315460,24273,1,FALSE,record absent from file,1,24274,10/2022,11/2022
+315670,24192,12,FALSE,record absent from file,1,24204,01/2016,01/2017
+316040,24270,1,FALSE,record absent from file,1,24271,07/2022,08/2022
+316270,24174,101,FALSE,record absent from file,1,24275,07/2014,12/2022
+316370,24247,1,FALSE,record absent from file,1,24248,08/2020,09/2020
+316960,24242,1,FALSE,record absent from file,1,24243,03/2020,04/2020
+317010,24181,1,FALSE,record absent from file,1,24182,02/2015,03/2015
+320060,24282,40,TRUE,record deactivated,1,NA,07/2023,NA
+320120,24255,67,TRUE,record deactivated,1,NA,04/2021,NA
+320130,24256,1,FALSE,record deactivated,1,24257,05/2021,06/2021
+320130,24282,26,FALSE,record deactivated,1,24308,07/2023,09/2025
+320520,24272,1,FALSE,record absent from file,1,24273,09/2022,10/2022
+330045,24151,1,FALSE,record absent from file,1,24152,08/2012,09/2012
+330190,24246,1,FALSE,record absent from file,1,24247,07/2020,08/2020
+330225,24175,1,FALSE,record absent from file,1,24176,08/2014,09/2014
+330240,24217,4,FALSE,record absent from file,1,24221,02/2018,06/2018
+330240,24239,5,FALSE,record absent from file,1,24244,12/2019,05/2020
+330270,24305,1,FALSE,record absent from file,1,24306,06/2025,07/2025
+330285,24174,1,FALSE,record absent from file,1,24175,07/2014,08/2014
+330285,24255,3,FALSE,record absent from file,1,24258,04/2021,07/2021
+330285,24297,1,FALSE,record absent from file,1,24298,10/2024,11/2024
+330320,24230,2,FALSE,record absent from file,1,24232,03/2019,05/2019
+330395,24233,1,FALSE,record absent from file,1,24234,06/2019,07/2019
+330395,24247,5,FALSE,record absent from file,1,24252,08/2020,01/2021
+330400,24267,6,FALSE,record absent from file,1,24273,04/2022,10/2022
+330400,24297,2,FALSE,record absent from file,1,24299,10/2024,12/2024
+330414,24293,18,FALSE,record deactivated,1,24311,06/2024,12/2025
+330414,24321,1,TRUE,record deactivated,1,NA,10/2026,NA
+330430,24269,1,FALSE,record absent from file,1,24270,06/2022,07/2022
+330430,24295,1,FALSE,record deactivated,1,24296,08/2024,09/2024
+330560,24170,1,FALSE,record absent from file,1,24171,03/2014,04/2014
+330560,24212,2,FALSE,record absent from file,1,24214,09/2017,11/2017
+330575,24273,1,FALSE,record absent from file,1,24274,10/2022,11/2022
+330630,24276,4,FALSE,record absent from file,1,24280,01/2023,05/2023
+350100,24272,10,FALSE,record absent from file,1,24282,09/2022,07/2023
+350100,24307,10,FALSE,record absent from file,1,24317,08/2025,06/2026
+350170,24183,1,FALSE,record absent from file,1,24184,04/2015,05/2015
+350210,24229,3,FALSE,record absent from file,1,24232,02/2019,05/2019
+350210,24321,1,TRUE,record absent from file,1,NA,10/2026,NA
+350220,24259,63,TRUE,record deactivated,1,NA,08/2021,NA
+350390,24298,1,FALSE,record deactivated,1,24299,11/2024,12/2024
+350410,24158,6,FALSE,record absent from file,1,24164,03/2013,09/2013
+350560,24254,5,FALSE,record absent from file,1,24259,03/2021,08/2021
+350600,24177,13,FALSE,record absent from file,1,24190,10/2014,11/2015
+350635,24316,6,TRUE,record absent from file,1,NA,05/2026,NA
+350700,24289,2,FALSE,record absent from file,1,24291,02/2024,04/2024
+350840,24229,1,FALSE,record absent from file,1,24230,02/2019,03/2019
+350850,24300,5,FALSE,record absent from file,1,24305,01/2025,06/2025
+350960,24196,4,FALSE,record absent from file,1,24200,05/2016,09/2016
+350960,24215,2,FALSE,record absent from file,1,24217,12/2017,02/2018
+350960,24219,10,FALSE,record absent from file,1,24229,04/2018,02/2019
+351060,24207,7,FALSE,record absent from file,1,24214,04/2017,11/2017
+351280,24194,1,FALSE,record absent from file,1,24195,03/2016,04/2016
+351300,24308,1,FALSE,record absent from file,1,24309,09/2025,10/2025
+351340,24315,1,FALSE,record deactivated,1,24316,04/2026,05/2026
+351500,24193,1,FALSE,record deactivated,1,24194,02/2016,03/2016
+351640,24216,1,FALSE,record absent from file,1,24217,01/2018,02/2018
+351640,24303,4,FALSE,record absent from file,1,24307,04/2025,08/2025
+351670,24164,1,FALSE,record absent from file,1,24165,09/2013,10/2013
+351960,24286,36,TRUE,record absent from file,1,NA,11/2023,NA
+352010,24204,17,FALSE,record absent from file,1,24221,01/2017,06/2018
+352040,24248,1,FALSE,record absent from file,1,24249,09/2020,10/2020
+352310,24164,1,FALSE,record absent from file,1,24165,09/2013,10/2013
+352310,24186,4,FALSE,record absent from file,1,24190,07/2015,11/2015
+352310,24238,2,FALSE,record absent from file,1,24240,11/2019,01/2020
+352310,24279,1,FALSE,record absent from file,1,24280,04/2023,05/2023
+352310,24292,4,FALSE,record absent from file,1,24296,05/2024,09/2024
+352400,24175,1,FALSE,record absent from file,1,24176,08/2014,09/2014
+352520,24295,27,TRUE,record absent from file,1,NA,08/2024,NA
+352850,24204,16,FALSE,record deactivated,1,24220,01/2017,05/2018
+352990,24201,121,TRUE,record absent from file,1,NA,10/2016,NA
+353050,24291,1,FALSE,record absent from file,1,24292,04/2024,05/2024
+353050,24316,1,FALSE,record absent from file,1,24317,05/2026,06/2026
+353080,24165,3,FALSE,record deactivated,1,24168,10/2013,01/2014
+353080,24287,5,FALSE,record absent from file,1,24292,12/2023,05/2024
+353110,24206,116,TRUE,record absent from file,1,NA,03/2017,NA
+353130,24248,1,FALSE,record absent from file,1,24249,09/2020,10/2020
+353420,24204,1,FALSE,record absent from file,1,24205,01/2017,02/2017
+353430,24281,2,FALSE,record absent from file,1,24283,06/2023,08/2023
+353470,24209,5,FALSE,record absent from file,1,24214,06/2017,11/2017
+353470,24243,4,FALSE,record absent from file,1,24247,04/2020,08/2020
+353760,24257,2,FALSE,record absent from file,1,24259,06/2021,08/2021
+353760,24292,1,FALSE,record absent from file,1,24293,05/2024,06/2024
+353860,24316,6,TRUE,record deactivated,1,NA,05/2026,NA
+353930,24266,56,TRUE,record deactivated,1,NA,03/2022,NA
+353950,24170,4,FALSE,record absent from file,1,24174,03/2014,07/2014
+353980,24176,6,FALSE,record deactivated,1,24182,09/2014,03/2015
+353980,24259,10,FALSE,record absent from file,1,24269,08/2021,06/2022
+353980,24293,11,FALSE,record deactivated,1,24304,06/2024,05/2025
+354070,24301,7,FALSE,record absent from file,1,24308,02/2025,09/2025
+354330,24208,1,FALSE,record absent from file,1,24209,05/2017,06/2017
+354330,24230,2,FALSE,record absent from file,1,24232,03/2019,05/2019
+354515,24307,15,TRUE,record absent from file,1,NA,08/2025,NA
+354580,24229,12,FALSE,record absent from file,1,24241,02/2019,02/2020
+354730,24253,10,FALSE,record deactivated,1,24263,02/2021,12/2021
+354730,24265,3,FALSE,record deactivated,1,24268,02/2022,05/2022
+354730,24270,1,FALSE,record deactivated,1,24271,07/2022,08/2022
+354800,24288,7,FALSE,record absent from file,1,24295,01/2024,08/2024
+354940,24228,1,FALSE,record absent from file,1,24229,01/2019,02/2019
+355060,24198,2,FALSE,record deactivated,1,24200,07/2016,09/2016
+355060,24204,54,FALSE,record deactivated,1,24258,01/2017,07/2021
+355210,24247,2,FALSE,record absent from file,1,24249,08/2020,10/2020
+355210,24311,3,FALSE,record absent from file,1,24314,12/2025,03/2026
+355370,24241,2,FALSE,record absent from file,1,24243,02/2020,04/2020
+355370,24319,2,FALSE,record absent from file,1,24321,08/2026,10/2026
+355650,24302,2,FALSE,record absent from file,1,24304,03/2025,05/2025
+355670,24177,1,FALSE,record absent from file,1,24178,10/2014,11/2014
+410370,24173,2,FALSE,record deactivated,1,24175,06/2014,08/2014
+410370,24182,1,FALSE,record absent from file,1,24183,03/2015,04/2015
+410370,24199,1,FALSE,record deactivated,1,24200,08/2016,09/2016
+410550,24285,30,FALSE,record absent from file,1,24315,10/2023,04/2026
+410630,24275,1,FALSE,record absent from file,1,24276,12/2022,01/2023
+410650,24274,1,FALSE,record absent from file,1,24275,11/2022,12/2022
+410650,24321,1,TRUE,record deactivated,1,NA,10/2026,NA
+410840,24255,3,FALSE,record absent from file,1,24258,04/2021,07/2021
+411460,24249,1,FALSE,record absent from file,1,24250,10/2020,11/2020
+411760,24196,126,TRUE,record absent from file,1,NA,05/2016,NA
+411770,24293,1,FALSE,record absent from file,1,24294,06/2024,07/2024
+411840,24188,1,FALSE,record absent from file,1,24189,09/2015,10/2015
+411990,24299,3,FALSE,record absent from file,1,24302,12/2024,03/2025
+411995,24314,8,TRUE,record absent from file,1,NA,03/2026,NA
+412800,24279,2,FALSE,record absent from file,1,24281,04/2023,06/2023
+420290,24254,1,FALSE,record absent from file,1,24255,03/2021,04/2021
+420290,24259,1,FALSE,record absent from file,1,24260,08/2021,09/2021
+420290,24263,1,FALSE,record absent from file,1,24264,12/2021,01/2022
+420290,24271,1,FALSE,record absent from file,1,24272,08/2022,09/2022
+420370,24187,135,TRUE,record deactivated,1,NA,08/2015,NA
+420590,24201,7,FALSE,record absent from file,1,24208,10/2016,05/2017
+420750,24321,1,TRUE,record absent from file,1,NA,10/2026,NA
+420830,24268,1,FALSE,record absent from file,1,24269,05/2022,06/2022
+420880,24279,1,FALSE,record absent from file,1,24280,04/2023,05/2023
+421190,24267,2,FALSE,record deactivated,1,24269,04/2022,06/2022
+421225,24165,157,TRUE,record absent from file,1,NA,10/2013,NA
+421320,24271,9,FALSE,record deactivated,1,24280,08/2022,05/2023
+421660,24272,50,TRUE,record deactivated,1,NA,09/2022,NA
+421915,24304,3,FALSE,record absent from file,1,24307,05/2025,08/2025
+421915,24308,14,TRUE,record absent from file,1,NA,09/2025,NA
+421930,24306,1,FALSE,record absent from file,1,24307,07/2025,08/2025
+430210,24230,1,FALSE,record absent from file,1,24231,03/2019,04/2019
+430280,24315,7,TRUE,record absent from file,1,NA,04/2026,NA
+430440,24262,1,FALSE,record absent from file,1,24263,11/2021,12/2021
+430440,24315,2,FALSE,record absent from file,1,24317,04/2026,06/2026
+430460,24280,42,TRUE,record absent from file,1,NA,05/2023,NA
+430463,24203,1,FALSE,record absent from file,1,24204,12/2016,01/2017
+430466,24274,4,FALSE,record absent from file,1,24278,11/2022,03/2023
+430510,24166,1,FALSE,record absent from file,1,24167,11/2013,12/2013
+430510,24279,1,FALSE,record deactivated,1,24280,04/2023,05/2023
+430510,24282,6,FALSE,record deactivated,1,24288,07/2023,01/2024
+430510,24294,2,FALSE,record deactivated,1,24296,07/2024,09/2024
+430535,24287,7,FALSE,record absent from file,1,24294,12/2023,07/2024
+430695,24251,71,TRUE,record absent from file,1,NA,12/2020,NA
+430750,24299,4,FALSE,record absent from file,1,24303,12/2024,04/2025
+430790,24269,53,TRUE,record deactivated,1,NA,06/2022,NA
+431360,24316,6,TRUE,record deactivated,1,NA,05/2026,NA
+431550,24194,128,TRUE,record absent from file,1,NA,03/2016,NA
+431730,24271,39,FALSE,record absent from file,1,24310,08/2022,11/2025
+431870,24281,3,FALSE,record deactivated,1,24284,06/2023,09/2023
+432120,24248,31,FALSE,record absent from file,1,24279,09/2020,04/2023
+432160,24214,3,FALSE,record absent from file,1,24217,11/2017,02/2018
+432170,24236,86,TRUE,record absent from file,1,NA,09/2019,NA
+500070,24255,1,FALSE,record absent from file,1,24256,04/2021,05/2021
+500110,24219,2,FALSE,record absent from file,1,24221,04/2018,06/2018
+500110,24313,1,FALSE,record absent from file,1,24314,02/2026,03/2026
+500570,24257,5,FALSE,record absent from file,1,24262,06/2021,11/2021
+500830,24238,2,FALSE,record absent from file,1,24240,11/2019,01/2020
+510180,24198,1,FALSE,record absent from file,1,24199,07/2016,08/2016
+510267,24238,2,FALSE,record absent from file,1,24240,11/2019,01/2020
+510335,24276,20,FALSE,record deactivated,1,24296,01/2023,09/2024
+510840,24179,11,FALSE,record absent from file,1,24190,12/2014,11/2015
+510840,24197,2,FALSE,record deactivated,1,24199,06/2016,08/2016
+510840,24205,1,FALSE,record absent from file,1,24206,02/2017,03/2017
+510840,24207,1,FALSE,record absent from file,1,24208,04/2017,05/2017
+510840,24248,1,FALSE,record absent from file,1,24249,09/2020,10/2020
+520130,24314,1,FALSE,record absent from file,1,24315,03/2026,04/2026
+520330,24251,6,FALSE,record deactivated,1,24257,12/2020,06/2021
+520450,24231,1,FALSE,record absent from file,1,24232,04/2019,05/2019
+520510,24201,76,FALSE,record deactivated,1,24277,10/2016,02/2023
+520510,24293,29,TRUE,record absent from file,1,NA,06/2024,NA
+520540,24247,8,FALSE,record absent from file,1,24255,08/2020,04/2021
+520620,24220,3,FALSE,record absent from file,1,24223,05/2018,08/2018
+520735,24292,2,FALSE,record absent from file,1,24294,05/2024,07/2024
+520790,24277,1,FALSE,record absent from file,1,24278,02/2023,03/2023
+520800,24184,1,FALSE,record absent from file,1,24185,05/2015,06/2015
+520870,24166,1,FALSE,record deactivated,1,24167,11/2013,12/2013
+520910,24258,4,FALSE,record absent from file,1,24262,07/2021,11/2021
+520970,24291,1,FALSE,record absent from file,1,24292,04/2024,05/2024
+521000,24157,13,FALSE,record absent from file,1,24170,02/2013,03/2014
+521040,24315,6,FALSE,record absent from file,1,24321,04/2026,10/2026
+521308,24315,1,FALSE,record absent from file,1,24316,04/2026,05/2026
+521523,24193,3,FALSE,record absent from file,1,24196,02/2016,05/2016
+521523,24205,1,FALSE,record absent from file,1,24206,02/2017,03/2017
+521523,24214,3,FALSE,record absent from file,1,24217,11/2017,02/2018
+521760,24149,1,FALSE,record absent from file,1,24150,06/2012,07/2012
+521760,24200,1,FALSE,record absent from file,1,24201,09/2016,10/2016
+521760,24202,1,FALSE,record absent from file,1,24203,11/2016,12/2016
+521760,24276,1,FALSE,record absent from file,1,24277,01/2023,02/2023
+521880,24254,1,FALSE,record absent from file,1,24255,03/2021,04/2021
+522045,24205,1,FALSE,record absent from file,1,24206,02/2017,03/2017
+522045,24239,1,FALSE,record absent from file,1,24240,12/2019,01/2020
+522045,24249,6,FALSE,record absent from file,1,24255,10/2020,04/2021
+522045,24273,2,FALSE,record absent from file,1,24275,10/2022,12/2022
+522045,24307,1,FALSE,record absent from file,1,24308,08/2025,09/2025
+522060,24267,1,FALSE,record absent from file,1,24268,04/2022,05/2022
+522060,24291,3,FALSE,record absent from file,1,24294,04/2024,07/2024
+150080,24170,5,FALSE,record absent from file,3,24175,03/2014,08/2014
+150240,24205,3,FALSE,record absent from file,3,24208,02/2017,05/2017
+150720,24202,21,FALSE,record absent from file,3,24223,11/2016,08/2018
+150810,24312,4,FALSE,record absent from file,3,24316,01/2026,05/2026
+210550,24274,6,FALSE,record absent from file,3,24280,11/2022,05/2023
+210550,24283,39,TRUE,record absent from file,3,NA,08/2023,NA
+211245,24273,49,TRUE,record deactivated,3,NA,10/2022,NA
+220310,24182,12,FALSE,record absent from file,3,24194,03/2015,03/2016
+220310,24197,9,FALSE,record absent from file,3,24206,06/2016,03/2017
+230020,24250,3,FALSE,record absent from file,3,24253,11/2020,02/2021
+230170,24234,6,FALSE,record absent from file,3,24240,07/2019,01/2020
+230170,24254,9,FALSE,record deactivated,3,24263,03/2021,12/2021
+230210,24202,6,FALSE,record absent from file,3,24208,11/2016,05/2017
+230610,24269,26,FALSE,record deactivated,3,24295,06/2022,08/2024
+230690,24253,3,FALSE,record absent from file,3,24256,02/2021,05/2021
+230810,24228,4,FALSE,record absent from file,3,24232,01/2019,05/2019
+230960,24297,4,FALSE,record absent from file,3,24301,10/2024,02/2025
+231025,24184,3,FALSE,record absent from file,3,24187,05/2015,08/2015
+231340,24316,6,TRUE,record absent from file,3,NA,05/2026,NA
+231410,24205,4,FALSE,record absent from file,3,24209,02/2017,06/2017
+240800,24256,8,FALSE,record absent from file,3,24264,05/2021,01/2022
+250370,24208,3,FALSE,record absent from file,3,24211,05/2017,08/2017
+251130,24212,3,FALSE,record absent from file,3,24215,09/2017,12/2017
+251620,24228,3,FALSE,record absent from file,3,24231,01/2019,04/2019
+251640,24283,39,TRUE,record absent from file,3,NA,08/2023,NA
+251670,24284,8,FALSE,record absent from file,3,24292,09/2023,05/2024
+260170,24197,9,FALSE,record absent from file,3,24206,06/2016,03/2017
+260210,24248,4,FALSE,record absent from file,3,24252,09/2020,01/2021
+260320,24286,10,FALSE,record absent from file,3,24296,11/2023,09/2024
+260600,24231,32,FALSE,record absent from file,3,24263,04/2019,12/2021
+260915,24319,3,TRUE,record absent from file,3,NA,08/2026,NA
+260940,24269,53,TRUE,record absent from file,3,NA,06/2022,NA
+261640,24175,3,FALSE,record absent from file,3,24178,08/2014,11/2014
+270310,24286,33,FALSE,record absent from file,3,24319,11/2023,08/2026
+280060,24300,22,TRUE,record absent from file,3,NA,01/2025,NA
+280710,24209,3,FALSE,record absent from file,3,24212,06/2017,09/2017
+290210,24306,16,TRUE,record absent from file,3,NA,07/2025,NA
+290270,24214,108,TRUE,record absent from file,3,NA,11/2017,NA
+290590,24201,5,FALSE,record absent from file,3,24206,10/2016,03/2017
+291170,24207,4,FALSE,record absent from file,3,24211,04/2017,08/2017
+291170,24220,8,FALSE,record absent from file,3,24228,05/2018,01/2019
+291490,24168,119,FALSE,record absent from file,3,24287,01/2014,12/2023
+291610,24192,3,FALSE,record absent from file,3,24195,01/2016,04/2016
+291800,24220,3,FALSE,record absent from file,3,24223,05/2018,08/2018
+291920,24220,3,FALSE,record absent from file,3,24223,05/2018,08/2018
+292170,24282,3,FALSE,record absent from file,3,24285,07/2023,10/2023
+292200,24232,8,FALSE,record deactivated,3,24240,05/2019,01/2020
+292600,24227,14,FALSE,record absent from file,3,24241,12/2018,02/2020
+292860,24281,10,FALSE,record deactivated,3,24291,06/2023,04/2024
+292860,24298,3,FALSE,record absent from file,3,24301,11/2024,02/2025
+293050,24203,3,FALSE,record absent from file,3,24206,12/2016,03/2017
+293130,24309,13,TRUE,record deactivated,3,NA,10/2025,NA
+293270,24319,3,TRUE,record absent from file,3,NA,08/2026,NA
+310170,24223,57,FALSE,record absent from file,3,24280,08/2018,05/2023
+311100,24264,3,FALSE,record absent from file,3,24267,01/2022,04/2022
+312420,24307,15,TRUE,record deactivated,3,NA,08/2025,NA
+313170,24228,50,FALSE,record absent from file,3,24278,01/2019,03/2023
+313170,24308,14,TRUE,record absent from file,3,NA,09/2025,NA
+313665,24268,36,FALSE,record deactivated,3,24304,05/2022,05/2025
+314590,24318,4,TRUE,record absent from file,3,NA,07/2026,NA
+315670,24192,12,FALSE,record absent from file,3,24204,01/2016,01/2017
+316270,24174,101,FALSE,record absent from file,3,24275,07/2014,12/2022
+320060,24282,40,TRUE,record deactivated,3,NA,07/2023,NA
+320120,24255,67,TRUE,record deactivated,3,NA,04/2021,NA
+320130,24282,26,FALSE,record deactivated,3,24308,07/2023,09/2025
+330240,24217,4,FALSE,record absent from file,3,24221,02/2018,06/2018
+330240,24239,5,FALSE,record absent from file,3,24244,12/2019,05/2020
+330285,24255,3,FALSE,record absent from file,3,24258,04/2021,07/2021
+330395,24247,5,FALSE,record absent from file,3,24252,08/2020,01/2021
+330400,24267,6,FALSE,record absent from file,3,24273,04/2022,10/2022
+330414,24293,18,FALSE,record deactivated,3,24311,06/2024,12/2025
+330630,24276,4,FALSE,record absent from file,3,24280,01/2023,05/2023
+350100,24272,10,FALSE,record absent from file,3,24282,09/2022,07/2023
+350100,24307,10,FALSE,record absent from file,3,24317,08/2025,06/2026
+350210,24229,3,FALSE,record absent from file,3,24232,02/2019,05/2019
+350220,24259,63,TRUE,record deactivated,3,NA,08/2021,NA
+350410,24158,6,FALSE,record absent from file,3,24164,03/2013,09/2013
+350560,24254,5,FALSE,record absent from file,3,24259,03/2021,08/2021
+350600,24177,13,FALSE,record absent from file,3,24190,10/2014,11/2015
+350635,24316,6,TRUE,record absent from file,3,NA,05/2026,NA
+350850,24300,5,FALSE,record absent from file,3,24305,01/2025,06/2025
+350960,24196,4,FALSE,record absent from file,3,24200,05/2016,09/2016
+350960,24219,10,FALSE,record absent from file,3,24229,04/2018,02/2019
+351060,24207,7,FALSE,record absent from file,3,24214,04/2017,11/2017
+351640,24303,4,FALSE,record absent from file,3,24307,04/2025,08/2025
+351960,24286,36,TRUE,record absent from file,3,NA,11/2023,NA
+352010,24204,17,FALSE,record absent from file,3,24221,01/2017,06/2018
+352310,24186,4,FALSE,record absent from file,3,24190,07/2015,11/2015
+352310,24292,4,FALSE,record absent from file,3,24296,05/2024,09/2024
+352520,24295,27,TRUE,record absent from file,3,NA,08/2024,NA
+352850,24204,16,FALSE,record deactivated,3,24220,01/2017,05/2018
+352990,24201,121,TRUE,record absent from file,3,NA,10/2016,NA
+353080,24165,3,FALSE,record deactivated,3,24168,10/2013,01/2014
+353080,24287,5,FALSE,record absent from file,3,24292,12/2023,05/2024
+353110,24206,116,TRUE,record absent from file,3,NA,03/2017,NA
+353470,24209,5,FALSE,record absent from file,3,24214,06/2017,11/2017
+353470,24243,4,FALSE,record absent from file,3,24247,04/2020,08/2020
+353860,24316,6,TRUE,record deactivated,3,NA,05/2026,NA
+353930,24266,56,TRUE,record deactivated,3,NA,03/2022,NA
+353950,24170,4,FALSE,record absent from file,3,24174,03/2014,07/2014
+353980,24176,6,FALSE,record deactivated,3,24182,09/2014,03/2015
+353980,24259,10,FALSE,record absent from file,3,24269,08/2021,06/2022
+353980,24293,11,FALSE,record deactivated,3,24304,06/2024,05/2025
+354070,24301,7,FALSE,record absent from file,3,24308,02/2025,09/2025
+354515,24307,15,TRUE,record absent from file,3,NA,08/2025,NA
+354580,24229,12,FALSE,record absent from file,3,24241,02/2019,02/2020
+354730,24253,10,FALSE,record deactivated,3,24263,02/2021,12/2021
+354730,24265,3,FALSE,record deactivated,3,24268,02/2022,05/2022
+354800,24288,7,FALSE,record absent from file,3,24295,01/2024,08/2024
+355060,24204,54,FALSE,record deactivated,3,24258,01/2017,07/2021
+355210,24311,3,FALSE,record absent from file,3,24314,12/2025,03/2026
+410550,24285,30,FALSE,record absent from file,3,24315,10/2023,04/2026
+410840,24255,3,FALSE,record absent from file,3,24258,04/2021,07/2021
+411760,24196,126,TRUE,record absent from file,3,NA,05/2016,NA
+411990,24299,3,FALSE,record absent from file,3,24302,12/2024,03/2025
+411995,24314,8,TRUE,record absent from file,3,NA,03/2026,NA
+420370,24187,135,TRUE,record deactivated,3,NA,08/2015,NA
+420590,24201,7,FALSE,record absent from file,3,24208,10/2016,05/2017
+421225,24165,157,TRUE,record absent from file,3,NA,10/2013,NA
+421320,24271,9,FALSE,record deactivated,3,24280,08/2022,05/2023
+421660,24272,50,TRUE,record deactivated,3,NA,09/2022,NA
+421915,24304,3,FALSE,record absent from file,3,24307,05/2025,08/2025
+421915,24308,14,TRUE,record absent from file,3,NA,09/2025,NA
+430280,24315,7,TRUE,record absent from file,3,NA,04/2026,NA
+430460,24280,42,TRUE,record absent from file,3,NA,05/2023,NA
+430466,24274,4,FALSE,record absent from file,3,24278,11/2022,03/2023
+430510,24282,6,FALSE,record deactivated,3,24288,07/2023,01/2024
+430535,24287,7,FALSE,record absent from file,3,24294,12/2023,07/2024
+430695,24251,71,TRUE,record absent from file,3,NA,12/2020,NA
+430750,24299,4,FALSE,record absent from file,3,24303,12/2024,04/2025
+430790,24269,53,TRUE,record deactivated,3,NA,06/2022,NA
+431360,24316,6,TRUE,record deactivated,3,NA,05/2026,NA
+431550,24194,128,TRUE,record absent from file,3,NA,03/2016,NA
+431730,24271,39,FALSE,record absent from file,3,24310,08/2022,11/2025
+431870,24281,3,FALSE,record deactivated,3,24284,06/2023,09/2023
+432120,24248,31,FALSE,record absent from file,3,24279,09/2020,04/2023
+432160,24214,3,FALSE,record absent from file,3,24217,11/2017,02/2018
+432170,24236,86,TRUE,record absent from file,3,NA,09/2019,NA
+500570,24257,5,FALSE,record absent from file,3,24262,06/2021,11/2021
+510335,24276,20,FALSE,record deactivated,3,24296,01/2023,09/2024
+510840,24179,11,FALSE,record absent from file,3,24190,12/2014,11/2015
+520330,24251,6,FALSE,record deactivated,3,24257,12/2020,06/2021
+520510,24201,76,FALSE,record deactivated,3,24277,10/2016,02/2023
+520510,24293,29,TRUE,record absent from file,3,NA,06/2024,NA
+520540,24247,8,FALSE,record absent from file,3,24255,08/2020,04/2021
+520620,24220,3,FALSE,record absent from file,3,24223,05/2018,08/2018
+520910,24258,4,FALSE,record absent from file,3,24262,07/2021,11/2021
+521000,24157,13,FALSE,record absent from file,3,24170,02/2013,03/2014
+521040,24315,6,FALSE,record absent from file,3,24321,04/2026,10/2026
+521523,24193,3,FALSE,record absent from file,3,24196,02/2016,05/2016
+521523,24214,3,FALSE,record absent from file,3,24217,11/2017,02/2018
+522045,24249,6,FALSE,record absent from file,3,24255,10/2020,04/2021
+522060,24291,3,FALSE,record absent from file,3,24294,04/2024,07/2024
+150720,24202,21,FALSE,record absent from file,6,24223,11/2016,08/2018
+210550,24274,6,FALSE,record absent from file,6,24280,11/2022,05/2023
+210550,24283,39,TRUE,record absent from file,6,NA,08/2023,NA
+211245,24273,49,TRUE,record deactivated,6,NA,10/2022,NA
+220310,24182,12,FALSE,record absent from file,6,24194,03/2015,03/2016
+220310,24197,9,FALSE,record absent from file,6,24206,06/2016,03/2017
+230170,24234,6,FALSE,record absent from file,6,24240,07/2019,01/2020
+230170,24254,9,FALSE,record deactivated,6,24263,03/2021,12/2021
+230210,24202,6,FALSE,record absent from file,6,24208,11/2016,05/2017
+230610,24269,26,FALSE,record deactivated,6,24295,06/2022,08/2024
+231340,24316,6,TRUE,record absent from file,6,NA,05/2026,NA
+240800,24256,8,FALSE,record absent from file,6,24264,05/2021,01/2022
+251640,24283,39,TRUE,record absent from file,6,NA,08/2023,NA
+251670,24284,8,FALSE,record absent from file,6,24292,09/2023,05/2024
+260170,24197,9,FALSE,record absent from file,6,24206,06/2016,03/2017
+260320,24286,10,FALSE,record absent from file,6,24296,11/2023,09/2024
+260600,24231,32,FALSE,record absent from file,6,24263,04/2019,12/2021
+260940,24269,53,TRUE,record absent from file,6,NA,06/2022,NA
+270310,24286,33,FALSE,record absent from file,6,24319,11/2023,08/2026
+280060,24300,22,TRUE,record absent from file,6,NA,01/2025,NA
+290210,24306,16,TRUE,record absent from file,6,NA,07/2025,NA
+290270,24214,108,TRUE,record absent from file,6,NA,11/2017,NA
+291170,24220,8,FALSE,record absent from file,6,24228,05/2018,01/2019
+291490,24168,119,FALSE,record absent from file,6,24287,01/2014,12/2023
+292200,24232,8,FALSE,record deactivated,6,24240,05/2019,01/2020
+292600,24227,14,FALSE,record absent from file,6,24241,12/2018,02/2020
+292860,24281,10,FALSE,record deactivated,6,24291,06/2023,04/2024
+293130,24309,13,TRUE,record deactivated,6,NA,10/2025,NA
+310170,24223,57,FALSE,record absent from file,6,24280,08/2018,05/2023
+312420,24307,15,TRUE,record deactivated,6,NA,08/2025,NA
+313170,24228,50,FALSE,record absent from file,6,24278,01/2019,03/2023
+313170,24308,14,TRUE,record absent from file,6,NA,09/2025,NA
+313665,24268,36,FALSE,record deactivated,6,24304,05/2022,05/2025
+315670,24192,12,FALSE,record absent from file,6,24204,01/2016,01/2017
+316270,24174,101,FALSE,record absent from file,6,24275,07/2014,12/2022
+320060,24282,40,TRUE,record deactivated,6,NA,07/2023,NA
+320120,24255,67,TRUE,record deactivated,6,NA,04/2021,NA
+320130,24282,26,FALSE,record deactivated,6,24308,07/2023,09/2025
+330400,24267,6,FALSE,record absent from file,6,24273,04/2022,10/2022
+330414,24293,18,FALSE,record deactivated,6,24311,06/2024,12/2025
+350100,24272,10,FALSE,record absent from file,6,24282,09/2022,07/2023
+350100,24307,10,FALSE,record absent from file,6,24317,08/2025,06/2026
+350220,24259,63,TRUE,record deactivated,6,NA,08/2021,NA
+350410,24158,6,FALSE,record absent from file,6,24164,03/2013,09/2013
+350600,24177,13,FALSE,record absent from file,6,24190,10/2014,11/2015
+350635,24316,6,TRUE,record absent from file,6,NA,05/2026,NA
+350960,24219,10,FALSE,record absent from file,6,24229,04/2018,02/2019
+351060,24207,7,FALSE,record absent from file,6,24214,04/2017,11/2017
+351960,24286,36,TRUE,record absent from file,6,NA,11/2023,NA
+352010,24204,17,FALSE,record absent from file,6,24221,01/2017,06/2018
+352520,24295,27,TRUE,record absent from file,6,NA,08/2024,NA
+352850,24204,16,FALSE,record deactivated,6,24220,01/2017,05/2018
+352990,24201,121,TRUE,record absent from file,6,NA,10/2016,NA
+353110,24206,116,TRUE,record absent from file,6,NA,03/2017,NA
+353860,24316,6,TRUE,record deactivated,6,NA,05/2026,NA
+353930,24266,56,TRUE,record deactivated,6,NA,03/2022,NA
+353980,24176,6,FALSE,record deactivated,6,24182,09/2014,03/2015
+353980,24259,10,FALSE,record absent from file,6,24269,08/2021,06/2022
+353980,24293,11,FALSE,record deactivated,6,24304,06/2024,05/2025
+354070,24301,7,FALSE,record absent from file,6,24308,02/2025,09/2025
+354515,24307,15,TRUE,record absent from file,6,NA,08/2025,NA
+354580,24229,12,FALSE,record absent from file,6,24241,02/2019,02/2020
+354730,24253,10,FALSE,record deactivated,6,24263,02/2021,12/2021
+354800,24288,7,FALSE,record absent from file,6,24295,01/2024,08/2024
+355060,24204,54,FALSE,record deactivated,6,24258,01/2017,07/2021
+410550,24285,30,FALSE,record absent from file,6,24315,10/2023,04/2026
+411760,24196,126,TRUE,record absent from file,6,NA,05/2016,NA
+411995,24314,8,TRUE,record absent from file,6,NA,03/2026,NA
+420370,24187,135,TRUE,record deactivated,6,NA,08/2015,NA
+420590,24201,7,FALSE,record absent from file,6,24208,10/2016,05/2017
+421225,24165,157,TRUE,record absent from file,6,NA,10/2013,NA
+421320,24271,9,FALSE,record deactivated,6,24280,08/2022,05/2023
+421660,24272,50,TRUE,record deactivated,6,NA,09/2022,NA
+421915,24308,14,TRUE,record absent from file,6,NA,09/2025,NA
+430280,24315,7,TRUE,record absent from file,6,NA,04/2026,NA
+430460,24280,42,TRUE,record absent from file,6,NA,05/2023,NA
+430510,24282,6,FALSE,record deactivated,6,24288,07/2023,01/2024
+430535,24287,7,FALSE,record absent from file,6,24294,12/2023,07/2024
+430695,24251,71,TRUE,record absent from file,6,NA,12/2020,NA
+430790,24269,53,TRUE,record deactivated,6,NA,06/2022,NA
+431360,24316,6,TRUE,record deactivated,6,NA,05/2026,NA
+431550,24194,128,TRUE,record absent from file,6,NA,03/2016,NA
+431730,24271,39,FALSE,record absent from file,6,24310,08/2022,11/2025
+432120,24248,31,FALSE,record absent from file,6,24279,09/2020,04/2023
+432170,24236,86,TRUE,record absent from file,6,NA,09/2019,NA
+510335,24276,20,FALSE,record deactivated,6,24296,01/2023,09/2024
+510840,24179,11,FALSE,record absent from file,6,24190,12/2014,11/2015
+520330,24251,6,FALSE,record deactivated,6,24257,12/2020,06/2021
+520510,24201,76,FALSE,record deactivated,6,24277,10/2016,02/2023
+520510,24293,29,TRUE,record absent from file,6,NA,06/2024,NA
+520540,24247,8,FALSE,record absent from file,6,24255,08/2020,04/2021
+521000,24157,13,FALSE,record absent from file,6,24170,02/2013,03/2014
+521040,24315,6,FALSE,record absent from file,6,24321,04/2026,10/2026
+522045,24249,6,FALSE,record absent from file,6,24255,10/2020,04/2021
+150720,24202,21,FALSE,record absent from file,12,24223,11/2016,08/2018
+210550,24283,39,TRUE,record absent from file,12,NA,08/2023,NA
+211245,24273,49,TRUE,record deactivated,12,NA,10/2022,NA
+220310,24182,12,FALSE,record absent from file,12,24194,03/2015,03/2016
+230610,24269,26,FALSE,record deactivated,12,24295,06/2022,08/2024
+251640,24283,39,TRUE,record absent from file,12,NA,08/2023,NA
+260600,24231,32,FALSE,record absent from file,12,24263,04/2019,12/2021
+260940,24269,53,TRUE,record absent from file,12,NA,06/2022,NA
+270310,24286,33,FALSE,record absent from file,12,24319,11/2023,08/2026
+280060,24300,22,TRUE,record absent from file,12,NA,01/2025,NA
+290210,24306,16,TRUE,record absent from file,12,NA,07/2025,NA
+290270,24214,108,TRUE,record absent from file,12,NA,11/2017,NA
+291490,24168,119,FALSE,record absent from file,12,24287,01/2014,12/2023
+292600,24227,14,FALSE,record absent from file,12,24241,12/2018,02/2020
+293130,24309,13,TRUE,record deactivated,12,NA,10/2025,NA
+310170,24223,57,FALSE,record absent from file,12,24280,08/2018,05/2023
+312420,24307,15,TRUE,record deactivated,12,NA,08/2025,NA
+313170,24228,50,FALSE,record absent from file,12,24278,01/2019,03/2023
+313170,24308,14,TRUE,record absent from file,12,NA,09/2025,NA
+313665,24268,36,FALSE,record deactivated,12,24304,05/2022,05/2025
+315670,24192,12,FALSE,record absent from file,12,24204,01/2016,01/2017
+316270,24174,101,FALSE,record absent from file,12,24275,07/2014,12/2022
+320060,24282,40,TRUE,record deactivated,12,NA,07/2023,NA
+320120,24255,67,TRUE,record deactivated,12,NA,04/2021,NA
+320130,24282,26,FALSE,record deactivated,12,24308,07/2023,09/2025
+330414,24293,18,FALSE,record deactivated,12,24311,06/2024,12/2025
+350220,24259,63,TRUE,record deactivated,12,NA,08/2021,NA
+350600,24177,13,FALSE,record absent from file,12,24190,10/2014,11/2015
+351960,24286,36,TRUE,record absent from file,12,NA,11/2023,NA
+352010,24204,17,FALSE,record absent from file,12,24221,01/2017,06/2018
+352520,24295,27,TRUE,record absent from file,12,NA,08/2024,NA
+352850,24204,16,FALSE,record deactivated,12,24220,01/2017,05/2018
+352990,24201,121,TRUE,record absent from file,12,NA,10/2016,NA
+353110,24206,116,TRUE,record absent from file,12,NA,03/2017,NA
+353930,24266,56,TRUE,record deactivated,12,NA,03/2022,NA
+354515,24307,15,TRUE,record absent from file,12,NA,08/2025,NA
+354580,24229,12,FALSE,record absent from file,12,24241,02/2019,02/2020
+355060,24204,54,FALSE,record deactivated,12,24258,01/2017,07/2021
+410550,24285,30,FALSE,record absent from file,12,24315,10/2023,04/2026
+411760,24196,126,TRUE,record absent from file,12,NA,05/2016,NA
+420370,24187,135,TRUE,record deactivated,12,NA,08/2015,NA
+421225,24165,157,TRUE,record absent from file,12,NA,10/2013,NA
+421660,24272,50,TRUE,record deactivated,12,NA,09/2022,NA
+421915,24308,14,TRUE,record absent from file,12,NA,09/2025,NA
+430460,24280,42,TRUE,record absent from file,12,NA,05/2023,NA
+430695,24251,71,TRUE,record absent from file,12,NA,12/2020,NA
+430790,24269,53,TRUE,record deactivated,12,NA,06/2022,NA
+431550,24194,128,TRUE,record absent from file,12,NA,03/2016,NA
+431730,24271,39,FALSE,record absent from file,12,24310,08/2022,11/2025
+432120,24248,31,FALSE,record absent from file,12,24279,09/2020,04/2023
+432170,24236,86,TRUE,record absent from file,12,NA,09/2019,NA
+510335,24276,20,FALSE,record deactivated,12,24296,01/2023,09/2024
+520510,24201,76,FALSE,record deactivated,12,24277,10/2016,02/2023
+520510,24293,29,TRUE,record absent from file,12,NA,06/2024,NA
+521000,24157,13,FALSE,record absent from file,12,24170,02/2013,03/2014

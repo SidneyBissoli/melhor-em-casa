@@ -1,0 +1,7 @@
+url,dest,success,attempts,error,size_ok,elapsed_total_s
+ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Doc/IT_CNES_1706.pdf,C:/research/melhor-em-casa/data-raw/cnes/doc/IT_CNES_1706.pdf,TRUE,1,NA,TRUE,41.50008201599121
+ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Auxiliar/TAB_CNES.zip,C:/research/melhor-em-casa/data-raw/cnes/doc/TAB_CNES.zip,TRUE,1,NA,TRUE,41.50008201599121
+ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Dados/EP/EPRJ1112.dbc,C:/research/melhor-em-casa/data-raw/cnes/ep/EPRJ1112.dbc,TRUE,1,NA,TRUE,2.5563089847564697
+ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Dados/EP/EPTO1112.dbc,C:/research/melhor-em-casa/data-raw/cnes/ep/EPTO1112.dbc,TRUE,1,NA,TRUE,2.5563089847564697
+ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Dados/EP/EPTO1312.dbc,C:/research/melhor-em-casa/data-raw/cnes/ep/EPTO1312.dbc,TRUE,1,NA,TRUE,2.5563089847564697
+ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Dados/EP/EPTO2610.dbc,C:/research/melhor-em-casa/data-raw/cnes/ep/EPTO2610.dbc,TRUE,1,NA,TRUE,2.5563089847564697

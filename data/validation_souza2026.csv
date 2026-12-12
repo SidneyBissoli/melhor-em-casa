@@ -1,0 +1,4 @@
+item,souza,cnes_active,cnes_records,diff_active,pct_active,within_5pct,diff_records
+EMAD (22 + 46),1346,1569,1614,223,16.567607726597327,FALSE,268
+EMAP (23),794,932,957,138,17.38035264483627,FALSE,163
+municípios com EMAD ou EMAP,985,1050,1062,65,6.598984771573604,FALSE,77

@@ -1,0 +1,3 @@
+doc saved at: 2026-12-12 17:07:27  sha256: 7abcba4d24b2be99
+381:- **Critério:** cobertura abaixo de 93%, para intervalo nominal de 95%, leva ao bootstrap. Vale para o intervalo co
+simulation started at: 2026-12-12 17:07:39
