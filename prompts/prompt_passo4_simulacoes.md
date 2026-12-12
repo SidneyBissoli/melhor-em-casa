@@ -1,6 +1,6 @@
 CONTEXTO
 
-Projeto em C:\research\melhor-em-casa, já público no GitHub (etiqueta design-freeze-v1). O desenho está fixado em docs/passo3_fixacao_definicoes.md e nas respostas do formulário do pré-registro, prereg/osf_secondary_data_preregistration.md. O que só existe no formulário foi decidido por mim depois do passo 3 e vale como parte do desenho.  
+Projeto em C:\research\melhor-em-casa, já público no GitHub: https://github.com/SidneyBissoli/melhor-em-casa, commit b2d34a02f1c3bdf5b6581681ff33e112f9667b72 (etiqueta design-freeze-v1). O desenho está fixado em docs/passo3_fixacao_definicoes.md e nas respostas do formulário do pré-registro, prereg/osf_secondary_data_preregistration.md. O que só existe no formulário foi decidido por mim depois do passo 3 e vale como parte do desenho.  
 
 Ordem decidida: repositório (feito), esta sessão, registro no Open Science Framework (OSF), e só então o download do Sistema de Informações Hospitalares (SIH).  
 
@@ -19,6 +19,8 @@ O que já está fixado e não se discute nesta sessão:
 * Consequência de uma falha: valor crítico calibrado, escolhido pela correlação medida na conferência cega. Não se aplica nesta sessão; aqui só se informa o resultado.  
 
 TAREFA
+
+0. Antes de tudo, um commit à parte, com push. Há dois arquivos alterados no disco desde a etiqueta: README.md (correção de uma contagem na nota de alterações: 14 linhas, e não 15) e este prompt (que ganhou este item e o endereço do repositório). Confira com git status que são só esses dois e faça o commit com a mensagem "Fix line count in README note". Se houver outro arquivo alterado, pare e me mostre.  
 
 1. Registro prévio, antes de qualquer execução. Grave logs/passo4_prerun.txt com: o critério, os 16 cenários, as sementes, o número de sorteios, o SHA-256 do passo 3 e do formulário, a data e a hora. Faça commit e push. Só depois comece. O push é o que data o critério antes do resultado.  
 
