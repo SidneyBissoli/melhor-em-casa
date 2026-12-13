@@ -23,8 +23,10 @@ Re-estimation of the effect of Brazil's home care program (Programa Melhor em Ca
 Changes made on 12 December 2026, before the first commit, when the files were organized:
 
 - The documentary stage was originally called "etapa 1" (stage 1) while the later documents were called "passo" (step). It was renamed "passo 0" (step 0), so that the working documents follow one sequence. The file `etapa1_verificacoes.md` became `docs/passo0_verificacoes.md`, and the expression was replaced in that file, in `docs/passo1_buscas.md`, in `docs/passo2_adocao_cnes.md` and in two comments of `R/16_design_inputs.R`; the single mention of a planned "etapa 2" in the renamed file now reads "passo 2". Nothing else in those documents was changed (14 lines in all). `docs/passo3_fixacao_definicoes.md` was not touched.
-- `prompts/prompt_passo1.md` and `prompts/prompt_passo2.md` are kept exactly as they were sent. They call step 0 "etapa 1", cite `etapa1_verificacoes.md`, and cite files by the names they had when every document sat in the project root.
+- The prompts of steps 1 and 2 (`prompts/01_chat_passo1_buscas.md` and `prompts/02_code_passo2_adocao_cnes.md`) are kept exactly as they were sent. They call step 0 "etapa 1", cite `etapa1_verificacoes.md`, and cite files by the names they had when every document sat in the project root.
 - In `R/00_setup.R`, the check of the project root now looks for `R/00_setup.R` instead of a prompt file. Apart from this line and the two comments above, no line of any script was changed.
+
+Change made after the first commit, on 12 December 2026: the prompts were renamed to one numbering by order of use, without any change to their contents; `prompts/README.md` lists the former names, which are the ones cited inside the prompts and in `docs/`.
 
 Not in the repository: `data-raw/` (1.2 GB of files downloaded from public sources by the scripts, and copies of third-party documents) and `references/` (Ministry of Health documents). `R/11_validation.R` reads a Ministry spreadsheet kept in `references/`.
 
@@ -47,7 +49,7 @@ R with `tidyverse`, `arrow`, `curl`, `xml2`, `jsonlite`, `readxl`, `stringi`, `m
 
 ## How this project is made
 
-Every search, reading, script and draft was produced by artificial intelligence systems (Claude models, by Anthropic, in the Claude app and in Claude Code), directed by the author, who took the design decisions; in the working documents, "you" is the author and "I" is the system that wrote the document. There is no other human collaborator. The working documents are published as they were written, with the single renaming described above; the prompts of steps 1 and 2 are verbatim.
+The author defined the research question, chose among the design options at each step, reviewed and approved every document, and is responsible for the content. Artificial intelligence systems (Claude models, by Anthropic, in the Claude app and in Claude Code) carried out the searches, wrote the code, drafted the documents and proposed design options, under his direction. In the working documents, "you" is the author and "I" is the system that wrote the document. There is no other human collaborator. The working documents are published as they were written, with the single renaming described above; the prompts are kept as they were sent.
 
 This is a personal project. It does not represent the author's employer.
 

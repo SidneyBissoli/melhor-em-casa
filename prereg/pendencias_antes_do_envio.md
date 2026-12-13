@@ -4,8 +4,8 @@ O registro enviado não pode ser apagado e os arquivos anexos não podem ser tro
 
 ## 1. Ordem (decidida em 12/12/2026)
 
-1. Claude Code cria o repositório público (`prompts/prompt_repo_github.md`).  
-2. Claude Code escreve o estimador do transbordamento e roda as duas simulações (`prompts/prompt_passo4_simulacoes.md`), com critério e cenários publicados antes de rodar.  
+1. Claude Code cria o repositório público (`prompts/03_code_repositorio.md`).  
+2. Claude Code escreve o estimador do transbordamento e roda as duas simulações (`prompts/04_code_passo4_simulacoes.md`), com critério e cenários publicados antes de rodar.  
 3. Revisão do formulário com o resultado: o item das simulações deixa de ser pendência e passa a registrar o que foi obtido.  
 4. Você preenche o formulário no OSF (modelo "Secondary Data Preregistration"), anexa os dois arquivos e envia como público, sem embargo. O formulário cita o commit que contém o resultado das simulações.  
 5. Claude Code grava o endereço do registro no repositório.  

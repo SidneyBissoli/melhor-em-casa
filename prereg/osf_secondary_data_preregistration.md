@@ -25,7 +25,7 @@ The study re-examines the only published causal estimate of the program (Nishimu
 
 The registration is made after the exposure data (CNES) were analysed and before any hospital outcome file (Hospital Information System, Sistema de Informações Hospitalares, SIH) was downloaded or read. Outcome data are opened in two stages: a blind check that reads only observations without a team, with a pre-specified decision rule, and then the remaining rows.
 
-Disclosure: every search, reading, script and draft of this project was produced by artificial intelligence systems (Claude models, by Anthropic, in the Claude app and in Claude Code) directed by the author, who took the design decisions. There is no other human collaborator. This is a personal project and does not represent the author's employer.
+Roles: the author defined the research question, chose among the design options at each step, reviewed and approved every document, and is responsible for the content. Artificial intelligence systems (Claude models, by Anthropic, in the Claude app and in Claude Code) carried out the searches, wrote the code, drafted the documents and proposed design options, under his direction. There is no other human collaborator. This is a personal project and does not represent the author's employer.
 
 The authoritative text of the design is Attachment A (in Portuguese; SHA-256 `0e35ad3c2ce4c02835ce4ba1197df24d3dcc79599447615648aa6d66e0ac8a21`); Attachment B is its English translation. Where the answers of this form differ from Attachment A, Attachment A prevails, unless a later dated update of this registration states otherwise. Definitions that appear only in this form (functional form of the covariates, zero outcomes, non-convergence of the propensity score, criterion of the pending simulations) were fixed by the author after Attachment A and are part of the registration.
 
@@ -45,7 +45,7 @@ Medicine and Health Sciences > Public Health > Health Services Research; Social 
 
 ### Tags
 
-Melhor em Casa; home care; Brazil; SUS; hospital admissions; hospital spending; difference-in-differences; staggered adoption; equivalence; break-even; SIH; CNES; secondary data; replication; artificial intelligence
+Melhor em Casa; home care; Brazil; SUS; hospital admissions; hospital spending; difference-in-differences; staggered adoption; equivalence; break-even; SIH; CNES; secondary data; replication
 
 ---
 
