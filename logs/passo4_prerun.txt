@@ -1,0 +1,104 @@
+REGISTRO PRÉVIO DO PASSO 4 — simulações de cobertura (i) e (ii)
+Gravado em: 2026-12-12 21:00 (-0300), antes de escrever ou executar qualquer código do passo 4.
+Repositório no momento do registro: commit 31d6f04ff602bc78aae83d26a6c241df8a00d2a9 (main).
+Nenhum arquivo do SIH é baixado ou lido. Nenhum dado de desfecho, nem agregado.
+
+1. ARQUIVOS DE REFERÊNCIA (SHA-256)
+  docs/passo3_fixacao_definicoes.md               0e35ad3c2ce4c02835ce4ba1197df24d3dcc79599447615648aa6d66e0ac8a21
+  prereg/osf_secondary_data_preregistration.md    7dd21aa5dcf9096557df67181b4dcc299b64a0a2e6352558a53ea508df6cb7ef
+  data/design_universe_exposure.csv               b76da46e9716b766f05cf9bace986a802de633ba49ba339346f0cce3902a8760
+  data/design_spillover_discount_coefficients.csv 0cdd8d42d752d3282cdbb5193d2317058297944a4a9c584db139ec77454db2cb
+  R/17_pairwise_did.R                             6bc556222a38c3b36f1d1b0162f74e19cfee7d90c3a02fb6d28c66a348750546
+
+2. CRITÉRIO (fixado no formulário, campo "Statistical models"; não muda depois deste registro)
+  No intervalo da regra de decisão — estimativa ± 1,96 × o maior entre o erro-padrão agrupado
+  por município e o agrupado por região de saúde —, em TODO cenário:
+    (a) cobertura bilateral de pelo menos 93%; e
+    (b) limite inferior acima do valor verdadeiro em no máximo 3,5% dos sorteios.
+  Um cenário falha se violar (a) ou (b). A consequência de uma falha (valor crítico calibrado,
+  escolhido pela correlação medida na conferência cega) não se aplica nesta sessão; aqui só se
+  informa o resultado.
+
+3. PROCESSO GERADOR COMUM A TODOS OS CENÁRIOS
+  Estrutura real: os 1.599 municípios de data/design_universe_exposure.csv, anos 2008 a 2019,
+  ano de adoção g (todas as coortes, inclusive 2017 em diante), região de saúde e ano de
+  exposição h (coluna other_first).
+  y(i,t) = efeito fixo do município ~ N(0; 0,3²)
+         + 0,01 × (t − 2008)
+         + 0,004 × (ln pop2010 − média) × (t − 2008)
+         + efeito do programa τ(e), e = t − g, nos anos com equipe própria (e ≥ 0):
+             τ(e) = −0,04 − 0,01 × min(e, 3); média dos anos 1 a 3 = −0,060
+         + transbordamento s, só na simulação (ii): s em todo município i e ano t com
+             h(i) ≤ t < g(i), isto é, sem equipe própria em t e com outro município da região
+             tratado desde h; zero a partir da adoção própria. É o indicador S_k de
+             R/19_design_inputs_v3.R, seção 2, que gerou os coeficientes bₖ.
+         + ruído municipal (forma 1 ou 5) + componente regional (quando houver).
+  Ruído municipal (σ = 0,06, como em R/20_coverage_simulation.R):
+    forma 1: independente, homocedástico, normal: σ × N(0, 1).
+    forma 5: σ × AR(1) de ρ = 0,5 dentro do município sobre t de Student com 3 graus de
+             liberdade dividido por √3 (variância unitária, estacionário), × √(mediana(pop2010) ÷ pop2010).
+  Componente regional, comum a todos os municípios da mesma região de saúde em cada ano:
+    normal, com variância λ × σ² (σ² = 0,06² é a variância do ruído do município de população
+    mediana nas duas formas), λ ∈ {10%, 30%, 50%}.
+    sobre a forma 1: independente entre anos;
+    sobre a forma 5: AR(1) estacionário com autocorrelação de 0,5 entre anos.
+  Estimador: o principal (R/17_pairwise_did.R): duplamente robusto par a par, peso da população
+  do Censo 2010, logaritmo da população como única covariável, coortes 2011–2016, anos 1 a 3,
+  ano-base g − 1, comparação que não adota até t + 1. Transbordamento: R/21_spillover.R, pelas
+  definições da seção 4.3 do passo 3, com a mesma covariável e o mesmo peso.
+  B̂ = Σₖ bₖ × ŝ(k), k = 0 a 8, com a coluna b_comparison (só a parcela dos controles).
+
+4. OS 16 CENÁRIOS
+  Simulação (i) — intervalo de θ̂; valor verdadeiro −0,060; sem transbordamento.
+    i1  forma 1 + regional 10%, independente entre anos
+    i2  forma 1 + regional 30%, independente entre anos
+    i3  forma 1 + regional 50%, independente entre anos
+    i4  forma 5 + regional 10%, autocorrelação 0,5 entre anos
+    i5  forma 5 + regional 30%, autocorrelação 0,5 entre anos
+    i6  forma 5 + regional 50%, autocorrelação 0,5 entre anos
+  Simulação (ii) — intervalo de θ̂ − B̂, erro-padrão pela função de influência de θ̂ − B̂
+  (a covariância entre θ̂ e B̂ sai das mesmas funções).
+    ii1  forma 1, s = 0,     sem regional   valor verdadeiro −0,060
+    ii2  forma 1, s = −0,02, sem regional   valor verdadeiro −0,052901565
+    ii3  forma 5, s = 0,     sem regional   valor verdadeiro −0,060
+    ii4  forma 5, s = −0,02, sem regional   valor verdadeiro −0,052901565
+    ii5  forma 1, s = −0,02, regional 10%   valor verdadeiro −0,052901565
+    ii6  forma 1, s = −0,02, regional 30%   valor verdadeiro −0,052901565
+    ii7  forma 1, s = −0,02, regional 50%   valor verdadeiro −0,052901565
+    ii8  forma 5, s = −0,02, regional 10%   valor verdadeiro −0,052901565
+    ii9  forma 5, s = −0,02, regional 30%   valor verdadeiro −0,052901565
+    ii10 forma 5, s = −0,02, regional 50%   valor verdadeiro −0,052901565
+  s = −0,02 em pontos de logaritmo, "−2%" na notação da seção 4.4 (−1% → 0,26 ponto).
+  Valor verdadeiro de (ii): o valor de θ̂ − B̂ sem ruído no processo gerador acima,
+    −0,060 + s × Σₖ bₖ(coorte) = −0,060 + (−0,02) × (−0,354921750314049) = −0,052901564993719.
+    Justificativa: B̂ desconta só a parcela dos controles; a parcela dos tratados já expostos
+    no ano-base (coluna b_cohort, soma −0,354921750314049) fica no estimador por definição
+    (seção 4.4). A conferência 3c verifica, sem ruído, que θ̂ − B̂ é igual a esse número.
+    Se não for igual no nível do arredondamento da máquina, a sessão para antes de simular.
+
+5. SORTEIOS E SEMENTES
+  2.000 sorteios por cenário; 12.000 ajustes em (i) e 20.000 em (ii).
+  Semente da simulação (i):  2026121201
+  Semente da simulação (ii): 2026121202
+  Um fluxo L'Ecuyer-CMRG por sorteio (furrr_options(seed = semente)), na ordem da grade
+  cenário × sorteio (cenário mais externo, na ordem da seção 4 acima; sorteio de 1 a 2.000).
+  O resultado não depende do número de processos.
+  Semente das conferências sem ruído (só sorteia os efeitos fixos dos municípios): 2026121203.
+  Sorteio que falhar não é substituído nem repetido; é contado e relatado.
+
+6. O QUE SE INFORMA, POR CENÁRIO E POR ERRO-PADRÃO (município, região, maior dos dois)
+  sorteios válidos; viés médio (média de estimativa − valor verdadeiro); razão entre o
+  erro-padrão médio e o desvio-padrão das estimativas; cobertura bilateral; frequência do
+  limite inferior acima do valor verdadeiro; frequência do limite superior abaixo; menor
+  multiplicador c com cobertura ≥ 95% e limite inferior acima do valor verdadeiro em no
+  máximo 2,5% dos sorteios, calculado nos mesmos sorteios:
+    c = max(q(|erro| ÷ ep; ⌈0,95 × n⌉-ésimo menor), q(erro ÷ ep; (n − ⌊0,025 × n⌋)-ésimo menor)).
+  Sem o piso de 1,96 (o piso faz parte da consequência, que não se aplica aqui).
+  Na simulação (ii), também: em quantos sorteios B̂ foi positivo.
+  O critério da seção 2 é lido só na coluna "maior dos dois".
+
+7. ORDEM DA SESSÃO
+  Este registro (commit e push) → R/21_spillover.R → conferências sem ruído (item 3) →
+  cronometragem de poucos sorteios (se o total estimado passar de 4 horas, espera o sim) →
+  simulações → relatório. Critério, cenários, sementes e número de sorteios não mudam depois
+  deste push; nenhum cenário é rodado de novo com outra semente nem acrescentado.
