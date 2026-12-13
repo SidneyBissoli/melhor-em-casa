@@ -1,0 +1,148 @@
+# A tibble: 27 × 7
+   item 
+   <chr>
+ 1 3a   
+ 2 3a   
+ 3 3a   
+ 4 3a   
+ 5 3a   
+ 6 3a   
+ 7 3a   
+ 8 3a   
+ 9 3a   
+10 3a   
+11 3a   
+12 3a   
+13 3a   
+14 3a   
+15 3b   
+16 3b   
+17 3b   
+18 3b   
+19 3b   
+20 3c   
+21 3c   
+22 3c   
+23 3c   
+24 3c   
+25 3c   
+26 3c   
+27 3c   
+   quantity                                                                    
+   <chr>                                                                       
+ 1 s_hat(0)                                                                    
+ 2 s_hat(1)                                                                    
+ 3 s_hat(2)                                                                    
+ 4 s_hat(3)                                                                    
+ 5 s_hat(4)                                                                    
+ 6 s_hat(5)                                                                    
+ 7 s_hat(6)                                                                    
+ 8 s_hat(7)                                                                    
+ 9 s_hat(8)                                                                    
+10 s_hat(5+)                                                                   
+11 largest |cell effect - s(k)| over the 44 cells                              
+12 B_hat by bands minus B_hat year by year                                     
+13 B_hat                                                                       
+14 pre-exposure trend statistic                                                
+15 sum of both columns, hypothesis replace: theta_hat                          
+16 treated part under replace equals the cohort column                         
+17 controls column, hypothesis keep_base: theta_hat                            
+18 controls column, hypothesis continue: theta_hat                             
+19 continue: theta_hat minus controls column equals the treated part           
+20 s = 0: theta_hat                                                            
+21 s = 0: B_hat                                                                
+22 s = 0: theta_hat - B_hat                                                    
+23 s = 0: theta_hat - B_hat against the value written in the pre-run record    
+24 s = -0.02: theta_hat                                                        
+25 s = -0.02: B_hat                                                            
+26 s = -0.02: theta_hat - B_hat                                                
+27 s = -0.02: theta_hat - B_hat against the value written in the pre-run record
+    estimate   target      diff required closes
+       <dbl>    <dbl>     <dbl> <lgl>    <lgl> 
+ 1 -1   e- 2 -0.01    -3.47e-18 TRUE     TRUE  
+ 2 -2   e- 2 -0.02    -3.47e-18 TRUE     TRUE  
+ 3 -3   e- 2 -0.03    -6.94e-18 TRUE     TRUE  
+ 4 -4   e- 2 -0.04     0        TRUE     TRUE  
+ 5 -5   e- 2 -0.05     6.94e-18 TRUE     TRUE  
+ 6 -6   e- 2 -0.06    -6.94e-18 TRUE     TRUE  
+ 7 -7   e- 2 -0.07    -1.39e-17 TRUE     TRUE  
+ 8 -8   e- 2 -0.08     1.39e-17 TRUE     TRUE  
+ 9 -9   e- 2 -0.09     2.78e-17 TRUE     TRUE  
+10 -6.46e- 2 -0.0646  -1.39e-17 TRUE     TRUE  
+11  2.78e-17  0        2.78e-17 TRUE     TRUE  
+12  1.17e- 2  0.0117   1.73e-18 TRUE     TRUE  
+13  1.17e- 2  0.0117   0        TRUE     TRUE  
+14  7.52e-19  0        7.52e-19 TRUE     TRUE  
+15  1.87e- 2  0.0187   6.94e-18 TRUE     TRUE  
+16  6.94e- 3  0.00694 -8.67e-19 TRUE     TRUE  
+17  1.17e- 2  0.0117   1.73e-18 TRUE     TRUE  
+18 -5.78e- 3  0.0117  -1.75e- 2 FALSE    FALSE 
+19 -1.75e- 2 -0.0175   3.47e-18 TRUE     TRUE  
+20 -6   e- 2 -0.06     0        TRUE     TRUE  
+21  2.47e-19  0        2.47e-19 TRUE     TRUE  
+22 -6   e- 2 -0.06     0        TRUE     TRUE  
+23 -6   e- 2 -0.06     0        FALSE    TRUE  
+24 -4.77e- 2 -0.0477   6.94e-18 TRUE     TRUE  
+25  5.24e- 3  0.00524  1.73e-18 TRUE     TRUE  
+26 -5.29e- 2 -0.0529   6.94e-18 TRUE     TRUE  
+27 -5.29e- 2 -0.0529  -2.08e-17 FALSE    TRUE  
+# A tibble: 1 × 6
+      s target_theta_minus_B att_potential_outcomes share_exposed_in_base
+  <dbl>                <dbl>                  <dbl>                 <dbl>
+1 -0.02              -0.0529                -0.0472                 0.355
+  share_exposed_in_t difference
+               <dbl>      <dbl>
+1              0.642   -0.00575
+# A tibble: 9 × 3
+      k cells exposed
+  <int> <int>   <dbl>
+1     0     8     735
+2     1     8     684
+3     2     7     612
+4     3     6     550
+5     4     5     524
+6     5     4     451
+7     6     3     331
+8     7     2     195
+9     8     1      64
+# A tibble: 9 × 2
+      t n_clean
+  <int>   <dbl>
+1  2011    1198
+2  2012     962
+3  2013     763
+4  2014     700
+5  2015     689
+6  2016     607
+7  2017     588
+8  2018     522
+9  2019     425
+# A tibble: 5 × 3
+      g n_treated n_control
+  <int>     <dbl>     <dbl>
+1  2012       155       689
+2  2013       141       607
+3  2014       121       588
+4  2015        42       522
+5  2016         6       425
+# A tibble: 6 × 8
+      h     t     k n_exposed n_clean neff_exposed neff_clean share_in_k
+  <int> <int> <int>     <dbl>   <dbl>        <dbl>      <dbl>      <dbl>
+1  2016  2016     0         7     607         4.88       212.     0.0104
+2  2016  2017     1         7     588         4.88       203.     0.0119
+3  2016  2018     2         6     522         3.89       190.     0.0111
+4  2016  2019     3         6     425         3.89       121.     0.0125
+5  2018  2018     0        14     522        12.7        502.     0.0136
+6  2018  2019     1        13     425        11.8        409.     0.0141
+# A tibble: 3 × 8
+  analysis           cells not_converged cells_with_ps_one cells_with_trimming
+  <chr>              <int>         <int>             <int>               <int>
+1 main estimand         18             0                 0                   0
+2 pre-exposure trend    15             0                 0                   0
+3 spillover             44             0                 0                   0
+  max_ps_control min_treated min_control
+           <dbl>       <int>       <int>
+1          0.640          13        1029
+2          0.353           6         425
+3          0.447           6         425
+Required checks that do not close: 0 
