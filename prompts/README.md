@@ -12,6 +12,7 @@ Opening prompt of each working session, numbered by order of use.
 | `03_code_repositorio.md` | code | Creation of this repository | `prompt_repo_github.md` |
 | `04_code_passo4_simulacoes.md` | code | Step 4: spillover estimator and coverage simulations | `prompt_passo4_simulacoes.md` |
 | `05_chat_avaliacao_passo4_e_registro.md` | chat | Review of step 4, revision of the registration form, registration | — |
+| `06_code_passo4b_desconto_completo.md` | code | Step 4b: complete spillover discount and six added coverage scenarios | — |
 
 Notes:
 
