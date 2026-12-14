@@ -1,0 +1,137 @@
+REGISTRO PRÉVIO DO PASSO 4b — desconto completo e seis cenários novos
+Gravado em: 2026-12-14 20:44 (-0300), antes de escrever ou executar qualquer código do passo 4b.
+Repositório no momento do registro: commit 9c8f7c54b857adc3c8e11f4c21da09b9afb3feb6 (main).
+Nenhum arquivo do SIH é baixado ou lido. Nenhum dado de desfecho, nem agregado.
+
+1. ARQUIVOS DE REFERÊNCIA (SHA-256)
+  docs/passo3_fixacao_definicoes.md                0e35ad3c2ce4c02835ce4ba1197df24d3dcc79599447615648aa6d66e0ac8a21
+  prereg/osf_secondary_data_preregistration.md     c7a6c9e6da5f12a2c54cb2ecd620b4a4ef7e993c3eea5ffc28d8245a37d5f9dc
+  data/design_spillover_discount_coefficients.csv  0cdd8d42d752d3282cdbb5193d2317058297944a4a9c584db139ec77454db2cb
+  data/design_universe_exposure.csv                b76da46e9716b766f05cf9bace986a802de633ba49ba339346f0cce3902a8760
+  R/17_pairwise_did.R                              6bc556222a38c3b36f1d1b0162f74e19cfee7d90c3a02fb6d28c66a348750546
+  R/21_spillover.R                                 a7b8d7e5b4d04e461ea51054f0c2c1e294895f51b383e6c073ff1c2051ba3dc5
+  R/22_coverage_simulation_passo4.R                00f553d227358a57502ce31a9b8b48c67138cbd292da3deec0e689383eae7e9b
+  data/passo4_sim_ii_draws.csv                     c30327caa4c4d771d09fc893e80437471c9e5ade97472b8f7811409f002da8d5
+  Nenhum desses arquivos é alterado nesta sessão.
+
+2. DECISÕES D1 A D5 (do autor, tomadas depois do passo 4 e antes do registro na OSF)
+  Entram no formulário como diferença em relação ao passo 3; o passo 3 não é editado.
+
+  D1. Desconto completo. Sem equipe própria, o tratado também receberia transbordamento a
+      partir de h. Coeficientes novos, só com dados de exposição, com a agregação do estimador
+      principal (peso de população dentro de cada ano de evento, média dos anos 1 a 3):
+        a_k = parcela dos tratados (coortes 2011–2016) com t − h = k, t = g + e, e = 1, 2, 3;
+        c_k = a_k + b_cohort_k (b_cohort é negativo);
+        d_k = b_comparison_k + c_k.
+        D̂ = Σ d_k × ŝ(k), k de 0 a 8.
+      b_comparison e b_cohort: colunas de data/design_spillover_discount_coefficients.csv,
+      que não é alterado. Os coeficientes novos vão para data/passo4b_discount_coefficients.csv.
+      A afirmação "o programa não se paga" passa a exigir três condições, cada uma com
+      intervalo de 95% e o maior dos dois erros-padrão (município, região de saúde):
+        (1) limite inferior de θ̂ acima de −f × L;
+        (2) limite inferior de θ̂ − B̂ acima de −f × L, quando B̂ > 0;
+        (3) limite inferior de θ̂ − D̂ acima de −f × L, quando D̂ > 0.
+      As duas primeiras são as do passo 3. O erro-padrão de θ̂ − D̂ sai da função de influência
+      conjunta (a de θ̂ menos Σ d_k × a de ŝ(k)), como o de θ̂ − B̂ em sp_discounted().
+
+  D2. Seis cenários novos: s = 0 com componente regional de 10%, 30% e 50%, sobre as formas 1
+      e 5 (ii11 a ii16, seção 5).
+
+  D3. Função de influência de ŝ(k) com o termo da estimação dos pesos das células, e agregação
+      das coortes do teste de tendência pela população dos expostos: como implementado em
+      R/21_spillover.R (passo 4, seção 7, itens 3 e 4, opção a).
+
+  D4. "Probabilidade 1" na regra do escore de propensão do formulário: algum controle da célula
+      com escore de 0,995 ou mais.
+
+  D5. Em (a2) da conferência cega, o erro-padrão do desconto é o maior dos dois agrupamentos
+      (município, região de saúde).
+
+  D4 e D5 não entram nas simulações desta sessão; ficam registradas aqui.
+
+3. CRITÉRIO (o mesmo do passo 4; não muda depois deste registro)
+  No intervalo da regra de decisão — estimativa ± 1,96 × o maior entre o erro-padrão agrupado
+  por município e o agrupado por região de saúde —, em TODO cenário:
+    (a) cobertura bilateral de pelo menos 93%; e
+    (b) limite inferior acima do valor verdadeiro em no máximo 3,5% dos sorteios.
+  Lido para θ̂ − D̂ nos 16 cenários e para θ̂ − B̂ nos 6 cenários novos. Para θ̂ − B̂ em ii1 a
+  ii10 vale o resultado já publicado no passo 4 (commit 5850ce9), que não é resumido de novo.
+  A consequência de uma falha não se aplica nesta sessão; aqui só se informa o resultado.
+
+4. PROCESSO GERADOR
+  O do passo 4 (logs/passo4_prerun.txt, seção 3), sem mudança: estrutura real dos 1.599
+  municípios de data/design_universe_exposure.csv, anos 2008 a 2019; efeito fixo N(0; 0,3²);
+  tendências 0,01 × (t − 2008) e 0,004 × (ln pop2010 − média) × (t − 2008); efeito do programa
+  τ(e) = −0,04 − 0,01 × min(e, 3) nos anos com equipe própria; transbordamento constante s em
+  todo município e ano com h ≤ t < g (zero a partir da adoção própria: hipótese "substitui");
+  ruído municipal da forma 1 ou 5 com σ = 0,06; componente regional normal de variância λ × σ²,
+  independente entre anos na forma 1 e AR(1) de 0,5 entre anos na forma 5.
+  Estimadores: θ̂ por me_estimate(), ŝ(k) por sp_estimate() de R/21_spillover.R, sem alteração;
+  B̂ = Σ b_comparison_k × ŝ(k); D̂ = Σ d_k × ŝ(k).
+
+5. OS 16 CENÁRIOS E OS VALORES VERDADEIROS
+  Bloco A — a grade do passo 4, na mesma ordem, com a mesma semente:
+    cenário  forma  regional  s        verdadeiro θ̂ − B̂      verdadeiro θ̂ − D̂
+    ii1      1      0         0        −0,060                 −0,060
+    ii2      1      0         −0,02    −0,052901564993719     −0,0471542958
+    ii3      5      0         0        −0,060                 −0,060
+    ii4      5      0         −0,02    −0,052901564993719     −0,0471542958
+    ii5      1      10%       −0,02    −0,052901564993719     −0,0471542958
+    ii6      1      30%       −0,02    −0,052901564993719     −0,0471542958
+    ii7      1      50%       −0,02    −0,052901564993719     −0,0471542958
+    ii8      5      10%       −0,02    −0,052901564993719     −0,0471542958
+    ii9      5      30%       −0,02    −0,052901564993719     −0,0471542958
+    ii10     5      50%       −0,02    −0,052901564993719     −0,0471542958
+  Bloco B — seis cenários novos (D2):
+    ii11     1      10%, independente entre anos       s = 0   −0,060   −0,060
+    ii12     1      30%, independente entre anos       s = 0   −0,060   −0,060
+    ii13     1      50%, independente entre anos       s = 0   −0,060   −0,060
+    ii14     5      10%, autocorrelação 0,5 entre anos  s = 0   −0,060   −0,060
+    ii15     5      30%, autocorrelação 0,5 entre anos  s = 0   −0,060   −0,060
+    ii16     5      50%, autocorrelação 0,5 entre anos  s = 0   −0,060   −0,060
+  Valores verdadeiros:
+    θ̂ − B̂: os do passo 4, −0,060 + s × Σ b_cohort_k (−0,060 com s = 0).
+    θ̂ − D̂: −0,060 − s × Σ a_k: −0,060 com s = 0; com s = −0,02, −0,0471542958 (Σ a_k =
+    0,642285, valor de referência). No código, o valor é calculado pela fórmula, com os a_k de
+    data/passo4b_discount_coefficients.csv; o número acima está arredondado na 10ª casa.
+
+6. SORTEIOS E SEMENTES
+  2.000 sorteios por cenário; 20.000 ajustes no bloco A e 12.000 no bloco B.
+  Um fluxo L'Ecuyer-CMRG por sorteio (furrr_options(seed = semente)), na ordem da grade cenário ×
+  sorteio (cenário mais externo, na ordem da seção 5; sorteio de 1 a 2.000). O resultado não
+  depende do número de processos (16 ou mais).
+    Bloco A (ii1 a ii10): semente 2026121202, a do passo 4. Os sorteios têm de reproduzir os
+      publicados em data/passo4_sim_ii_draws.csv.
+    Bloco B (ii11 a ii16): semente 2026121204.
+    Conferências sem ruído (só sorteiam os efeitos fixos dos municípios): semente 2026121205.
+    Cronometragem: poucos sorteios com outra semente (1), sem gravar nem imprimir estimativas.
+  Sorteio que falhar não é substituído nem repetido; é contado e relatado.
+
+7. O QUE SE INFORMA
+  Como no passo 4 (logs/passo4_prerun.txt, seção 6), por cenário e por erro-padrão (município,
+  região, maior dos dois): sorteios válidos; viés médio; razão entre o erro-padrão médio e o
+  desvio-padrão das estimativas; cobertura bilateral; limite inferior acima do valor verdadeiro;
+  limite superior abaixo; menor multiplicador (cobertura ≥ 95% e limite inferior acima do
+  verdadeiro em no máximo 2,5%, nos mesmos sorteios, sem piso de 1,96).
+    θ̂ − D̂: nos 16 cenários.
+    θ̂ − B̂: nos 6 cenários novos (ii11 a ii16).
+  Também: em quantos sorteios D̂ foi positivo; a correlação média entre θ̂ e D̂ (pelas funções
+  agrupadas por município e por região); nos cenários novos, em quantos sorteios B̂ foi positivo.
+
+8. PARADAS E ORDEM DA SESSÃO
+  Este registro (commit e push) → R/23_discount_complete.R (coeficientes e estimador) →
+  conferência sem ruído → cronometragem → simulações (R/24_coverage_simulation_passo4b.R) →
+  relatório (docs/passo4b_desconto_completo.md).
+  A sessão para e mostra ao autor se:
+    - algum coeficiente diferir dos valores de referência na quarta casa (Σ a = 0,642285;
+      Σ c = 0,287363; Σ d = 0,025197; d de k = 0 a 4: −0,0533; −0,0643; −0,0127; +0,0566;
+      +0,0452; soma de d em k = 5 a 8: +0,0537);
+    - na conferência sem ruído, com τ(e) e s(k) = −0,01 × (k + 1), θ̂ − D̂ não for igual, no
+      arredondamento da máquina, ao efeito incremental em resultados potenciais (média, com a
+      agregação do estimador, de Y(1) − Y(0); Y(0) sem equipe própria e com s(t − h) quando
+      h ≤ t) em alguma das três hipóteses (substitui, mantém o do ano-base, continua);
+    - a cronometragem estimar mais de 4 horas no total;
+    - no bloco A, a maior diferença entre est, se_mun ou se_reg de θ̂ − B̂ e os valores publicados,
+      sorteio a sorteio, passar de 10⁻¹⁰ (verificado antes de qualquer resumo).
+  Critério, cenários, sementes e número de sorteios não mudam depois deste push; nenhum cenário
+  é rodado de novo nem acrescentado.
