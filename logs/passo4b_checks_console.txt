@@ -1,0 +1,27 @@
+# A tibble: 3 × 8
+  hypothesis theta_hat  B_hat    D_hat theta_minus_D_hat po_effect     diff
+  <chr>          <dbl>  <dbl>    <dbl>             <dbl>     <dbl>    <dbl>
+1 replace      -0.0413 0.0117 -0.00578           -0.0356   -0.0356 6.94e-18
+2 keep_base    -0.0483 0.0117 -0.00578           -0.0425   -0.0425 6.94e-18
+3 continue     -0.0658 0.0117 -0.00578           -0.06     -0.06   0       
+  closes
+  <lgl> 
+1 TRUE  
+2 TRUE  
+3 TRUE  
+# A tibble: 3 × 8
+  hypothesis po_tau po_spill_with_team po_spill_without_team sum_a_s
+  <chr>       <dbl>              <dbl>                 <dbl>   <dbl>
+1 replace     -0.06            0                      0.0244 -0.0244
+2 keep_base   -0.06           -0.00694                0.0244 -0.0244
+3 continue    -0.06           -0.0244                 0.0244 -0.0244
+  max_abs_s_hat_minus_s D_hat_minus_sum_d_s B_hat_minus_sum_b_s
+                  <dbl>               <dbl>               <dbl>
+1              1.39e-17            1.73e-18                   0
+2              1.39e-17            1.73e-18                   0
+3              1.39e-17            1.73e-18                   0
+# A tibble: 1 × 6
+      s theta_minus_D_hat formula registered diff_formula diff_registered
+  <dbl>             <dbl>   <dbl>      <dbl>        <dbl>           <dbl>
+1 -0.02           -0.0472 -0.0472    -0.0472     6.94e-18       -1.77e-12
+Hypotheses that do not close at machine rounding: 0 

@@ -1,0 +1,194 @@
+# A tibble: 3 × 5
+  column new        n_draws n_missing max_abs_diff
+  <chr>  <chr>        <int>     <int>        <dbl>
+1 est    est_tmb      20000         0     4.11e-15
+2 se_mun se_tmb_mun   20000         0     1.84e-15
+3 se_reg se_tmb_reg   20000         0     1.82e-15
+Block A reproduces the published draws (largest difference 4.107825e-15). Running block B.
+# A tibble: 66 × 11
+   quantity      scenario se_type n_draws       bias se_ratio coverage
+   <chr>         <chr>    <chr>     <int>      <dbl>    <dbl>    <dbl>
+ 1 theta_minus_D ii1      se_mun     2000  0.000445     0.960    0.936
+ 2 theta_minus_D ii1      se_reg     2000  0.000445     0.957    0.932
+ 3 theta_minus_D ii1      se_max     2000  0.000445     0.981    0.940
+ 4 theta_minus_D ii2      se_mun     2000 -0.0000572    0.983    0.944
+ 5 theta_minus_D ii2      se_reg     2000 -0.0000572    0.985    0.942
+ 6 theta_minus_D ii2      se_max     2000 -0.0000572    1.01     0.948
+ 7 theta_minus_D ii3      se_mun     2000 -0.0000926    0.977    0.948
+ 8 theta_minus_D ii3      se_reg     2000 -0.0000926    0.974    0.944
+ 9 theta_minus_D ii3      se_max     2000 -0.0000926    0.997    0.950
+10 theta_minus_D ii4      se_mun     2000  0.0000510    1.05     0.959
+11 theta_minus_D ii4      se_reg     2000  0.0000510    1.08     0.964
+12 theta_minus_D ii4      se_max     2000  0.0000510    1.10     0.965
+13 theta_minus_D ii5      se_mun     2000 -0.0000219    0.994    0.944
+14 theta_minus_D ii5      se_reg     2000 -0.0000219    1.00     0.946
+15 theta_minus_D ii5      se_max     2000 -0.0000219    1.02     0.951
+16 theta_minus_D ii6      se_mun     2000 -0.0000598    0.985    0.943
+17 theta_minus_D ii6      se_reg     2000 -0.0000598    0.999    0.948
+18 theta_minus_D ii6      se_max     2000 -0.0000598    1.02     0.952
+19 theta_minus_D ii7      se_mun     2000 -0.000267     0.951    0.934
+20 theta_minus_D ii7      se_reg     2000 -0.000267     0.968    0.938
+21 theta_minus_D ii7      se_max     2000 -0.000267     0.982    0.941
+22 theta_minus_D ii8      se_mun     2000  0.000177     0.982    0.944
+23 theta_minus_D ii8      se_reg     2000  0.000177     1.02     0.948
+24 theta_minus_D ii8      se_max     2000  0.000177     1.03     0.950
+25 theta_minus_D ii9      se_mun     2000  0.000121     0.936    0.932
+26 theta_minus_D ii9      se_reg     2000  0.000121     0.985    0.944
+27 theta_minus_D ii9      se_max     2000  0.000121     0.993    0.945
+28 theta_minus_D ii10     se_mun     2000 -0.0000464    0.941    0.938
+29 theta_minus_D ii10     se_reg     2000 -0.0000464    0.995    0.948
+30 theta_minus_D ii10     se_max     2000 -0.0000464    1.00     0.950
+31 theta_minus_D ii11     se_mun     2000  0.000157     1.00     0.952
+32 theta_minus_D ii11     se_reg     2000  0.000157     1.00     0.948
+33 theta_minus_D ii11     se_max     2000  0.000157     1.02     0.958
+34 theta_minus_D ii12     se_mun     2000  0.000274     0.956    0.938
+35 theta_minus_D ii12     se_reg     2000  0.000274     0.964    0.942
+36 theta_minus_D ii12     se_max     2000  0.000274     0.982    0.944
+37 theta_minus_D ii13     se_mun     2000 -0.000118     0.985    0.948
+38 theta_minus_D ii13     se_reg     2000 -0.000118     0.999    0.948
+39 theta_minus_D ii13     se_max     2000 -0.000118     1.02     0.953
+40 theta_minus_D ii14     se_mun     2000  0.000131     0.941    0.931
+41 theta_minus_D ii14     se_reg     2000  0.000131     0.966    0.939
+42 theta_minus_D ii14     se_max     2000  0.000131     0.978    0.942
+43 theta_minus_D ii15     se_mun     2000 -0.0000174    0.949    0.934
+44 theta_minus_D ii15     se_reg     2000 -0.0000174    0.993    0.946
+45 theta_minus_D ii15     se_max     2000 -0.0000174    1.00     0.950
+46 theta_minus_D ii16     se_mun     2000  0.0000224    0.919    0.924
+47 theta_minus_D ii16     se_reg     2000  0.0000224    0.966    0.941
+48 theta_minus_D ii16     se_max     2000  0.0000224    0.973    0.943
+49 theta_minus_B ii11     se_mun     2000  0.000106     0.991    0.948
+50 theta_minus_B ii11     se_reg     2000  0.000106     1.00     0.948
+51 theta_minus_B ii11     se_max     2000  0.000106     1.02     0.951
+52 theta_minus_B ii12     se_mun     2000  0.000206     0.929    0.932
+53 theta_minus_B ii12     se_reg     2000  0.000206     0.962    0.940
+54 theta_minus_B ii12     se_max     2000  0.000206     0.970    0.944
+55 theta_minus_B ii13     se_mun     2000 -0.000119     0.941    0.93 
+56 theta_minus_B ii13     se_reg     2000 -0.000119     0.992    0.944
+57 theta_minus_B ii13     se_max     2000 -0.000119     0.996    0.946
+58 theta_minus_B ii14     se_mun     2000  0.000154     0.882    0.922
+59 theta_minus_B ii14     se_reg     2000  0.000154     0.957    0.942
+60 theta_minus_B ii14     se_max     2000  0.000154     0.958    0.942
+61 theta_minus_B ii15     se_mun     2000 -0.0000698    0.868    0.91 
+62 theta_minus_B ii15     se_reg     2000 -0.0000698    0.982    0.938
+63 theta_minus_B ii15     se_max     2000 -0.0000698    0.982    0.938
+64 theta_minus_B ii16     se_mun     2000  0.0000607    0.851    0.904
+65 theta_minus_B ii16     se_reg     2000  0.0000607    0.978    0.944
+66 theta_minus_B ii16     se_max     2000  0.0000607    0.978    0.944
+   lower_above_truth upper_below_truth min_multiplier passes
+               <dbl>             <dbl>          <dbl> <lgl> 
+ 1            0.034             0.0295           2.08 NA    
+ 2            0.038             0.0305           2.09 NA    
+ 3            0.032             0.0275           2.03 TRUE  
+ 4            0.026             0.03             2.01 NA    
+ 5            0.0275            0.03             2.06 NA    
+ 6            0.024             0.028            1.97 TRUE  
+ 7            0.0225            0.029            2.00 NA    
+ 8            0.0245            0.032            2.01 NA    
+ 9            0.0215            0.028            1.92 TRUE  
+10            0.0225            0.0185           1.89 NA    
+11            0.019             0.017            1.87 NA    
+12            0.019             0.016            1.84 TRUE  
+13            0.027             0.029            2.01 NA    
+14            0.0255            0.0285           2.00 NA    
+15            0.0235            0.0255           1.94 TRUE  
+16            0.025             0.032            2.01 NA    
+17            0.023             0.029            1.98 NA    
+18            0.022             0.0265           1.94 TRUE  
+19            0.032             0.034            2.10 NA    
+20            0.0295            0.0325           2.10 NA    
+21            0.028             0.031            2.05 TRUE  
+22            0.029             0.0275           2.05 NA    
+23            0.027             0.0255           1.99 NA    
+24            0.026             0.0235           1.98 TRUE  
+25            0.034             0.034            2.10 NA    
+26            0.0275            0.0285           2.03 NA    
+27            0.027             0.028            2.00 TRUE  
+28            0.0335            0.0285           2.13 NA    
+29            0.0265            0.025            1.97 NA    
+30            0.0265            0.024            1.97 TRUE  
+31            0.027             0.0205           2.00 NA    
+32            0.027             0.025            2.00 NA    
+33            0.0235            0.019            1.92 TRUE  
+34            0.0335            0.029            2.11 NA    
+35            0.033             0.0255           2.11 NA    
+36            0.0305            0.025            2.04 TRUE  
+37            0.0225            0.029            1.97 NA    
+38            0.0235            0.0285           2.00 NA    
+39            0.02              0.027            1.93 TRUE  
+40            0.0385            0.0305           2.12 NA    
+41            0.0335            0.0275           2.06 NA    
+42            0.031             0.0265           2.04 TRUE  
+43            0.032             0.0335           2.08 NA    
+44            0.027             0.0265           1.99 NA    
+45            0.0245            0.026            1.96 TRUE  
+46            0.0365            0.0395           2.15 NA    
+47            0.0295            0.0295           2.01 NA    
+48            0.028             0.029            2.01 TRUE  
+49            0.026             0.026            2.00 NA    
+50            0.0255            0.0265           1.99 NA    
+51            0.024             0.025            1.91 TRUE  
+52            0.0365            0.0315           2.15 NA    
+53            0.031             0.0285           2.09 NA    
+54            0.029             0.0265           2.06 TRUE  
+55            0.0315            0.0385           2.07 NA    
+56            0.0245            0.0315           1.98 NA    
+57            0.024             0.0305           1.98 TRUE  
+58            0.042             0.036            2.23 NA    
+59            0.0305            0.0275           2.04 NA    
+60            0.03              0.0275           2.04 TRUE  
+61            0.043             0.047            2.33 NA    
+62            0.0305            0.032            2.06 NA    
+63            0.0305            0.032            2.06 TRUE  
+64            0.0475            0.049            2.33 NA    
+65            0.027             0.0295           2.03 NA    
+66            0.027             0.0295           2.03 TRUE  
+# A tibble: 22 × 8
+   quantity      scenario n_D_positive n_B_positive mean_cor_theta_D_mun
+   <chr>         <chr>           <int>        <int>                <dbl>
+ 1 theta_minus_D ii1               988          995               0.0448
+ 2 theta_minus_D ii2               459         2000               0.0444
+ 3 theta_minus_D ii3              1018          985               0.0128
+ 4 theta_minus_D ii4               242         2000               0.0137
+ 5 theta_minus_D ii5               467         2000               0.0411
+ 6 theta_minus_D ii6               563         1997               0.0433
+ 7 theta_minus_D ii7               636         1986               0.0458
+ 8 theta_minus_D ii8               420         2000               0.0223
+ 9 theta_minus_D ii9               545         2000               0.0311
+10 theta_minus_D ii10              623         1993               0.0266
+11 theta_minus_D ii11              991         1018               0.0499
+12 theta_minus_D ii12              991         1023               0.0417
+13 theta_minus_D ii13              989         1002               0.0423
+14 theta_minus_D ii14              994          981               0.0222
+15 theta_minus_D ii15              972         1046               0.0281
+16 theta_minus_D ii16              988         1003               0.0292
+17 theta_minus_B ii11              991         1018               0.0499
+18 theta_minus_B ii12              991         1023               0.0417
+19 theta_minus_B ii13              989         1002               0.0423
+20 theta_minus_B ii14              994          981               0.0222
+21 theta_minus_B ii15              972         1046               0.0281
+22 theta_minus_B ii16              988         1003               0.0292
+   mean_cor_theta_D_reg n_warnings failed_draws
+                  <dbl>      <int>        <int>
+ 1               0.0453          0            0
+ 2               0.0427          0            0
+ 3               0.0123          0            0
+ 4               0.0152          0            0
+ 5               0.0592          0            0
+ 6               0.0869          0            0
+ 7               0.107           0            0
+ 8               0.109           0            0
+ 9               0.156           0            0
+10               0.170           0            0
+11               0.0723          0            0
+12               0.0865          0            0
+13               0.103           0            0
+14               0.114           0            0
+15               0.156           0            0
+16               0.172           0            0
+17               0.0723          0            0
+18               0.0865          0            0
+19               0.103           0            0
+20               0.114           0            0
+21               0.156           0            0
+22               0.172           0            0
+exit: 0

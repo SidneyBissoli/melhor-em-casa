@@ -1,0 +1,4 @@
+column,new,n_draws,n_missing,max_abs_diff
+est,est_tmb,20000,0,4.107825191113079e-15
+se_mun,se_tmb_mun,20000,0,1.842276331487369e-15
+se_reg,se_tmb_reg,20000,0,1.816255479347717e-15

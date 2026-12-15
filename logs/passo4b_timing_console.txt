@@ -1,0 +1,3 @@
+Timing run with 16 workers and seed 1: 40 draws per scenario.
+Seconds per draw (wall time, parallel): block A 0.23; block B 0.38
+Estimated total for 2,000 draws per scenario: 153 minutes. Nothing saved.
